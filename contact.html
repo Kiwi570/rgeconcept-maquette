@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F1215">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="ouv-scindee ouv-contact" id="debut">
   <div class="ouv-texte">
     <p class="surtitre" data-anime>Contact</p>
-    <h1 data-anime="lignes">Parlons de votre banc.</h1>
+    <h1 data-anime="lignes">Parlons de votre <em>banc</em>.</h1>
     <p data-anime>Les devis et les commandes se font par écrit. Le téléphone sert aux questions techniques, de 10 h à 12 h.</p>
     <p class="ouv-actions" data-anime><a class="bouton" href="#devis" data-action-principale data-survol="magnetique">Écrire ma demande</a></p>
     <p class="hero-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>Questions techniques : 10 h à 12 h</p>
@@ -128,7 +128,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur devis-grille">
     <div>
       <p class="surtitre" data-anime>Demande écrite</p>
-      <h2 data-anime="lignes">Votre demande de devis.</h2>
+      <h2 data-anime="lignes">Votre <em>devis</em>.</h2>
       <p data-anime>Indiquez les articles, votre code postal et votre pays : c&#39;est tout ce qu&#39;il nous faut pour chiffrer le port et le délai.</p>
       <p class="note" data-anime>Maquette : formulaire simulé, rien n&#39;est envoyé.</p>
     </div>
@@ -161,7 +161,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur acces-grille">
     <div>
       <p class="surtitre" data-anime>Où nous trouver</p>
-      <h2 data-anime="lignes">À Trets, dans les Bouches-du-Rhône.</h2>
+      <h2 data-anime="lignes">À <em>Trets</em>.</h2><p class="chapeau" data-anime>Dans les Bouches-du-Rhône, entre Aix-en-Provence et la Sainte-Victoire.</p>
       <p data-anime>956 chemin de la Sérignane, 13530 Trets. Expéditions en France et à l&#39;étranger.</p>
     </div>
     <figure class="carte carte--trets" data-effet="carte-trets" data-visuel>
@@ -180,7 +180,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="sav-contact fond-2" id="sav">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">Un souci avec votre banc ?</h2>
+    <h2 data-anime="lignes">Un <em>souci</em> ?</h2>
     <div>
       <p data-anime>Décrivez-le par écrit, avec votre numéro de facture : tout le matériel est garanti un an, main-d&#39;œuvre comprise, retour en nos locaux.</p>
       <p class="fin-actions" data-anime><a href="/tarifs#garantie" class="lien-fleche" data-libelle="Tarifs">Garantie et conditions</a></p>
@@ -215,7 +215,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
 </footer>
 <div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton bouton--contour bouton-appel" href="tel:+33670934091"><span>Appeler</span><small>10 h à 12 h</small></a>
   <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
 </div>
 </body>

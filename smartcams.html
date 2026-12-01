@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F1215">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -111,26 +111,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre" data-anime>Banc de mesure d&#39;arbre à cames</p>
       <h1 data-anime="lettres">SmartCams AC1</h1>
     </div>
-    <div class="ouv-bandeau-cote">
-      <p class="ouv-grand-prix" data-info-cle data-effet="prix-ouverture"><span data-compteur="995">995</span> <small>€</small><span class="ouv-prix-legende">banc complet, rail de 60 cm</span></p>
-      <p class="ouv-actions" data-anime>
-        <a href="/tarifs?banc=ac1" class="bouton" data-libelle="Tarifs" data-action-principale data-survol="magnetique">Composer ce banc</a>
-        <a class="bouton bouton--contour masque-ecran-tres-bas" href="#came" data-survol="magnetique">Voir le relevé</a>
-      </p>
-    </div>
+    <p class="ouv-grand-prix" data-info-cle data-effet="prix-ouverture"><span data-compteur="995">995</span> <small>€</small><span class="ouv-prix-legende">banc complet, rail de 60 cm</span></p>
   </div>
   <figure class="media bandeau-media" data-grok data-fx="zoom" data-fx-force="10" data-iris-centre style="--cadrage:50% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/smartcams-ouverture-mobile-640.webp 640w, /assets/images/grok/smartcams-ouverture-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/grok/smartcams-ouverture-1280.webp" srcset="/assets/images/grok/smartcams-ouverture-640.webp 640w, /assets/images/grok/smartcams-ouverture-1280.webp 1280w, /assets/images/grok/smartcams-ouverture-1920.webp 1920w, /assets/images/grok/smartcams-ouverture-2560.webp 2560w" sizes="100vw" alt="Arbre à cames posé sur deux vés, les cames dans la lumière" width="1280" height="549" fetchpriority="high" loading="eager" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-  <p class="conteneur ouv-bandeau-texte masque-ecran-bas" data-anime>Un banc automatisé qui relève la levée de vos cames degré par degré : rail aluminium, moteur pas à pas, comparateur numérique, électronique et logiciel. Le compagnon de SmartFlow.</p>
+  <div class="conteneur ouv-bandeau-pied">
+    <p class="ouv-bandeau-texte masque-ecran-bas">Un banc automatisé qui relève la levée de vos cames degré par degré : rail aluminium, moteur pas à pas, comparateur numérique, électronique et logiciel. Le compagnon de SmartFlow.</p>
+    <p class="ouv-actions">
+      <a href="/tarifs?banc=ac1" class="bouton" data-libelle="Tarifs" data-action-principale data-survol="magnetique">Composer ce banc</a>
+      <a class="bouton bouton--contour masque-ecran-tres-bas" href="#came" data-survol="magnetique">Voir le relevé</a>
+    </p>
+  </div>
 </section>
 <section class="came" id="came" data-scene data-effet="came">
   <div class="came-cadre conteneur" data-collant>
     <div class="came-texte">
       <p class="surtitre">Le relevé</p>
-      <h2 class="principe-titre">La came tourne, le comparateur lit.</h2>
+      <h2 class="principe-titre">Tourner, <em>lire</em>, tracer.</h2>
       <p class="masque-ecran-bas">Le moteur pas à pas fait tourner l&#39;arbre par pas de 0,3° ou 0,6° de came. À chaque pas, le comparateur numérique au 1/100 donne la levée, et le logiciel trace le profil.</p>
       <dl class="came-chiffres">
         <div><dd>0,3° ou 0,6°</dd><dt>de came, soit 0,6° ou 1,2° de vilebrequin</dt></div>
@@ -168,7 +168,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div>
       <p class="surtitre" data-anime>Le banc</p>
-      <h2 data-anime="lignes">Réglable dans les trois axes.</h2>
+      <h2 data-anime="lignes">Réglable sur trois <em>axes</em>.</h2>
       <ul class="liste-tirets" data-anime="cascade"><li>Rail aluminium sur pieds réglables</li><li>Bloc moteur pas à pas réglable en x et en z</li><li>Support de comparateur réglable en x, y et z</li><li>Comparateur numérique à résolution de 1/100</li><li>Vérifier un arbre en quelques minutes</li></ul>
       <figure class="media banc-sc-media2" data-fx="zoom" style="--cadrage:50% 55%">
   <picture>
@@ -180,12 +180,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="notices" id="notices">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>Notices et calculs</p><h2 data-anime="lignes">Le profil, plusieurs cames, les ressorts.</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>Notices et calculs</p><h2 data-anime="lignes">Notices et <em>calculs</em>.</h2></header>
     <ul class="notices-grille" data-anime="cascade">
       <li class="notice"><span class="notice-num">01</span><h3>SmartCams « Profile »</h3><p>Le relevé de levée d&#39;une came et son profil.</p></li><li class="notice"><span class="notice-num">02</span><h3>SmartCams Multicames</h3><p>Plusieurs cames d&#39;un même arbre relevées à la suite.</p></li><li class="notice"><span class="notice-num">03</span><h3>SmartCams « Ressort »</h3><p>Le calcul des ressorts et de l&#39;affolement des soupapes.</p></li><li class="notice"><span class="notice-num">04</span><h3>SmartFlow-Cams</h3><p>Logiciel gratuit qui relie les levées relevées aux essais de débit SmartFlow.</p></li>
     </ul>
     <div class="options-sc">
-      <p class="petit-titre">Options SmartCams</p>
+      <p class="petit-titre">Les <em>options</em>.</p>
       <ul data-anime="cascade"><li><span>Rail « long » de 80 cm</span><span class="prix" data-prix>50 €</span></li><li><span>Kit paliers pour arbres de 24 mm</span><span class="prix" data-prix>50 €</span></li></ul>
       <p><a href="/contact?sujet=notice#devis" class="lien-fleche" data-libelle="Contact">Demander une notice</a></p>
     </div>
@@ -193,7 +193,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="appel fond-2" id="fin">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">Un SmartCams sur votre établi.</h2>
+    <h2 data-anime="lignes">Sur votre <em>établi</em>.</h2>
     <div>
       <p data-anime>Seul ou avec un SmartFlow : composez votre banc et demandez votre devis.</p>
       <p class="fin-actions" data-anime>
@@ -231,7 +231,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
 </footer>
 <div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton bouton--contour bouton-appel" href="tel:+33670934091"><span>Appeler</span><small>10 h à 12 h</small></a>
   <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
 </div>
 </body>

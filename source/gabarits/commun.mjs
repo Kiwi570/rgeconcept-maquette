@@ -60,7 +60,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+      ${action(c)}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -120,11 +120,17 @@ function pied(c) {
 </footer>`;
 }
 
+/* Bouton d'action de l'en-tête et de la barre : celui du site, ou celui de la page (v2 : « Demander ce devis » sur Tarifs). */
+function action(c) {
+  const a = c.page.action || c.site.actionEntete;
+  if (!a) return '';
+  return html`<a class="bouton" href="${c.url(a.page, a.ancre || '', a.params || '')}" data-libelle="${c.libelle(a.page)}"${a.params ? brut(' data-devis') : ''}>${c.t(a.texte || 'commun.actionEntete')}</a>`;
+}
+
 function barre(c) {
-  const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+  <a class="bouton bouton--contour bouton-appel" href="tel:${c.site.contact.telephoneLien}"><span>${c.t('commun.appeler')}</span><small>${c.t('commun.appelerHoraires')}</small></a>
+  ${action(c)}
 </div>`;
 }
 

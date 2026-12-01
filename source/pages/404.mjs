@@ -7,7 +7,7 @@ export default (c) => html`
 <section class="ouv-scindee introuvable" id="debut">
   <div class="ouv-texte">
     <p class="surtitre" data-anime>404</p>
-    <h1 data-anime="lignes">${c.t('introuvable.titre')}</h1>
+    <h1 data-anime="lignes">${c.tb('introuvable.titre')}</h1>
     <p class="masque-ecran-bas" data-anime>${c.t('introuvable.texte')}</p>
     <p data-anime>${c.lien('accueil', { classe: 'bouton', texte: c.t('introuvable.retour'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
     <p class="hero-info" data-info-cle data-anime>${c.lien('tarifs', { classe: 'lien-fleche', texte: c.t('commun.actionEntete') })}</p>

@@ -1,55 +1,74 @@
 /* SmartFlow SC1 : ouverture scindée (titre et prix en très grand, culasse à droite), caractéristiques,
    synoptique admission / échappement, options, source d'air, logiciel, convertisseur d'unités, FAQ, appel. */
 import { html } from '../../outils/gabarit.mjs';
+import { grillePlan, hachures } from '../gabarits/plan.mjs';
 
 export const page = { cle: 'smartflow', fichier: 'smartflow', imagePartage: 'grok/smartflow-ouverture' };
 
-/* Synoptique : aspirateur → raccord → débitmètre (élément primaire) → plateforme → adaptateur → culasse ; FCU et PC.
-   Les pointillés [data-flux] filent dans le sens de l'air (inversé en échappement). */
-const synoptique = (c) => html`<svg class="syno-svg" viewBox="0 0 600 420" aria-hidden="true">
-  <g class="syno-trait" fill="none">
-    <rect x="40" y="300" width="110" height="92" rx="14"/>
-    <path d="M150 346 H 220 Q 236 346 236 330 V 300"/>
-    <rect x="212" y="150" width="48" height="150" rx="8"/>
-    <path class="syno-element" d="M212 214 H260 M212 226 H260"/>
-    <rect x="160" y="132" width="152" height="18" rx="3"/>
-    <rect x="206" y="96" width="60" height="36" rx="4"/>
-    <path d="M186 40 H 286 V 96 H 186 Z"/>
-    <rect x="400" y="190" width="120" height="70" rx="10"/>
-    <rect x="420" y="320" width="150" height="74" rx="8"/><path d="M440 394 H 550"/>
-  </g>
-  <path class="syno-tube syno-tube--rouge" d="M260 120 C 330 120 360 205 400 205"/>
-  <path class="syno-tube syno-tube--bleu" d="M260 212 C 320 212 350 225 400 225"/>
-  <path class="syno-tube syno-tube--bleu2" d="M260 230 C 320 236 350 244 400 244"/>
-  <path class="syno-usb" d="M460 260 V 320"/>
-  <path class="syno-flux" data-flux d="M236 30 V 360 Q 236 346 220 346 H 150" pathLength="100"/>
-  <path class="syno-flux syno-flux--2" data-flux d="M226 30 V 360" pathLength="100"/>
-  <g class="syno-txt">
-    <text x="95" y="340" text-anchor="middle">${c.t('sf.syno.aspirateur')}</text>
-    <text x="272" y="182">${c.t('sf.syno.debitmetre')}</text>
-    <text x="272" y="198" class="syno-txt--doux">${c.t('sf.syno.element')}</text>
-    <text x="300" y="70">${c.t('sf.syno.piece')}</text>
-    <text x="460" y="230" text-anchor="middle" class="syno-fort">${c.t('sf.syno.fcu')}</text>
-    <text x="495" y="362" text-anchor="middle">${c.t('sf.syno.pc')}</text>
-    <text x="470" y="296" class="syno-txt--doux">${c.t('sf.syno.usb')}</text>
-  </g>
-</svg>`;
+/* Synoptique vertical en « plan technique sur graphite » (v2, viewBox 480 × 600) : culasse, plaque et cylindre adaptateur,
+   plateforme, débitmètre et son élément primaire, raccord, aspirateur ; capteurs de pression vers le FCU, USB vers le PC.
+   Les pointillés [data-flux] filent dans le sens de l'air (inversé en échappement). Étiquettes en HTML, lisibles à toute taille. */
+const ETIQUETTES_SYNO = [
+  ['piece', 284, 70, ''], ['adaptateur', 212, 150, ''], ['plateforme', 312, 181, ''], ['debitmetre', 136, 276, 'fin'],
+  ['capteurs', 214, 336, ''], ['fcu', 383, 257, 'milieu fort'], ['usb', 396, 356, 'doux'], ['pc', 389, 520, 'milieu'], ['aspirateur', 202, 524, ''],
+];
+const synoptique = (c) => html`<div class="plan syno-plan">
+  <svg class="syno-svg" viewBox="0 0 480 600" aria-hidden="true">
+    <defs>
+      ${grillePlan('syno-grille')}${hachures('syno-hachure')}
+      <linearGradient id="syno-bloc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26303A"/><stop offset="1" stop-color="#161C22"/></linearGradient>
+      <linearGradient id="syno-tube" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B4853"/><stop offset=".5" stop-color="#6F808C"/><stop offset="1" stop-color="#2C363F"/></linearGradient>
+      <marker id="syno-fleche" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#BAD9EA"/></marker>
+    </defs>
+    <rect width="480" height="600" fill="url(#syno-grille)"/>
+    <g class="syno-pieces">
+      <rect x="70" y="40" width="200" height="74" fill="url(#syno-bloc)"/>
+      <rect x="70" y="40" width="200" height="74" fill="url(#syno-hachure)"/>
+      <path class="syno-conduit" d="M96 40C96 78 128 98 156 114H184C160 92 132 74 132 40Z"/>
+      <rect x="110" y="114" width="120" height="8" fill="url(#syno-bloc)"/>
+      <rect x="140" y="122" width="8" height="52" fill="url(#syno-tube)"/><rect x="192" y="122" width="8" height="52" fill="url(#syno-tube)"/>
+      <rect x="40" y="174" width="110" height="14" fill="url(#syno-bloc)"/><rect x="190" y="174" width="110" height="14" fill="url(#syno-bloc)"/>
+      <rect x="40" y="174" width="110" height="14" fill="url(#syno-hachure)"/><rect x="190" y="174" width="110" height="14" fill="url(#syno-hachure)"/>
+      <rect x="146" y="188" width="6" height="196" fill="url(#syno-tube)"/><rect x="188" y="188" width="6" height="196" fill="url(#syno-tube)"/>
+      <path d="M146 384H194L186 404H154Z" fill="url(#syno-bloc)"/>
+      <rect x="194" y="228" width="10" height="4"/><rect x="194" y="264" width="10" height="4"/><rect x="194" y="302" width="10" height="4"/>
+      <rect x="318" y="214" width="130" height="86" rx="10" fill="url(#syno-bloc)"/>
+      <rect x="40" y="470" width="150" height="96" rx="18" fill="url(#syno-bloc)"/>
+      <path d="M58 470V462H172V470"/>
+      <circle cx="64" cy="572" r="8" fill="#0B0E11"/><circle cx="166" cy="572" r="8" fill="#0B0E11"/>
+      <rect x="330" y="410" width="118" height="74" rx="6" fill="#10151A"/>
+      <path d="M318 484H460L452 496H326Z" fill="url(#syno-bloc)"/>
+    </g>
+    <path class="syno-element" d="M152 282H164V288H152Z M176 282H188V288H176Z"/>
+    <path class="syno-ecran" d="M340 470C360 466 372 450 386 438C400 428 420 424 438 422"/>
+    <path class="syno-flexible-ext" d="M170 404C170 440 122 446 112 470"/>
+    <path class="syno-flexible" d="M170 404C170 440 122 446 112 470"/>
+    <path class="syno-tube syno-tube--rouge" d="M204 230C252 230 272 236 318 236"/>
+    <path class="syno-tube syno-tube--bleu" d="M204 266C252 266 272 258 318 258"/>
+    <path class="syno-tube syno-tube--bleu2" d="M204 304C252 304 272 280 318 280"/>
+    <path class="syno-usb" d="M383 300V410"/>
+    <path class="syno-flux" data-flux d="M114 0V34C114 76 136 98 166 116V400C166 436 126 444 114 470V540" pathLength="100"/>
+    <path class="syno-flux syno-flux--2" data-flux d="M124 0V34C124 72 146 94 176 116V400C176 440 132 448 122 470V530" pathLength="100"/>
+    <g class="syno-entree"><path d="M60 6V32" marker-end="url(#syno-fleche)"/></g>
+  </svg>
+  ${ETIQUETTES_SYNO.map(([k, x, y, cl]) => html`<span class="etiquette-plan${cl ? ' ' + cl.split(' ').map((v) => 'etiquette-plan--' + v).join(' ') : ''}" style="--x:${(x / 4.8).toFixed(2)}%;--y:${(y / 6).toFixed(2)}%">${c.t(`sf.syno.${k}`)}${k === 'debitmetre' ? html`<small>${c.t('sf.syno.element')}</small>` : ''}</span>`)}
+</div>`;
 
 export default (c) => {
   const A = (n) => c.donnees.images[n]?.alt || '';
-  const opt = (n, img, ids) => html`<article class="option-carte">
-    ${c.media({ nom: img, alt: A(img), classe: 'option-media', sizes: '(max-width: 760px) 100vw, 30vw' })}
+  const opt = (n, img, ids, vedette = false) => html`<li class="option-carte${vedette ? ' option-carte--vedette' : ''}">
+    ${c.media({ nom: img, alt: A(img), classe: 'option-media photo-client', sizes: vedette ? '(max-width: 760px) 80vw, 46vw' : '(max-width: 760px) 80vw, 23vw' })}
     <div class="option-corps">
       <h3>${c.t(`sf.options.o${n}`)}</h3>
       <p>${c.t(`sf.options.o${n}d`)}</p>
       <p class="option-pied"><span class="prix" data-prix>${c.t(`sf.options.o${n}p`)}</span>${c.lien('tarifs', { params: `banc=sc1&options=${ids}`, classe: 'lien-fleche', texte: c.t('sf.options.ajouter') })}</p>
     </div>
-  </article>`;
+  </li>`;
   return html`
 <section class="ouv-scindee ouv-prix" id="debut">
   <div class="ouv-texte">
     <p class="surtitre" data-anime>${c.t('sf.surtitre')}</p>
-    <h1 data-anime="lettres">${c.t('sf.titre')}</h1>
+    <h1 data-anime="lettres">${c.tb('sf.titre')}</h1>
     <p class="ouv-grand-prix" data-info-cle data-effet="prix-ouverture"><span data-compteur="975">975</span> <small>€</small><span class="ouv-prix-legende">${c.t('sf.prixLegende')}</span></p>
     <p class="masque-ecran-tres-bas" data-anime>${c.t('sf.texte')}</p>
     <p class="ouv-actions" data-anime>
@@ -62,7 +81,7 @@ export default (c) => {
 
 <section class="mesures fond-2" id="mesures">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.mesures.surtitre')}</p><h2 data-anime="lignes">${c.t('sf.mesures.titre')}</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.mesures.surtitre')}</p><h2 data-anime="lignes">${c.tb('sf.mesures.titre')}</h2><p class="chapeau" data-anime>${c.t('sf.mesures.chapeau')}</p></header>
     <dl class="tuiles" data-anime="cascade" data-visuel>
       ${[1, 2, 3, 4, 5, 6, 7, 8].map((n) => html`<div class="tuile"><dd>${c.t(`sf.mesures.m${n}`)}</dd><dt>${c.t(`sf.mesures.m${n}l`)}</dt></div>`)}
     </dl>
@@ -73,7 +92,7 @@ export default (c) => {
   <div class="conteneur syno-grille">
     <div class="syno-texte">
       <p class="surtitre" data-anime>${c.t('sf.syno.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('sf.syno.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('sf.syno.titre')}</h2><p class="chapeau" data-anime>${c.t('sf.syno.chapeau')}</p>
       <p data-anime>${c.t('sf.syno.texte')}</p>
       <div class="bascule" role="group" aria-label="${c.s('sf.syno.region')}" data-anime>
         <button type="button" class="bascule-bouton" data-mode="adm" aria-pressed="true">${c.t('sf.syno.adm')}</button>
@@ -92,20 +111,29 @@ export default (c) => {
 
 <section class="options fond-2" id="options">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.options.surtitre')}</p><h2 data-anime="lignes">${c.t('sf.options.titre')}</h2></header>
-    <div class="options-grille" data-anime="cascade">
-      ${opt(1, 'opt-regulation-kit', 'fcu4')}
-      ${opt(2, 'opt-pitot-lot', 'pitot,fcu3')}
-      ${opt(3, 'opt-inversion', 'croisement')}
-      ${opt(4, 'opt-cylindre', 'adaptateur')}
-      ${opt(5, 'opt-plateforme', 'plateforme')}
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.options.surtitre')}</p><h2 data-anime="lignes">${c.tb('sf.options.titre')}</h2><p class="chapeau" data-anime>${c.t('sf.options.chapeau')}</p></header>
+    <div class="carrousel carrousel--options" data-carrousel>
+      <div class="carrousel-tete carrousel-tete--telephone">
+        <span class="carrousel-compte" data-carrousel-compte aria-hidden="true">01 / 05</span>
+        <div class="carrousel-boutons">
+          <button type="button" class="carrousel-bouton" data-carrousel-pas="-1" aria-label="${c.s('sf.options.precedent')}">←</button>
+          <button type="button" class="carrousel-bouton" data-carrousel-pas="1" aria-label="${c.s('sf.options.suivant')}">→</button>
+        </div>
+      </div>
+      <ul class="options-grille" data-carrousel-piste data-galerie data-anime="cascade" aria-label="${c.s('sf.options.surtitre')}">
+        ${opt(1, 'opt-regulation-kit', 'fcu4', true)}
+        ${opt(2, 'opt-pitot-lot', 'pitot')}
+        ${opt(3, 'opt-inversion', 'croisement')}
+        ${opt(4, 'opt-cylindre', 'adaptateur')}
+        ${opt(5, 'opt-plateforme', 'plateforme')}
+      </ul>
     </div>
   </div>
 </section>
 
 <section class="source-sf" id="source">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.source.surtitre')}</p><h2 data-anime="lignes">${c.t('sf.source.titre')}</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sf.source.surtitre')}</p><h2 data-anime="lignes">${c.tb('sf.source.titre')}</h2><p class="chapeau" data-anime>${c.t('sf.source.chapeau')}</p></header>
     <div class="duo">
       <article class="duo-carte" data-anime>
         ${c.media({ nom: 'source-aspirateur', alt: A('source-aspirateur'), classe: 'duo-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="zoom"' })}
@@ -128,7 +156,7 @@ export default (c) => {
   <div class="conteneur logiciel-sf-grille">
     <div>
       <p class="surtitre" data-anime>${c.t('sf.logiciel.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('sf.logiciel.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('sf.logiciel.titre')}</h2>
       <p data-anime>${c.t('sf.logiciel.texte')}</p>
       <ul class="liste-coches" data-anime="cascade"><li>${c.t('sf.logiciel.f1')}</li><li>${c.t('sf.logiciel.f2')}</li><li>${c.t('sf.logiciel.f3')}</li><li>${c.t('sf.logiciel.f4')}</li><li>${c.t('sf.logiciel.f5')}</li></ul>
     </div>
@@ -147,7 +175,7 @@ export default (c) => {
   <div class="conteneur unites-grille">
     <div>
       <p class="surtitre" data-anime>${c.t('sf.unites.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('sf.unites.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('sf.unites.titre')}</h2>
       <p data-anime>${c.t('sf.unites.texte')}</p>
       <p class="note">${c.t('sf.unites.rappel')}</p>
     </div>
@@ -167,7 +195,7 @@ export default (c) => {
 
 <section class="faq-sf theme-clair" id="faq">
   <div class="conteneur faq-grille">
-    <header><p class="surtitre" data-anime>${c.t('sf.faq.surtitre')}</p><h2 data-anime="lignes">${c.t('sf.faq.titre')}</h2></header>
+    <header><p class="surtitre" data-anime>${c.t('sf.faq.surtitre')}</p><h2 data-anime="lignes">${c.tb('sf.faq.titre')}</h2></header>
     <div class="faq-liste" data-anime="cascade">
       ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
     </div>
@@ -176,7 +204,7 @@ export default (c) => {
 
 <section class="appel fond-2" id="fin">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">${c.t('sf.fin.titre')}</h2>
+    <h2 data-anime="lignes">${c.tb('sf.fin.titre')}</h2>
     <div>
       <p data-anime>${c.t('sf.fin.texte')}</p>
       <p class="fin-actions" data-anime>

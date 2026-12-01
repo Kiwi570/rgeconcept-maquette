@@ -2,7 +2,8 @@
    liste complète des prix filtrable, commande en quatre étapes, livraison, garantie et SAV, appel. */
 import { html, brut } from '../../outils/gabarit.mjs';
 
-export const page = { cle: 'tarifs', fichier: 'tarifs', imagePartage: 'sf-fcu', css: ['composeur-de-formule'] };
+/* v2 : sur cette page, l'en-tête et la barre du téléphone proposent « Demander ce devis » (on compose déjà ici). */
+export const page = { cle: 'tarifs', fichier: 'tarifs', imagePartage: 'sf-fcu', css: ['composeur-de-formule'], action: { page: 'contact', ancre: 'devis', params: 'sujet=devis', texte: 'commun.actionTarifs' } };
 
 const FLOW = ['sc1', 'elec', 'deux'], CAMS = ['ac1', 'deux'];
 
@@ -29,14 +30,14 @@ export default (c) => {
   <div class="conteneur">
     <div class="cdf__tete">
       <p class="surtitre" data-anime>${c.t('tar.surtitre')}</p>
-      <h1 class="cdf__titre" id="cdf-titre" data-anime="lignes">${c.t('tar.titre')}</h1>
+      <h1 class="cdf__titre" id="cdf-titre" data-anime="lignes">${c.tb('tar.titre')}</h1>
       <p class="cdf__intro masque-ecran-tres-bas" data-anime>${c.t('tar.texte')}</p>
-      <p class="cdf__tete-actions"><span class="hero-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>${c.t('tar.info')}</span>${c.lien('contact', { ancre: 'devis', params: 'sujet=devis', classe: 'bouton', texte: c.t('tar.composeur.envoyer'), attrs: 'data-action-principale data-devis data-survol="magnetique"' })}</p>
+      <p class="cdf__tete-actions"><span class="hero-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>${c.t('tar.info')}</span><a class="lien-fleche" href="#liste" data-action-principale>${c.t('tar.voirListe')}</a></p>
     </div>
     <div class="cdf__grille">
       <form class="cdf__form" novalidate>
         <fieldset class="cdf__groupe">
-          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">1</span>${c.t('tar.composeur.base')}</legend>
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true"></span>${c.t('tar.composeur.base')}</legend>
           <div class="cdf__choix-liste">
             ${choix('radio', 'base', 'sc1', art('sc1').nom, art('sc1').detail, true)}
             ${choix('radio', 'base', 'ac1', art('ac1').nom, art('ac1').detail)}
@@ -45,26 +46,28 @@ export default (c) => {
           </div>
         </fieldset>
         <fieldset class="cdf__groupe">
-          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">2</span>${c.t('tar.composeur.options')}</legend>
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true"></span>${c.t('tar.composeur.options')}</legend>
           <div class="cdf__choix-liste">
             ${['fcu4', 'pitot', 'fcu3', 'fcu2', 'croisement', 'plateforme', 'adaptateur', 'plaque'].map(optA)}
-            <label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="cylindre"><span class="cdf__carte"><b class="cdf__nom">${art('cylindre').nom}</b><small>${art('cylindre').detail}</small><span class="cdf__prix" data-prix></span></span></label>
-          </div>
-          <div class="cdf__qte">
-            <label for="cdf-cylindres">${c.t('tar.composeur.quantite')} <small>${c.t('tar.composeur.bornes')}</small></label>
-            <div class="cdf__pas">
-              <button type="button" data-pas="-1" aria-label="${c.s('tar.composeur.moins')}">−</button>
-              <input id="cdf-cylindres" name="cylindres" type="number" min="1" max="6" step="1" value="1" inputmode="numeric" data-unites="cylindre|cylindres">
-              <button type="button" data-pas="1" aria-label="${c.s('tar.composeur.plus')}">+</button>
+            <div class="cdf__cyl">
+              <label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="cylindre"><span class="cdf__carte"><b class="cdf__nom">${art('cylindre').nom}</b><small>${art('cylindre').detail}</small><span class="cdf__prix" data-prix></span></span></label>
+              <div class="cdf__qte">
+                <label for="cdf-cylindres">${c.t('tar.composeur.quantite')} <small>${c.t('tar.composeur.bornes')}</small></label>
+                <div class="cdf__pas">
+                  <button type="button" data-pas="-1" aria-label="${c.s('tar.composeur.moins')}">−</button>
+                  <input id="cdf-cylindres" name="cylindres" type="number" min="1" max="6" step="1" value="1" inputmode="numeric" data-unites="cylindre|cylindres">
+                  <button type="button" data-pas="1" aria-label="${c.s('tar.composeur.plus')}">+</button>
+                </div>
+              </div>
             </div>
           </div>
         </fieldset>
         <fieldset class="cdf__groupe">
-          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">3</span>${c.t('tar.composeur.optionsCams')}</legend>
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true"></span>${c.t('tar.composeur.optionsCams')}</legend>
           <div class="cdf__choix-liste">${['rail', 'paliers'].map(optA)}</div>
         </fieldset>
         <fieldset class="cdf__groupe">
-          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">4</span>${c.t('tar.composeur.logiciels')}</legend>
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true"></span>${c.t('tar.composeur.logiciels')}</legend>
           <div class="cdf__choix-liste">${['sfvel', 'sfcams'].map(optA)}</div>
         </fieldset>
         <div class="cdf__mini" aria-hidden="true">
@@ -87,7 +90,7 @@ export default (c) => {
 
 <section class="liste-prix theme-clair" id="liste">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('tar.liste.surtitre')}</p><h2 data-anime="lignes">${c.t('tar.liste.titre')}</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('tar.liste.surtitre')}</p><h2 data-anime="lignes">${c.tb('tar.liste.titre')}</h2></header>
     <div class="filtres" role="group" aria-label="${c.s('tar.liste.surtitre')}" data-anime>
       <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">${c.t('tar.liste.tous')}</button>
       ${T.familles.map((f) => html`<button type="button" class="filtre" data-filtre="${f.cle}" aria-pressed="false">${f.nom}</button>`)}
@@ -105,7 +108,7 @@ export default (c) => {
 
 <section class="commande" id="commande">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('tar.commande.surtitre')}</p><h2 data-anime="lignes">${c.t('tar.commande.titre')}</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('tar.commande.surtitre')}</p><h2 data-anime="lignes">${c.tb('tar.commande.titre')}</h2></header>
     <ol class="etapes-cmd" data-anime="cascade" data-visuel>
       ${[1, 2, 3, 4].map((n) => html`<li><span class="etape-num">0${n}</span><h3>${c.t(`tar.commande.e${n}`)}</h3><p>${c.t(`tar.commande.e${n}t`)}</p></li>`)}
     </ol>
@@ -122,7 +125,7 @@ export default (c) => {
   <div class="conteneur garantie-grille">
     <div>
       <p class="surtitre" data-anime>${c.t('tar.garantie.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('tar.garantie.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('tar.garantie.titre')}</h2><p class="chapeau" data-anime>${c.t('tar.garantie.chapeau')}</p>
       <p class="note" data-anime>${c.t('tar.garantie.note')}</p>
     </div>
     <ul class="liste-coches" data-anime="cascade">${[1, 2, 3, 4, 5].map((n) => html`<li>${c.t(`tar.garantie.l${n}`)}</li>`)}</ul>
@@ -131,7 +134,7 @@ export default (c) => {
 
 <section class="appel" id="fin">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">${c.t('tar.fin.titre')}</h2>
+    <h2 data-anime="lignes">${c.tb('tar.fin.titre')}</h2>
     <div>
       <p data-anime>${c.t('tar.fin.texte')}</p>
       <p class="fin-actions" data-anime>

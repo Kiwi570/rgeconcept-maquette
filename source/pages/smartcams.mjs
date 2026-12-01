@@ -19,25 +19,25 @@ export default (c) => {
   <div class="conteneur ouv-bandeau-tete">
     <div>
       <p class="surtitre" data-anime>${c.t('sc.surtitre')}</p>
-      <h1 data-anime="lettres">${c.t('sc.titre')}</h1>
+      <h1 data-anime="lettres">${c.tb('sc.titre')}</h1>
     </div>
-    <div class="ouv-bandeau-cote">
-      <p class="ouv-grand-prix" data-info-cle data-effet="prix-ouverture"><span data-compteur="995">995</span> <small>€</small><span class="ouv-prix-legende">${c.t('sc.prixLegende')}</span></p>
-      <p class="ouv-actions" data-anime>
-        ${c.lien('tarifs', { params: 'banc=ac1', classe: 'bouton', texte: c.t('sc.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
-        <a class="bouton bouton--contour masque-ecran-tres-bas" href="#came" data-survol="magnetique">${c.t('sc.action2')}</a>
-      </p>
-    </div>
+    <p class="ouv-grand-prix" data-info-cle data-effet="prix-ouverture"><span data-compteur="995">995</span> <small>€</small><span class="ouv-prix-legende">${c.t('sc.prixLegende')}</span></p>
   </div>
   ${c.media({ nom: 'grok/smartcams-ouverture', alt: A('grok/smartcams-ouverture'), cadrage: '50% 50%', priorite: true, classe: 'bandeau-media', sizes: '100vw', attrs: 'data-fx="zoom" data-fx-force="10" data-iris-centre' })}
-  <p class="conteneur ouv-bandeau-texte masque-ecran-bas" data-anime>${c.t('sc.texte')}</p>
+  <div class="conteneur ouv-bandeau-pied">
+    <p class="ouv-bandeau-texte masque-ecran-bas">${c.t('sc.texte')}</p>
+    <p class="ouv-actions">
+      ${c.lien('tarifs', { params: 'banc=ac1', classe: 'bouton', texte: c.t('sc.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
+      <a class="bouton bouton--contour masque-ecran-tres-bas" href="#came" data-survol="magnetique">${c.t('sc.action2')}</a>
+    </p>
+  </div>
 </section>
 
 <section class="came" id="came" data-scene data-effet="came">
   <div class="came-cadre conteneur" data-collant>
     <div class="came-texte">
       <p class="surtitre">${c.t('sc.came.surtitre')}</p>
-      <h2 class="principe-titre">${c.t('sc.came.titre')}</h2>
+      <h2 class="principe-titre">${c.tb('sc.came.titre')}</h2>
       <p class="masque-ecran-bas">${c.t('sc.came.texte')}</p>
       <dl class="came-chiffres">
         <div><dd>${c.t('sc.came.pas')}</dd><dt>${c.t('sc.came.pasL')}</dt></div>
@@ -72,7 +72,7 @@ export default (c) => {
     ${c.media({ nom: 'sc-banc-arbre', alt: A('sc-banc-arbre'), cadrage: '50% 50%', classe: 'banc-sc-media', sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-anime="rideau"' })}
     <div>
       <p class="surtitre" data-anime>${c.t('sc.banc.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('sc.banc.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('sc.banc.titre')}</h2>
       <ul class="liste-tirets" data-anime="cascade"><li>${c.t('sc.banc.l1')}</li><li>${c.t('sc.banc.l2')}</li><li>${c.t('sc.banc.l3')}</li><li>${c.t('sc.banc.l4')}</li><li>${c.t('sc.banc.l5')}</li></ul>
       ${c.media({ nom: 'sc-banc', alt: A('sc-banc'), cadrage: '50% 55%', classe: 'banc-sc-media2', sizes: '(max-width: 760px) 100vw, 30vw', attrs: 'data-fx="zoom"' })}
     </div>
@@ -81,12 +81,12 @@ export default (c) => {
 
 <section class="notices" id="notices">
   <div class="conteneur">
-    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sc.logiciels.surtitre')}</p><h2 data-anime="lignes">${c.t('sc.logiciels.titre')}</h2></header>
+    <header class="tete-section"><p class="surtitre" data-anime>${c.t('sc.logiciels.surtitre')}</p><h2 data-anime="lignes">${c.tb('sc.logiciels.titre')}</h2></header>
     <ul class="notices-grille" data-anime="cascade">
       ${[1, 2, 3, 4].map((n) => html`<li class="notice"><span class="notice-num">0${n}</span><h3>${c.t(`sc.logiciels.d${n}`)}</h3><p>${c.t(`sc.logiciels.d${n}t`)}</p></li>`)}
     </ul>
     <div class="options-sc">
-      <p class="petit-titre">${c.t('sc.options.titre')}</p>
+      <p class="petit-titre">${c.tb('sc.options.titre')}</p>
       <ul data-anime="cascade"><li><span>${c.t('sc.options.rail')}</span><span class="prix" data-prix>${c.t('sc.options.railP')}</span></li><li><span>${c.t('sc.options.paliers')}</span><span class="prix" data-prix>${c.t('sc.options.paliersP')}</span></li></ul>
       <p>${c.lien('contact', { ancre: 'devis', params: 'sujet=notice', classe: 'lien-fleche', texte: c.t('sc.logiciels.demander') })}</p>
     </div>
@@ -95,7 +95,7 @@ export default (c) => {
 
 <section class="appel fond-2" id="fin">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">${c.t('sc.fin.titre')}</h2>
+    <h2 data-anime="lignes">${c.tb('sc.fin.titre')}</h2>
     <div>
       <p data-anime>${c.t('sc.fin.texte')}</p>
       <p class="fin-actions" data-anime>

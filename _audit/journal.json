@@ -102,6 +102,59 @@
       ],
       "grilleDispenses": {},
       "notes": "Images Grok reçues 4 min après le document ; arbre à cames régénéré par l'utilisateur pendant la construction."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "smartflow",
+        "smartcams",
+        "realisations",
+        "tarifs",
+        "contact",
+        "404"
+      ],
+      "note": "heures approximatives, reconstituées d'après les fichiers et les passes d'audit",
+      "etapes": [
+        {
+          "etape": "audit expérience et design de la v1 (rapport illustré)",
+          "budget": 60,
+          "debut": "2026-12-01T13:25:00+01:00",
+          "fin": "2026-12-01T14:25:00+01:00"
+        },
+        {
+          "etape": "v2 : essai de l'ouverture, schémas, photos, accueil",
+          "budget": 60,
+          "debut": "2026-12-01T14:27:00+01:00",
+          "fin": "2026-12-01T15:00:00+01:00"
+        },
+        {
+          "etape": "v2 : pages intérieures et défauts du tableau",
+          "budget": 30,
+          "debut": "2026-12-01T15:00:00+01:00",
+          "fin": "2026-12-01T15:12:00+01:00"
+        },
+        {
+          "etape": "audit, corrections, passe des formats",
+          "budget": 45,
+          "debut": "2026-12-01T15:12:00+01:00",
+          "fin": "2026-12-01T15:51:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T15:51:00+01:00",
+          "fin": "2026-12-01T15:56:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix des chantiers de la v2",
+          "debut": "2026-12-01T14:25:00+01:00",
+          "fin": "2026-12-01T14:27:00+01:00"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F1215">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="ouv-scindee introuvable" id="debut">
   <div class="ouv-texte">
     <p class="surtitre" data-anime>404</p>
-    <h1 data-anime="lignes">Ce conduit ne mène nulle part.</h1>
+    <h1 data-anime="lignes">Ce conduit ne mène <em>nulle part</em>.</h1>
     <p class="masque-ecran-bas" data-anime>La page demandée n&#39;existe pas, ou plus. Le banc, lui, est toujours là.</p>
     <p data-anime><a href="/" class="bouton" data-libelle="Accueil" data-action-principale data-survol="magnetique">Retour à l&#39;accueil</a></p>
     <p class="hero-info" data-info-cle data-anime><a href="/tarifs" class="lien-fleche" data-libelle="Tarifs">Composer mon banc</a></p>
@@ -147,7 +147,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
 </footer>
 <div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton bouton--contour bouton-appel" href="tel:+33670934091"><span>Appeler</span><small>10 h à 12 h</small></a>
   <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
 </div>
 </body>

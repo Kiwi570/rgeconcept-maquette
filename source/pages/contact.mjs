@@ -15,7 +15,7 @@ export default (c) => {
 <section class="ouv-scindee ouv-contact" id="debut">
   <div class="ouv-texte">
     <p class="surtitre" data-anime>${c.t('con.surtitre')}</p>
-    <h1 data-anime="lignes">${c.t('con.titre')}</h1>
+    <h1 data-anime="lignes">${c.tb('con.titre')}</h1>
     <p data-anime>${c.t('con.texte')}</p>
     <p class="ouv-actions" data-anime><a class="bouton" href="#devis" data-action-principale data-survol="magnetique">${c.t('con.action')}</a></p>
     <p class="hero-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>${c.t('con.info')}</p>
@@ -32,7 +32,7 @@ export default (c) => {
   <div class="conteneur devis-grille">
     <div>
       <p class="surtitre" data-anime>${c.t('con.form.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('con.form.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('con.form.titre')}</h2>
       <p data-anime>${c.t('con.form.texte')}</p>
       <p class="note" data-anime>${c.t('con.form.simule')}</p>
     </div>
@@ -66,7 +66,7 @@ export default (c) => {
   <div class="conteneur acces-grille">
     <div>
       <p class="surtitre" data-anime>${c.t('con.acces.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('con.acces.titre')}</h2>
+      <h2 data-anime="lignes">${c.tb('con.acces.titre')}</h2><p class="chapeau" data-anime>${c.t('con.acces.chapeau')}</p>
       <p data-anime>${c.t('con.acces.texte')}</p>
     </div>
     <figure class="carte carte--trets" data-effet="carte-trets" data-visuel>
@@ -86,7 +86,7 @@ export default (c) => {
 
 <section class="sav-contact fond-2" id="sav">
   <div class="conteneur appel-grille">
-    <h2 data-anime="lignes">${c.t('con.sav.titre')}</h2>
+    <h2 data-anime="lignes">${c.tb('con.sav.titre')}</h2>
     <div>
       <p data-anime>${c.t('con.sav.texte')}</p>
       <p class="fin-actions" data-anime>${c.lien('tarifs', { ancre: 'garantie', classe: 'lien-fleche', texte: c.t('con.sav.lien') })}</p>

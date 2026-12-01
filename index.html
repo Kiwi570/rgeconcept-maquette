@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules/vue-eclatee.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules/vue-eclatee.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0F1215">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -123,20 +123,36 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </p>
     <p class="hero-info" data-info-cle data-anime="gsap"><span class="point-vif" aria-hidden="true"></span>SmartFlow SC1 : 975 €, logiciel compris</p>
   </div>
-  <div class="jauge" data-iris-centre="disque" data-effet="jauge" role="img" aria-label="Jauge de pression d&#39;essai : 28 pouces d&#39;eau">
-    <svg viewBox="0 0 200 200" aria-hidden="true">
-      <circle class="jauge-fond" cx="100" cy="100" r="84"/>
-      <circle class="jauge-arc" data-jauge-arc cx="100" cy="100" r="84" pathLength="100"/>
-      <g class="jauge-graduations"><line x1="44.6" y1="132.0" x2="34.2" y2="138.0"/><line x1="33.4" y1="121.6" x2="27.7" y2="123.5"/><line x1="30.4" y1="107.3" x2="24.4" y2="107.9"/><line x1="30.4" y1="92.7" x2="24.4" y2="92.1"/><line x1="33.4" y1="78.4" x2="27.7" y2="76.5"/><line x1="44.6" y1="68.0" x2="34.2" y2="62.0"/><line x1="48.0" y1="53.2" x2="43.5" y2="49.1"/><line x1="58.9" y1="43.4" x2="55.3" y2="38.5"/><line x1="71.5" y1="36.1" x2="69.1" y2="30.6"/><line x1="85.4" y1="31.5" x2="84.2" y2="25.7"/><line x1="100.0" y1="36.0" x2="100.0" y2="24.0"/><line x1="114.6" y1="31.5" x2="115.8" y2="25.7"/><line x1="128.5" y1="36.1" x2="130.9" y2="30.6"/><line x1="141.1" y1="43.4" x2="144.7" y2="38.5"/><line x1="152.0" y1="53.2" x2="156.5" y2="49.1"/><line x1="155.4" y1="68.0" x2="165.8" y2="62.0"/><line x1="166.6" y1="78.4" x2="172.3" y2="76.5"/><line x1="169.6" y1="92.7" x2="175.6" y2="92.1"/><line x1="169.6" y1="107.3" x2="175.6" y2="107.9"/><line x1="166.6" y1="121.6" x2="172.3" y2="123.5"/><line x1="155.4" y1="132.0" x2="165.8" y2="138.0"/></g>
-    </svg>
-    <span class="jauge-texte"><b class="jauge-valeur" data-jauge-valeur>28,0</b><span class="jauge-unite">&quot;H2O</span><span class="jauge-legende">pression d&#39;essai américaine</span></span>
+  <div class="essai" data-essai>
+    <div class="essai-fiche" aria-hidden="true">
+      <p class="essai-etat" data-essai-etat>Maintenez la jauge</p>
+      <p class="essai-debit"><span class="essai-l">Débit</span><b data-essai-debit>0,0</b><span class="essai-u">CFM</span></p>
+      <svg class="essai-courbe" viewBox="0 0 160 60" aria-hidden="true">
+        <path class="essai-axes" d="M6 4V54H156"/>
+        <path class="essai-guide" d="M6.0 54.0 L11.4 45.3 L16.7 41.7 L22.1 38.9 L27.4 36.6 L32.8 34.6 L38.1 32.7 L43.5 31.0 L48.9 29.4 L54.2 27.9 L59.6 26.5 L64.9 25.2 L70.3 23.9 L75.6 22.7 L81.0 21.5 L86.4 20.3 L91.7 19.2 L97.1 18.2 L102.4 17.1 L107.8 16.1 L113.1 15.1 L118.5 14.2 L123.9 13.2 L129.2 12.3 L134.6 11.4 L139.9 10.5 L145.3 9.7 L150.6 8.8 L156.0 8.0"/>
+        <path class="essai-trace" data-essai-trace d="M6 54"/>
+        <circle class="essai-point" data-essai-point cx="6" cy="54" r="3.5"/>
+      </svg>
+      <p class="essai-mention">Essai illustratif</p>
+    </div>
+    <button type="button" class="jauge" data-iris-centre="disque" data-effet="jauge" data-grille="manipuler" data-essai-bouton aria-label="Lancer un essai illustratif : maintenez la jauge appuyée" data-en-cours="Essai en cours" data-retombe="Relâché : l&#39;air retombe" data-fini="Maintenez pour relancer">
+      <span class="jauge-anneau" aria-hidden="true"></span>
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="jauge-fond" cx="100" cy="100" r="84"/>
+        <circle class="jauge-arc" data-jauge-arc cx="100" cy="100" r="84" pathLength="100"/>
+        <g class="jauge-graduations"><line x1="44.6" y1="132.0" x2="34.2" y2="138.0"/><line x1="33.4" y1="121.6" x2="27.7" y2="123.5"/><line x1="30.4" y1="107.3" x2="24.4" y2="107.9"/><line x1="30.4" y1="92.7" x2="24.4" y2="92.1"/><line x1="33.4" y1="78.4" x2="27.7" y2="76.5"/><line x1="44.6" y1="68.0" x2="34.2" y2="62.0"/><line x1="48.0" y1="53.2" x2="43.5" y2="49.1"/><line x1="58.9" y1="43.4" x2="55.3" y2="38.5"/><line x1="71.5" y1="36.1" x2="69.1" y2="30.6"/><line x1="85.4" y1="31.5" x2="84.2" y2="25.7"/><line x1="100.0" y1="36.0" x2="100.0" y2="24.0"/><line x1="114.6" y1="31.5" x2="115.8" y2="25.7"/><line x1="128.5" y1="36.1" x2="130.9" y2="30.6"/><line x1="141.1" y1="43.4" x2="144.7" y2="38.5"/><line x1="152.0" y1="53.2" x2="156.5" y2="49.1"/><line x1="155.4" y1="68.0" x2="165.8" y2="62.0"/><line x1="166.6" y1="78.4" x2="172.3" y2="76.5"/><line x1="169.6" y1="92.7" x2="175.6" y2="92.1"/><line x1="169.6" y1="107.3" x2="175.6" y2="107.9"/><line x1="166.6" y1="121.6" x2="172.3" y2="123.5"/><line x1="155.4" y1="132.0" x2="165.8" y2="138.0"/></g>
+      </svg>
+      <span class="jauge-texte" aria-hidden="true"><b class="jauge-valeur" data-jauge-valeur>0,0</b><span class="jauge-unite">&quot;H2O</span></span>
+    </button>
+    <p class="visuellement-cache" aria-live="polite" data-essai-annonce></p>
   </div>
 </section>
 <section class="bancs fond-2" id="bancs">
   <div class="conteneur">
     <header class="tete-section">
       <p class="surtitre" data-anime>Deux bancs, un même logiciel</p>
-      <h2 data-anime="lignes">Le débit d&#39;une culasse, la levée d&#39;une came.</h2>
+      <h2 data-anime="lignes">Culasse ou <em>arbre à cames</em>.</h2>
+      <p class="chapeau" data-anime>Le débit d&#39;une culasse ou la levée d&#39;une came : deux bancs en kit, un même logiciel.</p>
     </header>
     <div class="bancs-grille" data-anime="cascade">
       <article class="banc-carte" data-survol="incline" data-survol-force="4">
@@ -182,41 +198,56 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="principe-cadre conteneur" data-collant>
     <div class="principe-texte">
       <p class="surtitre">Comment ça marche</p>
-      <h2 class="principe-titre">L&#39;air traverse la culasse, le banc mesure.</h2>
+      <h2 class="principe-titre">L'air passe, le banc <em>mesure</em>.</h2>
       <ol class="etapes">
         <li data-etape="0"><strong>La source d&#39;air</strong><span class="masque-ecran-bas">Un aspirateur d&#39;atelier crée une dépression sous la culasse posée sur son adaptateur de cylindre.</span></li>
         <li data-etape="1"><strong>La soupape s&#39;ouvre</strong><span class="masque-ecran-bas">On lève la soupape millimètre par millimètre : l&#39;air passe par le conduit et le siège.</span></li>
         <li data-etape="2"><strong>Le FCU mesure, le logiciel calcule</strong><span class="masque-ecran-bas">La différence de pression à l&#39;élément primaire donne le débit, ramené en temps réel à 10 ou 28 pouces d&#39;eau.</span></li>
       </ol>
     </div>
-    <div class="principe-visuel" data-visuel>
-      <svg class="coupe" viewBox="0 0 520 460" role="img" aria-label="Coupe d&#39;une culasse sur le banc : la soupape se lève et l&#39;air passe par le conduit">
-  <defs>
-    <linearGradient id="coupe-alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A434B"/><stop offset="1" stop-color="#242A30"/></linearGradient>
-    <pattern id="coupe-hachure" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" stroke="#55616B" stroke-width="1"/></pattern>
-  </defs>
-  <path class="coupe-bloc" d="M24 40 H496 V214 H346 Q330 214 322 226 L318 234 H202 L198 226 Q190 214 174 214 H24 Z" fill="url(#coupe-alu)"/>
-  <path class="coupe-bloc-h" d="M24 40 H496 V214 H346 Q330 214 322 226 L318 234 H202 L198 226 Q190 214 174 214 H24 Z" fill="url(#coupe-hachure)" opacity=".35"/>
-  <path class="coupe-conduit" d="M24 92 C 130 92 190 104 226 150 C 240 168 246 196 248 214 L 272 214 C 270 186 262 154 240 128 C 200 82 130 70 24 70 Z"/>
-  <path class="coupe-air" data-air d="M10 81 C 128 82 192 98 230 142 C 248 164 256 192 258 230 L 260 300 C 262 340 264 380 266 440" pathLength="100"/>
-  <path class="coupe-air coupe-air--2" data-air d="M10 76 C 140 76 200 94 236 136 C 252 158 262 188 264 226 L 268 300 C 272 350 276 390 282 440" pathLength="100"/>
-  <path class="coupe-air coupe-air--3" data-air d="M10 87 C 120 88 186 104 224 148 C 242 172 250 198 252 232 L 250 300 C 248 340 244 380 240 440" pathLength="100"/>
-  <g class="coupe-soupape" data-soupape transform="translate(0 26.4)">
-    <rect x="256" y="10" width="8" height="196" rx="2"/>
-    <path d="M222 216 Q 240 206 256 204 H264 Q 280 206 298 216 L 296 222 H 224 Z"/>
-  </g>
-  <path class="coupe-siege" d="M218 214 H 246 L 240 222 Z M302 214 H 274 L 280 222 Z"/>
-  <rect class="coupe-cylindre" x="190" y="234" width="140" height="190" rx="4"/>
-  <rect class="coupe-cylindre-int" x="202" y="234" width="116" height="190"/>
-  <path class="coupe-cote" d="M370 214 V 214" data-cote/>
-  <g class="coupe-legendes" aria-hidden="true">
-    <text x="36" y="62">Entrée d&#39;air</text>
-    <text x="350" y="300">Levée</text>
-  </g>
-</svg>
+    <div class="principe-visuel">
+      <div class="plan coupe-plan" data-visuel>
+  <svg class="coupe" viewBox="0 0 600 480" role="img" aria-label="Coupe d&#39;une culasse sur le banc : la soupape se lève et l&#39;air passe par le conduit">
+    <defs>
+      <pattern id="coupe-grille" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(186,217,234,.07)" stroke-width="1"/></pattern><pattern id="coupe-hachure" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="rgba(143,163,176,.32)" stroke-width="1.2"/></pattern>
+      <linearGradient id="coupe-bloc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26303A"/><stop offset="1" stop-color="#161C22"/></linearGradient>
+      <linearGradient id="coupe-metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E7C87"/><stop offset=".45" stop-color="#C3CDD4"/><stop offset="1" stop-color="#5A6772"/></linearGradient>
+      <linearGradient id="coupe-conduit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070A0C"/><stop offset="1" stop-color="#111820"/></linearGradient>
+      <marker id="coupe-fleche" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#BAD9EA"/></marker>
+    </defs>
+    <rect class="plan-fond" width="600" height="480" fill="url(#coupe-grille)"/>
+    <path class="coupe-bloc" d="M30 40H570V236H392Q378 236 370 244H210Q202 236 188 236H30Z" fill="url(#coupe-bloc)"/>
+    <path class="coupe-hachure" d="M30 40H570V236H392Q378 236 370 244H210Q202 236 188 236H30Z" fill="url(#coupe-hachure)"/>
+    <rect class="coupe-guide" x="279" y="40" width="22" height="64" fill="url(#coupe-bloc)"/>
+    <path class="coupe-conduit" d="M30 78C170 78 250 92 296 150C312 172 318 204 318 244H262C262 212 256 186 240 166C206 126 150 118 30 118Z" fill="url(#coupe-conduit)"/>
+    <path class="coupe-siege" d="M246 244H262V232Z M334 244H318V232Z"/>
+    <rect class="coupe-plaque" x="160" y="244" width="260" height="12" fill="url(#coupe-bloc)"/>
+    <rect class="coupe-plaque-h" x="160" y="244" width="260" height="12" fill="url(#coupe-hachure)"/>
+    <path class="coupe-cylindre" d="M196 256H212V440H196Z M368 256H384V440H368Z" fill="url(#coupe-bloc)"/>
+    <path class="coupe-cylindre-h" d="M196 256H212V440H196Z M368 256H384V440H368Z" fill="url(#coupe-hachure)"/>
+    <rect class="coupe-alesage" x="212" y="256" width="156" height="184"/>
+    <path class="coupe-prise" d="M384 296H452"/><circle class="coupe-prise-bout" cx="452" cy="296" r="5"/>
+    <g class="coupe-airs">
+      <path class="coupe-air" data-air d="M0 96C150 96 232 110 270 156C286 178 290 206 280 236C272 256 248 262 238 290C230 320 232 380 236 470" pathLength="100"/>
+      <path class="coupe-air coupe-air--2" data-air d="M0 106C150 106 226 118 262 164C276 184 280 210 272 236C264 254 236 266 228 300C222 340 224 400 226 470" pathLength="100"/>
+      <path class="coupe-air" data-air d="M0 86C160 86 250 98 290 146C306 168 312 200 308 236C312 256 336 264 344 292C350 322 350 390 346 470" pathLength="100"/>
+      <path class="coupe-air coupe-air--2" data-air d="M0 100C160 100 244 112 282 160C296 180 300 210 300 236C304 258 326 270 332 300C338 340 336 400 334 470" pathLength="100"/>
+    </g>
+    <path class="coupe-entree" d="M4 132H64" marker-end="url(#coupe-fleche)"/>
+    <path class="coupe-sortie" d="M300 444V474" marker-end="url(#coupe-fleche)"/>
+    <g class="coupe-soupape" data-soupape transform="translate(0 28.8)">
+      <rect x="272" y="6" width="36" height="7" rx="2"/>
+      <rect x="286" y="10" width="8" height="216" rx="2"/>
+      <path d="M286 222Q286 230 270 234L246 246V252H334V246L310 234Q294 230 294 222Z"/>
+    </g>
+    <g class="coupe-cote" aria-hidden="true"><path data-cote d="M356 246V274.8"/><path d="M350 246H362"/><path data-cote-bas d="M350 274.8H362"/></g>
+  </svg>
+  <span class="repere" style="--x:19.67%;--y:13.33%" aria-hidden="true"><b>1</b><span>Conduit d&#39;admission</span></span><span class="repere" style="--x:53.00%;--y:4.58%" aria-hidden="true"><b>2</b><span>Soupape</span></span><span class="repere" style="--x:58.67%;--y:47.08%" aria-hidden="true"><b>3</b><span>Siège</span></span><span class="repere" style="--x:66.67%;--y:75.42%" aria-hidden="true"><b>4</b><span>Cylindre adaptateur</span></span><span class="repere" style="--x:75.33%;--y:59.58%" aria-hidden="true"><b>5</b><span>Prise de pression</span></span><span class="repere" style="--x:50.00%;--y:96.25%" aria-hidden="true"><b>6</b><span>Vers le débitmètre</span></span>
+</div>
+<ol class="reperes-liste" aria-label="Coupe d&#39;une culasse sur le banc : la soupape se lève et l&#39;air passe par le conduit"><li><b>1</b>Conduit d&#39;admission</li><li><b>2</b>Soupape</li><li><b>3</b>Siège</li><li><b>4</b>Cylindre adaptateur</li><li><b>5</b>Prise de pression</li><li><b>6</b>Vers le débitmètre</li></ol>
       <div class="principe-bas">
         <p class="lecture-levee"><span>Levée</span> <b data-levee>12,0</b> <span>mm</span></p>
-        <div class="principe-courbe"><p class="petit-titre">Courbe débit / levée</p><svg class="courbe" viewBox="0 0 320 150" aria-hidden="true">
+        <div class="principe-courbe"><p class="petit-titre">Courbe débit / levée</p><svg class="courbe" viewBox="0 0 320 150" preserveAspectRatio="xMinYMid meet" aria-hidden="true">
   <path class="courbe-axes" d="M30 10 V 126 H 312"/>
   <path class="courbe-grille" d="M30 97 H312 M30 68 H312 M30 39 H312 M100 10 V126 M170 10 V126 M240 10 V126"/>
   <path class="courbe-trace" data-courbe d="M30 126 C 70 112 110 84 150 58 C 180 40 205 30 235 26 C 262 23 288 24 312 26" pathLength="1"/>
@@ -229,70 +260,54 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="repet" id="repetabilite">
-  <figure class="media repet-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:78% 50%;--cadrage-mobile:50% 70%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-etalon-mobile-640.webp 640w, /assets/images/grok/accueil-etalon-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/grok/accueil-etalon-1280.webp" srcset="/assets/images/grok/accueil-etalon-640.webp 640w, /assets/images/grok/accueil-etalon-1280.webp 1280w, /assets/images/grok/accueil-etalon-1920.webp 1920w, /assets/images/grok/accueil-etalon-2560.webp 2560w" sizes="100vw" alt="Plaque à trou étalon en aluminium, vue de près" width="1280" height="720" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-  <div class="conteneur repet-grille">
-    <div class="repet-texte">
-      <p class="surtitre" data-anime>Répétabilité</p>
-      <p class="repet-chiffre" data-anime="lettres">0,5<small>%</small></p>
-      <h2 data-anime="lignes">Cinquante mesures, le même débit.</h2>
-      <p data-anime>Essai sur une plaque à trou étalon : 50 mesures, une moyenne de 83,8 CFM et un écart type de 0,43.</p>
-      <blockquote class="citation-courte" data-anime><p>«&nbsp;Taux de répétabilité de SmartFlow : 0,48 %.&nbsp;»</p><footer>Vincent, Stage-P, Auriol</footer></blockquote>
-    </div>
-    <figure class="nuage" data-effet="cinquante-mesures" data-visuel>
-      <svg class="nuage-svg" viewBox="0 0 520 300" aria-hidden="true">
-  <rect class="nuage-bande" x="20" y="119.9" width="480" height="60.2"/>
-  <path class="nuage-moyenne" d="M20 150 H500"/>
-  <circle class="nuage-pt" data-i="0" cx="28.0" cy="24.8" r="4.2"/><circle class="nuage-pt" data-i="1" cx="37.6" cy="134.1" r="4.2"/><circle class="nuage-pt" data-i="2" cx="47.2" cy="170.4" r="4.2"/><circle class="nuage-pt" data-i="3" cx="56.8" cy="145.6" r="4.2"/><circle class="nuage-pt" data-i="4" cx="66.4" cy="168.7" r="4.2"/><circle class="nuage-pt" data-i="5" cx="76.0" cy="164.0" r="4.2"/><circle class="nuage-pt" data-i="6" cx="85.6" cy="145.2" r="4.2"/><circle class="nuage-pt" data-i="7" cx="95.2" cy="157.6" r="4.2"/><circle class="nuage-pt" data-i="8" cx="104.8" cy="121.2" r="4.2"/><circle class="nuage-pt" data-i="9" cx="114.4" cy="172.8" r="4.2"/><circle class="nuage-pt" data-i="10" cx="124.0" cy="141.7" r="4.2"/><circle class="nuage-pt" data-i="11" cx="133.6" cy="209.8" r="4.2"/><circle class="nuage-pt" data-i="12" cx="143.2" cy="150.9" r="4.2"/><circle class="nuage-pt" data-i="13" cx="152.8" cy="172.0" r="4.2"/><circle class="nuage-pt" data-i="14" cx="162.4" cy="134.9" r="4.2"/><circle class="nuage-pt" data-i="15" cx="172.0" cy="168.6" r="4.2"/><circle class="nuage-pt" data-i="16" cx="181.6" cy="155.3" r="4.2"/><circle class="nuage-pt" data-i="17" cx="191.2" cy="164.0" r="4.2"/><circle class="nuage-pt" data-i="18" cx="200.8" cy="157.5" r="4.2"/><circle class="nuage-pt" data-i="19" cx="210.4" cy="156.7" r="4.2"/><circle class="nuage-pt" data-i="20" cx="220.0" cy="128.3" r="4.2"/><circle class="nuage-pt" data-i="21" cx="229.6" cy="157.1" r="4.2"/><circle class="nuage-pt" data-i="22" cx="239.2" cy="179.6" r="4.2"/><circle class="nuage-pt" data-i="23" cx="248.8" cy="131.8" r="4.2"/><circle class="nuage-pt" data-i="24" cx="258.4" cy="133.3" r="4.2"/><circle class="nuage-pt" data-i="25" cx="268.0" cy="170.8" r="4.2"/><circle class="nuage-pt" data-i="26" cx="277.6" cy="121.1" r="4.2"/><circle class="nuage-pt" data-i="27" cx="287.2" cy="128.0" r="4.2"/><circle class="nuage-pt" data-i="28" cx="296.8" cy="154.9" r="4.2"/><circle class="nuage-pt" data-i="29" cx="306.4" cy="185.5" r="4.2"/><circle class="nuage-pt" data-i="30" cx="316.0" cy="191.5" r="4.2"/><circle class="nuage-pt" data-i="31" cx="325.6" cy="142.9" r="4.2"/><circle class="nuage-pt" data-i="32" cx="335.2" cy="159.5" r="4.2"/><circle class="nuage-pt" data-i="33" cx="344.8" cy="157.3" r="4.2"/><circle class="nuage-pt" data-i="34" cx="354.4" cy="175.7" r="4.2"/><circle class="nuage-pt" data-i="35" cx="364.0" cy="159.8" r="4.2"/><circle class="nuage-pt" data-i="36" cx="373.6" cy="154.9" r="4.2"/><circle class="nuage-pt" data-i="37" cx="383.2" cy="146.3" r="4.2"/><circle class="nuage-pt" data-i="38" cx="392.8" cy="165.2" r="4.2"/><circle class="nuage-pt" data-i="39" cx="402.4" cy="182.2" r="4.2"/><circle class="nuage-pt" data-i="40" cx="412.0" cy="131.0" r="4.2"/><circle class="nuage-pt" data-i="41" cx="421.6" cy="118.6" r="4.2"/><circle class="nuage-pt" data-i="42" cx="431.2" cy="204.9" r="4.2"/><circle class="nuage-pt" data-i="43" cx="440.8" cy="92.9" r="4.2"/><circle class="nuage-pt" data-i="44" cx="450.4" cy="145.6" r="4.2"/><circle class="nuage-pt" data-i="45" cx="460.0" cy="127.8" r="4.2"/><circle class="nuage-pt" data-i="46" cx="469.6" cy="178.7" r="4.2"/><circle class="nuage-pt" data-i="47" cx="479.2" cy="91.4" r="4.2"/><circle class="nuage-pt" data-i="48" cx="488.8" cy="134.2" r="4.2"/><circle class="nuage-pt" data-i="49" cx="498.4" cy="133.3" r="4.2"/>
-  <text class="nuage-txt" x="500" y="142" text-anchor="end">moyenne 83,8 CFM</text>
-  <text class="nuage-txt nuage-txt--doux" x="500" y="111.9" text-anchor="end">±1 écart type</text>
-  <text class="nuage-txt nuage-txt--doux" x="20" y="292">1</text><text class="nuage-txt nuage-txt--doux" x="500" y="292" text-anchor="end">50 mesures</text>
-</svg>
-      <figcaption>Répartition illustrative, construite d&#39;après la moyenne et l&#39;écart type publiés.</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="vec theme-clair" id="kit" data-module="vue-eclatee" data-epingle aria-labelledby="vec-titre">
+<section class="vec plan-technique fond-2" id="kit" data-module="vue-eclatee" data-epingle aria-labelledby="vec-titre">
   <div class="vec__cadre conteneur">
     <div class="vec__tete">
       <p class="surtitre">Ce qu&#39;il y a sur le banc</p>
-      <h2 class="vec__titre" id="vec-titre">Le SmartFlow, pièce par pièce.</h2>
+      <h2 class="vec__titre" id="vec-titre">Le banc, <em>pièce</em> par pièce.</h2>
       <p class="vec__intro masque-ecran-bas">De la culasse à l&#39;aspirateur, l&#39;air traverse cinq étages. Faites défiler : le banc se démonte.</p>
     </div>
     <div class="vec__scene">
       <div class="vec__plan" data-visuel data-effet="eclate">
-        <svg class="vec__svg" viewBox="0 0 640 560" data-etiquettes="432" aria-hidden="true" focusable="false">
+        <svg class="vec__svg" viewBox="0 0 640 560" data-etiquettes="420" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="vec-grille" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(186,217,234,.07)" stroke-width="1"/></pattern>
+    <linearGradient id="vec-dessus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5D6E7A"/><stop offset="1" stop-color="#34414B"/></linearGradient>
+    <linearGradient id="vec-flanc-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2E3943"/><stop offset="1" stop-color="#46545F"/></linearGradient>
+    <linearGradient id="vec-flanc-d" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#26303A"/><stop offset="1" stop-color="#1A2128"/></linearGradient>
+  </defs>
+  <rect class="plan-fond" x="-40" y="-20" width="720" height="600" fill="url(#vec-grille)"/>
   <g class="vec__piece" data-piece="5" data-ancre="345 450"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
     <path class="vec__flanc vec__flanc--g" d="M206 452 V 476 A24 12 0 0 0 254 476 V 452 Z"/>
     <path class="vec__flanc vec__flanc--d" d="M240 466 H 318 V 494 H 240 Z"/>
     <ellipse class="vec__dessus" cx="318" cy="480" rx="7" ry="14"/>
     <ellipse class="vec__creux" cx="318" cy="480" rx="4" ry="9"/>
     <ellipse class="vec__dessus" cx="230" cy="452" rx="24" ry="12"/>
+    <path class="vec__air" data-air-piece d="M230 446 V 470 Q 232 480 250 480 H 334" pathLength="100"/>
   </g></g>
   <g class="vec__piece" data-piece="4" data-ancre="260 327"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
     <path class="vec__flanc vec__flanc--g" d="M206 312 V 452 A24 12 0 0 0 230 464 V 324 A24 12 0 0 1 206 312 Z"/>
     <path class="vec__flanc vec__flanc--d" d="M254 312 V 452 A24 12 0 0 1 230 464 V 324 A24 12 0 0 0 254 312 Z"/>
-    <path class="vec__detail" d="M206 380 A24 12 0 0 0 254 380 M206 396 A24 12 0 0 0 254 396"/>
+    <path class="vec__detail vec__detail--accent" d="M206 380 A24 12 0 0 0 254 380 M206 396 A24 12 0 0 0 254 396"/>
     <path class="vec__detail vec__detail--tirets" d="M218 330 V 446 M242 330 V 446"/>
     <ellipse class="vec__dessus" cx="230" cy="312" rx="24" ry="12"/>
     <ellipse class="vec__creux" cx="230" cy="312" rx="15" ry="7.5"/>
+    <path class="vec__air" data-air-piece d="M230 312 V 452" pathLength="100"/>
   </g></g>
-  <g class="vec__piece" data-piece="3" data-ancre="405 236"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+  <g class="vec__piece" data-piece="3" data-ancre="380 250"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
     <polygon class="vec__flanc vec__flanc--g" points="90 305 230 375 230 385 90 315"/>
     <polygon class="vec__flanc vec__flanc--d" points="230 375 370 305 370 315 230 385"/>
     <polygon class="vec__dessus" points="230 235 370 305 230 375 90 305"/>
     <ellipse class="vec__creux" cx="230" cy="305" rx="27" ry="13.5"/>
     <path class="vec__detail" d="M120 305 L230 250 M340 305 L230 360"/>
+    <path class="vec__air" data-air-piece d="M230 296 V 316" pathLength="100"/>
   </g></g>
   <g class="vec__piece" data-piece="2" data-ancre="272 190"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
     <path class="vec__flanc vec__flanc--g" d="M196 247 V 298 A34 17 0 0 0 230 315 V 264 A34 17 0 0 1 196 247 Z"/>
     <path class="vec__flanc vec__flanc--d" d="M264 247 V 298 A34 17 0 0 1 230 315 V 264 A34 17 0 0 0 264 247 Z"/>
     <ellipse class="vec__dessus" cx="230" cy="247" rx="34" ry="17"/>
     <ellipse class="vec__creux" cx="230" cy="247" rx="27" ry="13.5"/>
+    <path class="vec__air" data-air-piece d="M222 244 V 306 M238 244 V 306" pathLength="100"/>
   </g></g>
   <g class="vec__piece" data-piece="1" data-ancre="330 149"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
     <polygon class="vec__flanc vec__flanc--g" points="150 235 230 275 230 283 150 243"/>
@@ -300,6 +315,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <polygon class="vec__dessus" points="230 195 310 235 230 275 150 235"/>
     <ellipse class="vec__creux" cx="230" cy="235" rx="30" ry="15"/>
     <circle class="vec__creux" cx="180" cy="235" r="3"/><circle class="vec__creux" cx="280" cy="235" r="3"/><circle class="vec__creux" cx="230" cy="210" r="3"/><circle class="vec__creux" cx="230" cy="260" r="3"/>
+    <path class="vec__air" data-air-piece d="M222 180 V 246 M238 180 V 246" pathLength="100"/>
   </g></g>
 </svg>
         <p class="vec__mention">Schéma illustratif</p>
@@ -308,24 +324,109 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="vec__pieces">
       <p class="vec__liste-titre surtitre" id="vec-liste">Les pièces, de haut en bas</p>
       <ol class="vec__liste" aria-labelledby="vec-liste">
-        <li><button type="button" class="vec__legende" data-piece="1" aria-pressed="false"><span class="vec__num">01</span><span class="vec__nom">Plaque supérieure, côté culasse</span><small class="vec__prix">option · 45 €</small></button></li><li><button type="button" class="vec__legende" data-piece="2" aria-pressed="false"><span class="vec__num">02</span><span class="vec__nom">Cylindre adaptateur</span><small class="vec__prix">option · 25 €</small></button></li><li><button type="button" class="vec__legende" data-piece="3" aria-pressed="false"><span class="vec__num">03</span><span class="vec__nom">Plateforme aluminium 600 × 300</span><small class="vec__prix">option · 150 €</small></button></li><li><button type="button" class="vec__legende" data-piece="4" aria-pressed="false"><span class="vec__num">04</span><span class="vec__nom">Débitmètre et élément primaire</span><small class="vec__prix">inclus</small></button></li><li><button type="button" class="vec__legende" data-piece="5" aria-pressed="false"><span class="vec__num">05</span><span class="vec__nom">Raccord 63-40 pour l&#39;aspirateur</span><small class="vec__prix">inclus</small></button></li>
+        <li><button type="button" class="vec__legende" data-piece="1" aria-pressed="false"><span class="vec__num">01</span><span class="vec__nom">Plaque supérieure</span><small class="vec__prix">côté culasse · option 45 €</small></button></li><li><button type="button" class="vec__legende" data-piece="2" aria-pressed="false"><span class="vec__num">02</span><span class="vec__nom">Cylindre adaptateur</span><small class="vec__prix">option · 25 €</small></button></li><li><button type="button" class="vec__legende" data-piece="3" aria-pressed="false"><span class="vec__num">03</span><span class="vec__nom">Plateforme 600 × 300</span><small class="vec__prix">aluminium · option 150 €</small></button></li><li><button type="button" class="vec__legende" data-piece="4" aria-pressed="false"><span class="vec__num">04</span><span class="vec__nom">Débitmètre</span><small class="vec__prix">élément primaire · inclus</small></button></li><li><button type="button" class="vec__legende" data-piece="5" aria-pressed="false"><span class="vec__num">05</span><span class="vec__nom">Raccord aspirateur</span><small class="vec__prix">63-40 · inclus</small></button></li>
       </ol>
       <p class="vec__aussi">Inclus aussi : le boîtier FCU, les prises de pression « push in » et le logiciel PC.</p>
     </div>
   </div>
 </section>
-<section class="logiciel" id="logiciel">
+<section class="preuves" id="preuves">
+  <div class="conteneur">
+    <div class="preuves-haut">
+      <header class="tete-section">
+        <p class="surtitre" data-anime>Preuves</p>
+        <h2 data-anime="lignes">Cinquante mesures, sept <em>ateliers</em>.</h2>
+        <p class="chapeau" data-anime>Une plaque étalon mesurée cinquante fois de suite, et des préparateurs qui ont monté leur banc.</p>
+      </header>
+      <div class="preuves-declaration">
+        <p class="preuves-chiffre" data-anime="lettres">0,5<small>%</small></p>
+        <p class="preuves-legende" data-anime>d&#39;écart sur cinquante mesures d&#39;une plaque étalon : moyenne 83,8 CFM, écart type 0,43.</p>
+        <blockquote class="citation-courte" data-anime><p>«&nbsp;Taux de répétabilité de SmartFlow : 0,48 %.&nbsp;»</p><footer>Vincent, Stage-P, Auriol</footer></blockquote>
+      </div>
+    </div>
+    <div class="preuves-panneau">
+      <figure class="media preuves-fond" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:78% 50%;--cadrage-mobile:50% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-etalon-mobile-640.webp 640w, /assets/images/grok/accueil-etalon-mobile-1080.webp 1080w" sizes="(max-width: 1300px) 100vw, 1240px">
+    <img src="/assets/images/grok/accueil-etalon-1280.webp" srcset="/assets/images/grok/accueil-etalon-640.webp 640w, /assets/images/grok/accueil-etalon-1280.webp 1280w, /assets/images/grok/accueil-etalon-1920.webp 1920w, /assets/images/grok/accueil-etalon-2560.webp 2560w" sizes="(max-width: 1300px) 100vw, 1240px" alt="Plaque à trou étalon en aluminium, vue de près" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <figure class="nuage" data-effet="cinquante-mesures" data-visuel>
+        <svg class="nuage-svg" viewBox="0 0 960 180" aria-hidden="true">
+  <rect class="nuage-bande" x="16" y="65.1" width="806" height="49.9"/>
+  <path class="nuage-moyenne" d="M16 90 H822"/>
+  <circle class="nuage-pt" data-i="0" cx="28.0" cy="-13.7" r="5"/><circle class="nuage-pt" data-i="1" cx="44.0" cy="76.8" r="5"/><circle class="nuage-pt" data-i="2" cx="60.0" cy="106.9" r="5"/><circle class="nuage-pt" data-i="3" cx="76.0" cy="86.3" r="5"/><circle class="nuage-pt" data-i="4" cx="92.0" cy="105.5" r="5"/><circle class="nuage-pt" data-i="5" cx="108.0" cy="101.6" r="5"/><circle class="nuage-pt" data-i="6" cx="124.0" cy="86.0" r="5"/><circle class="nuage-pt" data-i="7" cx="140.0" cy="96.3" r="5"/><circle class="nuage-pt" data-i="8" cx="156.0" cy="66.2" r="5"/><circle class="nuage-pt" data-i="9" cx="172.0" cy="108.9" r="5"/><circle class="nuage-pt" data-i="10" cx="188.0" cy="83.2" r="5"/><circle class="nuage-pt" data-i="11" cx="204.0" cy="139.5" r="5"/><circle class="nuage-pt" data-i="12" cx="220.0" cy="90.7" r="5"/><circle class="nuage-pt" data-i="13" cx="236.0" cy="108.2" r="5"/><circle class="nuage-pt" data-i="14" cx="252.0" cy="77.5" r="5"/><circle class="nuage-pt" data-i="15" cx="268.0" cy="105.4" r="5"/><circle class="nuage-pt" data-i="16" cx="284.0" cy="94.4" r="5"/><circle class="nuage-pt" data-i="17" cx="300.0" cy="101.6" r="5"/><circle class="nuage-pt" data-i="18" cx="316.0" cy="96.2" r="5"/><circle class="nuage-pt" data-i="19" cx="332.0" cy="95.5" r="5"/><circle class="nuage-pt" data-i="20" cx="348.0" cy="72.0" r="5"/><circle class="nuage-pt" data-i="21" cx="364.0" cy="95.9" r="5"/><circle class="nuage-pt" data-i="22" cx="380.0" cy="114.6" r="5"/><circle class="nuage-pt" data-i="23" cx="396.0" cy="74.9" r="5"/><circle class="nuage-pt" data-i="24" cx="412.0" cy="76.2" r="5"/><circle class="nuage-pt" data-i="25" cx="428.0" cy="107.3" r="5"/><circle class="nuage-pt" data-i="26" cx="444.0" cy="66.0" r="5"/><circle class="nuage-pt" data-i="27" cx="460.0" cy="71.8" r="5"/><circle class="nuage-pt" data-i="28" cx="476.0" cy="94.1" r="5"/><circle class="nuage-pt" data-i="29" cx="492.0" cy="119.4" r="5"/><circle class="nuage-pt" data-i="30" cx="508.0" cy="124.4" r="5"/><circle class="nuage-pt" data-i="31" cx="524.0" cy="84.1" r="5"/><circle class="nuage-pt" data-i="32" cx="540.0" cy="97.9" r="5"/><circle class="nuage-pt" data-i="33" cx="556.0" cy="96.1" r="5"/><circle class="nuage-pt" data-i="34" cx="572.0" cy="111.3" r="5"/><circle class="nuage-pt" data-i="35" cx="588.0" cy="98.1" r="5"/><circle class="nuage-pt" data-i="36" cx="604.0" cy="94.1" r="5"/><circle class="nuage-pt" data-i="37" cx="620.0" cy="87.0" r="5"/><circle class="nuage-pt" data-i="38" cx="636.0" cy="102.6" r="5"/><circle class="nuage-pt" data-i="39" cx="652.0" cy="116.7" r="5"/><circle class="nuage-pt" data-i="40" cx="668.0" cy="74.2" r="5"/><circle class="nuage-pt" data-i="41" cx="684.0" cy="64.0" r="5"/><circle class="nuage-pt" data-i="42" cx="700.0" cy="135.5" r="5"/><circle class="nuage-pt" data-i="43" cx="716.0" cy="42.7" r="5"/><circle class="nuage-pt" data-i="44" cx="732.0" cy="86.4" r="5"/><circle class="nuage-pt" data-i="45" cx="748.0" cy="71.6" r="5"/><circle class="nuage-pt" data-i="46" cx="764.0" cy="113.8" r="5"/><circle class="nuage-pt" data-i="47" cx="780.0" cy="41.5" r="5"/><circle class="nuage-pt" data-i="48" cx="796.0" cy="76.9" r="5"/><circle class="nuage-pt" data-i="49" cx="812.0" cy="76.1" r="5"/>
+  <text class="nuage-txt" x="842" y="86">moyenne</text>
+  <text class="nuage-txt" x="842" y="106">83,8 CFM</text>
+  <text class="nuage-txt nuage-txt--doux" x="842" y="57.1">±1 σ</text>
+  <text class="nuage-txt nuage-txt--doux" x="16" y="172">1</text><text class="nuage-txt nuage-txt--doux" x="822" y="172" text-anchor="end">50 mesures</text>
+</svg>
+        <p class="nuage-cles" aria-hidden="true">moyenne 83,8 CFM · ±1 σ · 50 mesures</p>
+        <figcaption>Répartition illustrative, construite d&#39;après la moyenne et l&#39;écart type publiés.</figcaption>
+      </figure>
+    </div>
+    <div class="carrousel" data-carrousel>
+      <div class="carrousel-tete">
+        <p class="petit-titre" id="ateliers-titre">Les ateliers équipés</p>
+        <div class="carrousel-boutons">
+          <span class="carrousel-compte" data-carrousel-compte aria-hidden="true">01 / 07</span>
+          <button type="button" class="carrousel-bouton" data-carrousel-pas="-1" aria-label="Atelier précédent">←</button>
+          <button type="button" class="carrousel-bouton" data-carrousel-pas="1" aria-label="Atelier suivant">→</button>
+          <a href="/realisations" class="lien-fleche carrousel-lien" data-libelle="Réalisations">Les sept réalisations</a>
+        </div>
+      </div>
+      <ul class="carrousel-piste" data-carrousel-piste data-galerie tabindex="0" aria-labelledby="ateliers-titre" data-anime="cascade">
+        <li class="atelier-carte">
+          <p class="atelier-num"><b>01</b><span>La Gravelle (53)</span></p>
+          <h3>EG Racing</h3>
+          <blockquote class="atelier-citation"><p>«&nbsp;Fabriquée en interne, les valeurs ont été comparées à une Superflow avec des résultats satisfaisants.&nbsp;»</p><footer>Eric Génin</footer></blockquote>
+          <p class="atelier-config">Kit SmartFlow intégré dans un meuble sur mesure</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>02</b><span>Volvic (63)</span></p>
+          <h3>LD Racing</h3>
+          <p class="atelier-config-grand">SmartFlow Basic</p>
+          <p class="atelier-config">Adaptateur de cylindre de 83 mm</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>03</b><span>Étouvy (14)</span></p>
+          <h3>NDTC</h3>
+          <p class="atelier-config-grand">FCU et logiciel SmartFlow seuls</p>
+          <p class="atelier-config">Débitmètre existant à tube de Pitot comme élément primaire</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>04</b><span>Houdan (78)</span></p>
+          <h3>My MiniRevolution</h3>
+          <p class="atelier-config-grand">SmartFlow Basic</p>
+          <p class="atelier-config">Adaptateurs de cylindre de 65 et 71 mm</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>05</b><span>Merville (31)</span></p>
+          <h3>Atelier ALS</h3>
+          <blockquote class="atelier-citation"><p>«&nbsp;Votre soufflerie fonctionne bien.&nbsp;»</p><footer>Laurent Peyrouzet</footer></blockquote>
+          <p class="atelier-config">SmartFlow Basic et FCU-3</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>06</b><span>Annecy (74)</span></p>
+          <h3>Annecy-Moteur</h3>
+          <p class="atelier-config-grand">Débitmètre monté à l&#39;horizontale</p>
+          <p class="atelier-config">Adaptateur de cylindre pour plusieurs alésages</p>
+        </li><li class="atelier-carte">
+          <p class="atelier-num"><b>07</b><span>Auriol (13)</span></p>
+          <h3>Stage-P</h3>
+          <blockquote class="atelier-citation"><p>«&nbsp;Taux de répétabilité de SmartFlow : 0,48 %.&nbsp;»</p><footer>Vincent</footer></blockquote>
+          <p class="atelier-config">SmartFlow et SmartCams</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="logiciel fond-2" id="logiciel">
   <div class="conteneur logiciel-grille">
     <div class="logiciel-texte">
       <p class="surtitre" data-anime>Le logiciel SmartFlow</p>
-      <h2 data-anime="lignes">Plus de manomètres à relever.</h2>
+      <h2 data-anime="lignes">Plus de <em>manomètres</em>.</h2>
       <p data-anime>Le FCU branché en USB remplace les manomètres à liquide, le thermomètre et le baromètre. Le logiciel affiche tout en direct et garde vos essais.</p>
       <ul class="liste-coches" data-anime="cascade">
         <li>Mesures en temps réel, en chiffres et en jauges</li><li>Jusqu&#39;à 32 courbes comparées</li><li>Export CSV compatible Excel</li><li>Mode admission / échappement automatique</li><li>Windows 7 et 10, en français et en anglais</li>
       </ul>
       <p data-anime><a href="/smartflow#logiciel" class="lien-fleche" data-libelle="SmartFlow">Le logiciel en détail</a></p>
     </div>
-    <figure class="ecran" data-effet="tubes" data-visuel>
+    <figure class="ecran-logiciel" data-effet="tubes" data-visuel>
       <div class="ecran-barre"><span class="ecran-logo">RG eConcept</span><span class="ecran-nom">SmartFlow</span></div>
       <div class="ecran-corps">
         <div class="tubes" aria-hidden="true"><span class="tube" style="--v:0.62;--i:0"><i></i></span><span class="tube" style="--v:0.84;--i:1"><i></i></span><span class="tube" style="--v:0.48;--i:2"><i></i></span><span class="tube" style="--v:0.71;--i:3"><i></i></span><span class="tube" style="--v:0.36;--i:4"><i></i></span></div>
@@ -344,62 +445,31 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </figure>
   </div>
 </section>
-<section class="ateliers fond-2" id="ateliers">
-  <div class="conteneur">
-    <header class="tete-section">
-      <p class="surtitre" data-anime>Ils l&#39;utilisent</p>
-      <h2 data-anime="lignes">Sept ateliers ont monté leur banc.</h2>
-    </header>
-    <blockquote class="grande-citation"><p data-anime="mots">«&nbsp;Fabriquée en interne, les valeurs ont été comparées à une Superflow avec des résultats satisfaisants.&nbsp;»</p><footer data-anime>Eric Génin, EG Racing</footer></blockquote>
-    <div class="ateliers-photos">
-      <figure class="media atelier-photo" data-anime="rideau" style="--cadrage:45% 50%">
-  <picture>
-    <img src="/assets/images/client-eg-racing-1600.webp" srcset="/assets/images/client-eg-racing-800.webp 800w, /assets/images/client-eg-racing-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Meuble sur mesure d&#39;EG Racing qui intègre le kit SmartFlow" width="1600" height="1200" loading="lazy" decoding="async">
-  </picture><figcaption class="media-legende">EG Racing, La Gravelle</figcaption>
-</figure>
-      <figure class="media atelier-photo" data-anime="rideau" style="--delai:.12s" style="--cadrage:40% 50%">
-  <picture>
-    <img src="/assets/images/client-ld-racing-800.webp" srcset="/assets/images/client-ld-racing-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" alt="Banc SmartFlow de LD Racing : culasse sur l&#39;adaptateur et logiciel sur l&#39;ordinateur" width="800" height="600" loading="lazy" decoding="async">
-  </picture><figcaption class="media-legende">LD Racing, Volvic</figcaption>
-</figure>
-      <figure class="media atelier-photo" data-anime="rideau" style="--delai:.24s" style="--cadrage:40% 55%">
-  <picture>
-    <img src="/assets/images/client-banc-1-1600.webp" srcset="/assets/images/client-banc-1-800.webp 800w, /assets/images/client-banc-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Banc client : culasse quatre cylindres, comparateur et logiciel à l&#39;écran" width="1600" height="1200" loading="lazy" decoding="async">
-  </picture><figcaption class="media-legende">Banc d&#39;un atelier client</figcaption>
-</figure>
-    </div>
-    <ul class="ateliers-noms" data-anime="cascade">
-      <li><strong>EG Racing</strong><span>La Gravelle (53)</span></li><li><strong>LD Racing</strong><span>Volvic (63)</span></li><li><strong>NDTC</strong><span>Étouvy (14)</span></li><li><strong>My MiniRevolution</strong><span>Houdan (78)</span></li><li><strong>Atelier ALS</strong><span>Merville (31)</span></li><li><strong>Annecy-Moteur</strong><span>Annecy (74)</span></li><li><strong>Stage-P</strong><span>Auriol (13)</span></li>
-    </ul>
-    <p class="centre"><a href="/realisations" class="bouton bouton--contour" data-libelle="Réalisations" data-survol="magnetique">Voir les réalisations</a></p>
-  </div>
-</section>
-<section class="tarifs-depart theme-clair" id="tarifs">
-  <div class="conteneur">
+<section class="mini-tarifs theme-clair" id="tarifs">
+  <div class="conteneur mini-grille">
     <header class="tete-section">
       <p class="surtitre" data-anime>Tarifs</p>
-      <h2 data-anime="lignes">Votre banc à partir de 975 €.</h2>
-      <p data-anime>Choisissez une base, ajoutez vos options, et la demande de devis part déjà remplie.</p>
+      <h2 data-anime="lignes">Votre banc, votre <em>prix</em>.</h2>
+      <p class="chapeau" data-anime>Choisissez un banc et quelques options : le total se calcule ici. Le détail complet et la demande de devis sont sur la page Tarifs.</p>
+      <p class="note" data-anime>12 options, deux logiciels gratuits · Prix du site actuel. Frais de port et délai précisés dans le devis.</p>
     </header>
-    <ul class="departs" data-anime="cascade">
-      <li class="depart">
-        <p class="depart-nom">SmartFlow SC1</p>
-        <p class="depart-detail">Soufflerie complète, logiciel compris</p>
-        <p class="depart-prix" data-prix><span data-compteur="975">975</span> €</p>
-        <a href="/tarifs?banc=sc1" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
-      </li><li class="depart">
-        <p class="depart-nom">SmartCams AC1</p>
-        <p class="depart-detail">Banc d&#39;arbre à cames complet</p>
-        <p class="depart-prix" data-prix><span data-compteur="995">995</span> €</p>
-        <a href="/tarifs?banc=ac1" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
-      </li><li class="depart">
-        <p class="depart-nom">Électronique et logiciel seuls</p>
-        <p class="depart-detail">Pour équiper un débitmètre existant</p>
-        <p class="depart-prix" data-prix><span data-compteur="550">550</span> €</p>
-        <a href="/tarifs?banc=elec" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
-      </li>
-    </ul>
-    <p class="note" data-anime>12 options, deux logiciels gratuits · Prix du site actuel. Frais de port et délai précisés dans le devis.</p>
+    <form class="mini" data-mini-composeur data-visuel data-anime onsubmit="return false">
+      <fieldset class="mini-bases">
+        <legend class="petit-titre">Votre banc</legend>
+        <label class="mini-base" data-superpose><input type="radio" name="mini-base" value="sc1" data-prix-base="975" checked><span><b>SmartFlow SC1</b><small class="prix">975 €</small></span></label><label class="mini-base" data-superpose><input type="radio" name="mini-base" value="ac1" data-prix-base="995"><span><b>SmartCams AC1</b><small class="prix">995 €</small></span></label><label class="mini-base" data-superpose><input type="radio" name="mini-base" value="deux" data-prix-base="1970"><span><b>Les deux bancs</b><small class="prix">1 970 €</small></span></label>
+      </fieldset>
+      <fieldset class="mini-options">
+        <legend class="petit-titre">Options les plus demandées</legend>
+        <label class="mini-option" data-avec="sc1 deux"><input type="checkbox" name="mini-options" value="fcu4" data-prix-option="450"><span class="mini-coche" aria-hidden="true"></span><span class="mini-nom"><b>Option FCU-4</b><small>Vanne motorisée : régulation de la pression de test.</small></span><span class="prix">+ 450 €</span></label><label class="mini-option" data-avec="sc1 deux"><input type="checkbox" name="mini-options" value="pitot" data-prix-option="150"><span class="mini-coche" aria-hidden="true"></span><span class="mini-nom"><b>Sonde de Pitot</b><small>Mesure de la vitesse des gaz.</small></span><span class="prix">+ 150 €</span></label><label class="mini-option" data-avec="sc1 deux"><input type="checkbox" name="mini-options" value="plateforme" data-prix-option="150"><span class="mini-coche" aria-hidden="true"></span><span class="mini-nom"><b>Plateforme aluminium</b><small>Table 600 × 300 et support du débitmètre.</small></span><span class="prix">+ 150 €</span></label><label class="mini-option" data-avec="ac1 deux" hidden><input type="checkbox" name="mini-options" value="rail" data-prix-option="50"><span class="mini-coche" aria-hidden="true"></span><span class="mini-nom"><b>Option rail « long »</b><small>Rail de 80 cm.</small></span><span class="prix">+ 50 €</span></label><label class="mini-option" data-avec="ac1 deux" hidden><input type="checkbox" name="mini-options" value="paliers" data-prix-option="50"><span class="mini-coche" aria-hidden="true"></span><span class="mini-nom"><b>Kit paliers</b><small>Pour les arbres de 24 mm.</small></span><span class="prix">+ 50 €</span></label>
+      </fieldset>
+      <div class="mini-pied">
+        <p class="mini-total"><span class="petit-titre">Total estimé</span><b data-prix><span data-mini-total>975</span> €</b></p>
+        <p class="mini-actions">
+          <a href="/tarifs?banc=sc1" class="bouton" data-libelle="Tarifs" data-mini-lien data-survol="magnetique">Composer en détail</a>
+          <a href="/contact?sujet=devis#devis" class="bouton bouton--contour" data-libelle="Contact" data-mini-devis>Demander ce devis</a>
+        </p>
+      </div>
+    </form>
   </div>
 </section>
 <section class="fin" id="fin">
@@ -409,7 +479,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div class="conteneur fin-contenu">
-    <h2 data-anime="lignes">Une question technique ?</h2>
+    <h2 data-anime="lignes">Une question <em>technique</em> ?</h2>
     <p data-anime>Appelez de 10 h à 12 h, ou écrivez-nous : chaque devis indique les frais de port et le délai.</p>
     <p class="fin-actions" data-anime>
       <a href="/contact#devis" class="bouton" data-libelle="Contact" data-survol="magnetique">Demander un devis</a>
@@ -445,7 +515,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
 </footer>
 <div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton bouton--contour bouton-appel" href="tel:+33670934091"><span>Appeler</span><small>10 h à 12 h</small></a>
   <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
 </div>
 </body>

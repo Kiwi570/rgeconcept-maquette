@@ -1,0 +1,10 @@
+[
+  { "q": "Qu'est-ce qu'une soufflerie de culasse ?", "r": "Un banc qui fait circuler l'air dans un circuit et mesure le volume qui passe, à partir de la différence de pression dans ce circuit. On y teste les culasses, mais aussi les carburateurs, les collecteurs, les carters de turbo, les filtres à air et les buses." },
+  { "q": "À quoi sert-elle, concrètement ?", "r": "À repérer les zones d'une culasse ou d'un collecteur à retravailler, et celles à laisser telles quelles. Le travail à la fraise améliore souvent le débit, mais pas toujours : la soufflerie le vérifie avant le moteur." },
+  { "q": "Un conduit plus grand donne-t-il plus de débit ?", "r": "Pas forcément. Le but est de gagner du débit en gardant une section de passage aussi petite que possible : une section trop grande peut faire perdre des performances." },
+  { "q": "Quel aspirateur choisir ?", "r": "Un aspirateur d'atelier de 1 000 à 1 500 W convient : des essais entre 1 000 et 1 400 W ont donné les mêmes résultats. Il faut un tuyau de 40 mm, et une sortie soufflante pour les essais d'échappement." },
+  { "q": "Qu'est-ce que l'élément primaire ?", "r": "La section de tube du débitmètre équipée des prises de pression. Sur un banc à diaphragme, un orifice crée une pression différentielle, d'où le débit est calculé." },
+  { "q": "Pourquoi un adaptateur de cylindre ?", "r": "Le cylindre influence le débit : l'adaptateur simule l'alésage du moteur. Son diamètre compte surtout à forte levée ; le critère clé est la distance entre la paroi et le bord de la soupape." },
+  { "q": "Qu'est-ce qu'un CFM ?", "r": "Un pied cube par minute, l'unité anglo-saxonne de débit : 1 CFM vaut environ 0,472 litre par seconde, et 1 litre par seconde environ 2,12 CFM." },
+  { "q": "Je garde mes manomètres à eau ?", "r": "Ce n'est plus nécessaire : le FCU et le logiciel les remplacent, sur les mêmes prises, sans modifier le banc ni faire de calcul à la main." }
+]

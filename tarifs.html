@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarifs et devis : composez votre banc, RG eConcept</title>
+<meta name="description" content="Composez votre banc SmartFlow ou SmartCams, voyez le total en direct et demandez votre devis. Livraison en France en 2 jours ouvrables, garantie 1 an.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://rgeconcept-maquette.vercel.app/tarifs">
+<style>:root{--fond:#0F1215;--texte:#E8ECEF;--voile-fond:#0F1215;--ouverture-fond:#0F1215;--menu-fond:#0F1215}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules/composeur-de-formule.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1215">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RG eConcept">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Tarifs et devis : composez votre banc, RG eConcept">
+<meta property="og:description" content="Composez votre banc SmartFlow ou SmartCams, voyez le total en direct et demandez votre devis. Livraison en France en 2 jours ouvrables, garantie 1 an.">
+<meta property="og:url" content="https://rgeconcept-maquette.vercel.app/tarifs">
+<meta property="og:image" content="https://rgeconcept-maquette.vercel.app/assets/partage/tarifs-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Composez votre banc, total en direct">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"RG eConcept","alternateName":"SmartMotorsport","url":"https://rgeconcept-maquette.vercel.app/","telephone":"+33670934091","email":"contact@rgeconcept.fr","description":"Bancs d'essai moteur en kit : soufflerie de culasse SmartFlow SC1 et banc de mesure d'arbre à cames SmartCams AC1, avec leur électronique et leur logiciel.","address":{"@type":"PostalAddress","streetAddress":"956 chemin de la Sérignane","postalCode":"13530","addressLocality":"Trets","addressCountry":"FR"},"sameAs":["https://www.facebook.com/RGeConcept/","https://www.youtube.com/channel/UC8_sIMjNF8ZuT_P348MR9nQ"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Product","name":"SmartFlow SC1, soufflerie de culasse en kit"},"price":"975","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Product","name":"SmartCams AC1, banc de mesure d'arbre à cames"},"price":"995","priceCurrency":"EUR"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.webp" alt="" width="256" height="256"><span data-voile-libelle>Tarifs</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/marque.webp" alt="" width="256" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">RG eConcept</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Bancs d&#39;essai moteur</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="RG eConcept, Smart Motorsport, accueil">
+      <img src="/assets/images/logo-rge.webp" alt="" width="560" height="222">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/smartflow" data-libelle="SmartFlow">SmartFlow</a></li><li><a href="/smartcams" data-libelle="SmartCams">SmartCams</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/tarifs" data-libelle="Tarifs" aria-current="page">Tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/smartflow" class="menu-lien" data-libelle="SmartFlow">SmartFlow</a></li><li style="--i:2"><a href="/smartcams" class="menu-lien" data-libelle="SmartCams">SmartCams</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/tarifs" class="menu-lien" data-libelle="Tarifs" aria-current="page">Tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33670934091">Appeler 06 70 93 40 91</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="cdf ouv-outil" id="composeur" data-module="composeur-de-formule" data-epingle data-effet="composeur" aria-labelledby="cdf-titre">
+  <script type="application/json" class="cdf__donnees">{"devise":"EUR","bases":{"sc1":{"prix":975},"ac1":{"prix":995},"elec":{"prix":550},"deux":{"prix":1970}},"options":{"fcu4":{"prix":450,"avec":["sc1","elec","deux"]},"pitot":{"prix":150,"avec":["sc1","elec","deux"]},"fcu3":{"prix":null,"avec":["sc1","elec","deux"]},"fcu2":{"prix":40,"avec":["sc1","elec","deux"]},"croisement":{"prix":60,"avec":["sc1","elec","deux"]},"plateforme":{"prix":150,"avec":["sc1","elec","deux"]},"adaptateur":{"prix":135,"avec":["sc1","elec","deux"]},"cylindre":{"prix":25,"par":["cylindres"],"avec":["sc1","elec","deux"]},"plaque":{"prix":45,"avec":["sc1","elec","deux"]},"rail":{"prix":50,"avec":["ac1","deux"]},"paliers":{"prix":50,"avec":["ac1","deux"]},"sfvel":{"prix":0,"avec":["sc1","elec","deux"]},"sfcams":{"prix":0,"avec":["ac1","deux"]}},"remises":[]}</script>
+  <div class="conteneur">
+    <div class="cdf__tete">
+      <p class="surtitre" data-anime>Tarifs et devis</p>
+      <h1 class="cdf__titre" id="cdf-titre" data-anime="lignes">Composez votre banc.</h1>
+      <p class="cdf__intro masque-ecran-tres-bas" data-anime>Choisissez une base et vos options : le total s&#39;affiche en direct. Le devis vous est envoyé par e-mail avec les frais de port et le délai.</p>
+      <p class="cdf__tete-actions"><span class="hero-info" data-info-cle><span class="point-vif" aria-hidden="true"></span>Prix du site actuel · frais de port et délai dans le devis</span><a href="/contact?sujet=devis#devis" class="bouton" data-libelle="Contact" data-action-principale data-devis data-survol="magnetique">Demander ce devis</a></p>
+    </div>
+    <div class="cdf__grille">
+      <form class="cdf__form" novalidate>
+        <fieldset class="cdf__groupe">
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">1</span>Votre base</legend>
+          <div class="cdf__choix-liste">
+            <label class="cdf__choix" data-superpose><input type="radio" name="base" value="sc1" checked><span class="cdf__carte"><b class="cdf__nom">SmartFlow SC1</b><small>Débitmètre, connecteurs de pression, unité électronique FCU et logiciel PC.</small><span class="cdf__prix" data-prix></span></span></label>
+            <label class="cdf__choix" data-superpose><input type="radio" name="base" value="ac1"><span class="cdf__carte"><b class="cdf__nom">SmartCams AC1</b><small>Banc complet : rail de 60 cm, comparateur, électronique et logiciel.</small><span class="cdf__prix" data-prix></span></span></label>
+            <label class="cdf__choix" data-superpose><input type="radio" name="base" value="deux"><span class="cdf__carte"><b class="cdf__nom">SmartFlow SC1 + SmartCams AC1</b><small>Les deux bancs, un même logiciel.</small><span class="cdf__prix" data-prix></span></span></label>
+            <label class="cdf__choix" data-superpose><input type="radio" name="base" value="elec"><span class="cdf__carte"><b class="cdf__nom">Électronique et logiciel seuls</b><small>FCU, câbles et capteurs, pour adapter un ancien débitmètre.</small><span class="cdf__prix" data-prix></span></span></label>
+          </div>
+        </fieldset>
+        <fieldset class="cdf__groupe">
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">2</span>Options SmartFlow</legend>
+          <div class="cdf__choix-liste">
+            <label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="fcu4"><span class="cdf__carte"><b class="cdf__nom">Option FCU-4</b><small>Vanne motorisée : régulation de la pression de test.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="pitot"><span class="cdf__carte"><b class="cdf__nom">Sonde de Pitot</b><small>Mesure de la vitesse des gaz.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="fcu3"><span class="cdf__carte"><b class="cdf__nom">Option FCU-3</b><small>Entrée de pression auxiliaire pour une sonde de Pitot.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="fcu2"><span class="cdf__carte"><b class="cdf__nom">Option FCU-2</b><small>Sortie relais pour piloter des électrovannes.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="croisement"><span class="cdf__carte"><b class="cdf__nom">Kit de croisement manuel des tubes</b><small>Bascule des capteurs entre admission et échappement.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="plateforme"><span class="cdf__carte"><b class="cdf__nom">Plateforme aluminium</b><small>Table 600 × 300 et support du débitmètre.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="adaptateur"><span class="cdf__carte"><b class="cdf__nom">Adaptateur de cylindre complet</b><small>Plaque supérieure et cylindre.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="plaque"><span class="cdf__carte"><b class="cdf__nom">Plaque supérieure seule</b><small>Côté culasse.</small><span class="cdf__prix" data-prix></span></span></label>
+            <label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="cylindre"><span class="cdf__carte"><b class="cdf__nom">Cylindre seul</b><small>Cylindre supplémentaire pour un autre alésage.</small><span class="cdf__prix" data-prix></span></span></label>
+          </div>
+          <div class="cdf__qte">
+            <label for="cdf-cylindres">Cylindres supplémentaires <small>1 à 6</small></label>
+            <div class="cdf__pas">
+              <button type="button" data-pas="-1" aria-label="Un cylindre de moins">−</button>
+              <input id="cdf-cylindres" name="cylindres" type="number" min="1" max="6" step="1" value="1" inputmode="numeric" data-unites="cylindre|cylindres">
+              <button type="button" data-pas="1" aria-label="Un cylindre de plus">+</button>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset class="cdf__groupe">
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">3</span>Options SmartCams</legend>
+          <div class="cdf__choix-liste"><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="rail"><span class="cdf__carte"><b class="cdf__nom">Option rail « long »</b><small>Rail de 80 cm.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="paliers"><span class="cdf__carte"><b class="cdf__nom">Kit paliers</b><small>Pour les arbres de 24 mm.</small><span class="cdf__prix" data-prix></span></span></label></div>
+        </fieldset>
+        <fieldset class="cdf__groupe">
+          <legend class="cdf__legende"><span class="cdf__num" aria-hidden="true">4</span>Logiciels</legend>
+          <div class="cdf__choix-liste"><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="sfvel"><span class="cdf__carte"><b class="cdf__nom">Logiciel SmartFlow-Vel</b><small>Option gratuite.</small><span class="cdf__prix" data-prix></span></span></label><label class="cdf__choix" data-superpose><input type="checkbox" name="options" value="sfcams"><span class="cdf__carte"><b class="cdf__nom">Logiciel SmartFlow-Cams</b><small>Option gratuite.</small><span class="cdf__prix" data-prix></span></span></label></div>
+        </fieldset>
+        <div class="cdf__mini" aria-hidden="true">
+          <span class="cdf__mini-total"><small>Total estimé</small> <b data-total-mini>975 €</b></span>
+          <a class="bouton" href="#cdf-recap" tabindex="-1" data-sans-transition>Le détail</a>
+        </div>
+      </form>
+      <aside class="cdf__recap" id="cdf-recap" data-visuel aria-labelledby="cdf-recap-titre">
+        <p class="surtitre" id="cdf-recap-titre">Total estimé</p>
+        <p class="cdf__total" data-prix><span class="visuellement-cache">Total estimé : </span><span data-total>975 €</span></p>
+        <p class="cdf__par" data-par-unite></p>
+        <p class="cdf__mention">Total indicatif, hors frais de port.</p>
+        <a href="/contact?sujet=devis#devis" class="bouton cdf__appel" data-libelle="Contact" data-devis>Demander ce devis</a>
+        <ul class="cdf__lignes" data-lignes aria-label="Le détail"></ul>
+        <p class="visuellement-cache" aria-live="polite" aria-atomic="true" data-annonce></p>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="liste-prix theme-clair" id="liste">
+  <div class="conteneur">
+    <header class="tete-section"><p class="surtitre" data-anime>Liste de prix</p><h2 data-anime="lignes">Toutes les pièces, tous les prix.</h2></header>
+    <div class="filtres" role="group" aria-label="Liste de prix" data-anime>
+      <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tout</button>
+      <button type="button" class="filtre" data-filtre="smartflow" aria-pressed="false">SmartFlow, soufflerie de culasse</button><button type="button" class="filtre" data-filtre="smartcams" aria-pressed="false">SmartCams, banc d&#39;arbre à cames</button><button type="button" class="filtre" data-filtre="logiciel" aria-pressed="false">Logiciels</button>
+    </div>
+    <table class="table-prix" data-visuel>
+      <thead><tr><th scope="col">Article</th><th scope="col">Détail</th><th scope="col" class="num">Prix</th></tr></thead>
+      <tbody>
+        <tr data-famille="smartflow" style="--i:0"><th scope="row">SmartFlow SC1</th><td>Débitmètre, connecteurs de pression, unité électronique FCU et logiciel PC.</td><td class="num prix" data-prix>975 €</td></tr><tr data-famille="smartflow" style="--i:1"><th scope="row">Électronique et logiciel seuls</th><td>FCU, câbles et capteurs, pour adapter un ancien débitmètre.</td><td class="num prix" data-prix>550 €</td></tr><tr data-famille="smartflow" style="--i:2"><th scope="row">Option FCU-2</th><td>Sortie relais pour piloter des électrovannes.</td><td class="num prix" data-prix>40 €</td></tr><tr data-famille="smartflow" style="--i:3"><th scope="row">Option FCU-3</th><td>Entrée de pression auxiliaire pour une sonde de Pitot.</td><td class="num prix" data-prix>sur devis</td></tr><tr data-famille="smartflow" style="--i:4"><th scope="row">Option FCU-4</th><td>Vanne motorisée : régulation de la pression de test.</td><td class="num prix" data-prix>450 €</td></tr><tr data-famille="smartflow" style="--i:5"><th scope="row">Kit de croisement manuel des tubes</th><td>Bascule des capteurs entre admission et échappement.</td><td class="num prix" data-prix>60 €</td></tr><tr data-famille="smartflow" style="--i:6"><th scope="row">Plateforme aluminium</th><td>Table 600 × 300 et support du débitmètre.</td><td class="num prix" data-prix>150 €</td></tr><tr data-famille="smartflow" style="--i:7"><th scope="row">Adaptateur de cylindre complet</th><td>Plaque supérieure et cylindre.</td><td class="num prix" data-prix>135 €</td></tr><tr data-famille="smartflow" style="--i:8"><th scope="row">Cylindre seul</th><td>Cylindre supplémentaire pour un autre alésage.</td><td class="num prix" data-prix>25 €</td></tr><tr data-famille="smartflow" style="--i:9"><th scope="row">Plaque supérieure seule</th><td>Côté culasse.</td><td class="num prix" data-prix>45 €</td></tr><tr data-famille="smartflow" style="--i:10"><th scope="row">Sonde de Pitot</th><td>Mesure de la vitesse des gaz.</td><td class="num prix" data-prix>150 €</td></tr><tr data-famille="smartcams" style="--i:11"><th scope="row">SmartCams AC1</th><td>Banc complet : rail de 60 cm, comparateur, électronique et logiciel.</td><td class="num prix" data-prix>995 €</td></tr><tr data-famille="smartcams" style="--i:12"><th scope="row">Option rail « long »</th><td>Rail de 80 cm.</td><td class="num prix" data-prix>50 €</td></tr><tr data-famille="smartcams" style="--i:13"><th scope="row">Kit paliers</th><td>Pour les arbres de 24 mm.</td><td class="num prix" data-prix>50 €</td></tr><tr data-famille="logiciel" style="--i:14"><th scope="row">Logiciel SmartFlow-Cams</th><td>Option gratuite.</td><td class="num prix" data-prix>gratuit</td></tr><tr data-famille="logiciel" style="--i:15"><th scope="row">Logiciel SmartFlow-Vel</th><td>Option gratuite.</td><td class="num prix" data-prix>gratuit</td></tr>
+        <tr data-famille="smartflow"><th scope="row">Adaptateur de cylindre sur mesure</th><td>—</td><td class="num">Nous consulter</td></tr><tr data-famille="smartflow"><th scope="row">Outillage de levée</th><td>—</td><td class="num">Nous consulter</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Prix du site actuel. Frais de port et délai précisés dans le devis.</p>
+  </div>
+</section>
+<section class="commande" id="commande">
+  <div class="conteneur">
+    <header class="tete-section"><p class="surtitre" data-anime>Commander</p><h2 data-anime="lignes">Quatre étapes, toutes par écrit.</h2></header>
+    <ol class="etapes-cmd" data-anime="cascade" data-visuel>
+      <li><span class="etape-num">01</span><h3>Vous choisissez</h3><p>Les articles, votre code postal et votre pays : le composeur prépare la demande.</p></li><li><span class="etape-num">02</span><h3>Nous envoyons le devis</h3><p>Par e-mail, avec les frais d&#39;expédition et le délai de livraison.</p></li><li><span class="etape-num">03</span><h3>Vous acceptez le bon de commande</h3><p>Nous vous renvoyons un bon de commande à accepter.</p></li><li><span class="etape-num">04</span><h3>Vous payez par virement</h3><p>Le délai court à partir du paiement, en jours ouvrables.</p></li>
+    </ol>
+    <svg class="etapes-trait" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M10 10 H 990" data-fx-trait/></svg>
+    <p class="note">Pas de commande par téléphone : il sert aux questions techniques, de 10 h à 12 h.</p>
+    <div class="livraison" data-anime="cascade">
+      <div><p class="petit-titre">Livraison · France</p><p class="livraison-grand">2 j</p><p>La Poste, 2 jours ouvrables</p></div>
+      <div><p class="petit-titre">Livraison · Étranger</p><p class="livraison-grand">4 à 8 j</p><p>Services postaux français, 4 à 8 jours ouvrables. Taxes, droits et formalités de douane à la charge du destinataire.</p></div>
+    </div>
+  </div>
+</section>
+<section class="garantie fond-2" id="garantie">
+  <div class="conteneur garantie-grille">
+    <div>
+      <p class="surtitre" data-anime>Garantie et SAV</p>
+      <h2 data-anime="lignes">Un an, main-d&#39;œuvre comprise.</h2>
+      <p class="note" data-anime>RG eConcept ne peut être tenu responsable des modifications apportées à vos pièces ni de leurs conséquences.</p>
+    </div>
+    <ul class="liste-coches" data-anime="cascade"><li>Tout le matériel est garanti un an, main-d&#39;œuvre comprise, retour en nos locaux</li><li>Échange standard sous un an, sur présentation de la facture</li><li>Hors garantie : devis de réparation sous 15 jours</li><li>Un boîtier électronique ouvert n&#39;est plus garanti</li><li>Frais de port à la charge du client</li></ul>
+  </div>
+</section>
+<section class="appel" id="fin">
+  <div class="conteneur appel-grille">
+    <h2 data-anime="lignes">Une hésitation sur une option ?</h2>
+    <div>
+      <p data-anime>Appelez de 10 h à 12 h pour les points techniques, ou envoyez votre sélection : nous répondons par écrit.</p>
+      <p class="fin-actions" data-anime>
+        <a href="/contact?sujet=devis#devis" class="bouton" data-libelle="Contact" data-survol="magnetique" data-devis>Envoyer ma demande</a>
+        <a class="bouton bouton--contour" href="tel:+33670934091" data-survol="magnetique">Appeler 06 70 93 40 91</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-rge.webp" alt="RG eConcept" width="560" height="222" loading="lazy">
+      <p>Bancs d&#39;essai moteur en kit, conçus et assemblés à Trets, dans les Bouches-du-Rhône.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>956 chemin de la Sérignane, 13530 Trets<br><a href="tel:+33670934091">06 70 93 40 91</a><br><span class="selectionnable">contact@rgeconcept.fr</span></p>
+      <p class="pied-doux">Questions techniques au téléphone de 10 h à 12 h. Devis et commandes par écrit.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/smartflow" data-libelle="SmartFlow">SmartFlow</a></li><li><a href="/smartcams" data-libelle="SmartCams">SmartCams</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/tarifs" data-libelle="Tarifs" aria-current="page">Tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li><a href="https://www.facebook.com/RGeConcept/" target="_blank" rel="noopener">Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="https://www.youtube.com/channel/UC8_sIMjNF8ZuT_P348MR9nQ" target="_blank" rel="noopener">YouTube <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
+</div>
+</body>
+</html>

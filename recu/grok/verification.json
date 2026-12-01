@@ -1,0 +1,306 @@
+{
+  "date": "2026-11-30T18:13:09.793Z",
+  "plan": "/home/claude/rgeconcept-maquette/_suivi/plan-images.json",
+  "attendus": 12,
+  "recus": 12,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "accueil-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Extreme close-up of the intake side of a bare cast-aluminium cylinder head seen at a low three-quarter angle, two smooth oval intake ports on the right half of the frame disappearing into darkness, faint thin wisps of pale smoke being drawn into the ports, the left half of the frame falling into deep graphite shadow, empty workshop, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Extreme close-up of the intake side of a bare cast-aluminium cylinder head seen at a low three-quarter angle, two smooth oval intake ports on the right half of the frame disappearing into darkness, faint thin wisps of pale smoke being drawn into the ports, the left half of the frame falling into deep graphite shadow, empty workshop, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-etalon.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Macro photograph of a thin brushed-aluminium plate lying flat on dark steel, a single perfectly bored round hole with a crisp chamfered edge on the right third of the frame, cold ice-blue light grazing the brushed grain, the left two thirds smooth, dark and almost empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-etalon-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Macro photograph of a thin brushed-aluminium plate lying flat on dark steel, a single perfectly bored round hole with a crisp chamfered edge on the right third of the frame, cold ice-blue light grazing the brushed grain, the left two thirds smooth, dark and almost empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Long exposure photograph in deep darkness of thin streams of pale smoke flowing from the left and curving smoothly into the round open end of a machined aluminium tube on the right side of the frame, calm and abstract, the centre and left kept dark and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Long exposure photograph in deep darkness of thin streams of pale smoke flowing from the left and curving smoothly into the round open end of a machined aluminium tube on the right side of the frame, calm and abstract, the centre and left kept dark and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "smartcams-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A polished steel camshaft lying horizontally across the frame on two machined steel V-blocks on a dark steel surface, the egg-shaped lobes catching a thin line of warm orange light along their profile, cold ice-blue fill light, deep graphite background, nothing else on the surface. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/accueil-ouverture",
+      "attendu": "accueil-ouverture.jpg",
+      "fichier": "accueil-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Extreme close-up of the intake side of a bare cast-aluminium cylinder head seen at a low three-quarter angle, two smooth oval intake ports on the right half of the frame disappearing into darkness, faint thin wisps of pale smoke being drawn into the ports, the left half of the frame falling into deep graphite shadow, empty workshop, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-ouverture",
+      "mobile": true,
+      "attendu": "accueil-ouverture-mobile.jpg",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Extreme close-up of the intake side of a bare cast-aluminium cylinder head seen at a low three-quarter angle, two smooth oval intake ports on the right half of the frame disappearing into darkness, faint thin wisps of pale smoke being drawn into the ports, the left half of the frame falling into deep graphite shadow, empty workshop, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-etalon",
+      "attendu": "accueil-etalon.jpg",
+      "fichier": "accueil-etalon.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Macro photograph of a thin brushed-aluminium plate lying flat on dark steel, a single perfectly bored round hole with a crisp chamfered edge on the right third of the frame, cold ice-blue light grazing the brushed grain, the left two thirds smooth, dark and almost empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-etalon",
+      "mobile": true,
+      "attendu": "accueil-etalon-mobile.jpg",
+      "fichier": "accueil-etalon-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Macro photograph of a thin brushed-aluminium plate lying flat on dark steel, a single perfectly bored round hole with a crisp chamfered edge on the right third of the frame, cold ice-blue light grazing the brushed grain, the left two thirds smooth, dark and almost empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "attendu": "accueil-appel.jpg",
+      "fichier": "accueil-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Long exposure photograph in deep darkness of thin streams of pale smoke flowing from the left and curving smoothly into the round open end of a machined aluminium tube on the right side of the frame, calm and abstract, the centre and left kept dark and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "mobile": true,
+      "attendu": "accueil-appel-mobile.jpg",
+      "fichier": "accueil-appel-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Long exposure photograph in deep darkness of thin streams of pale smoke flowing from the left and curving smoothly into the round open end of a machined aluminium tube on the right side of the frame, calm and abstract, the centre and left kept dark and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/smartflow-ouverture",
+      "attendu": "smartflow-ouverture.jpg",
+      "fichier": "smartflow-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/smartcams-ouverture",
+      "attendu": "smartcams-ouverture.jpg",
+      "fichier": "smartcams-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A polished steel camshaft lying horizontally across the frame on two machined steel V-blocks on a dark steel surface, the egg-shaped lobes catching a thin line of warm orange light along their profile, cold ice-blue fill light, deep graphite background, nothing else on the surface. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Photorealistic, cinematic product-photography lighting, precise, quiet and nocturnal mood, palette of deep graphite black, cold steel grey, pale ice-blue highlights and one small warm orange accent light, low raking side light with a cool ice-blue rim light and deep soft shadows, tactile raw cast aluminium, machined steel and polished port walls, set in a small engine-tuning workshop on a winter night, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/smartcams-ouverture",
+      "mobile": true,
+      "attendu": "smartcams-ouverture-mobile.jpg",
+      "fichier": "smartcams-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/page-404",
+      "mobile": true,
+      "attendu": "page-404-mobile.jpg",
+      "fichier": "page-404-mobile.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

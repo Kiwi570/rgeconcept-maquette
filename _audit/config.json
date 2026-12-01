@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.rgeconcept.fr",
+  "pagesTypes": ["/", "/smartflow", "/smartcams", "/realisations", "/tarifs", "/contact"],
+  "effets": ["filets-air", "jauge", "levee", "cinquante-mesures", "eclate", "tubes", "synoptique", "came", "carte-ateliers", "composeur", "carte-trets"],
+  "grille": { "dispenses": {} }
+}

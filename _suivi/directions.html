@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RG eConcept · trois directions</title>
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:SairaI;src:url(saira-i.woff2) format('woff2');font-weight:100 900;font-stretch:50% 125%;font-style:italic}
+@font-face{font-family:ISans;src:url(isans.woff2) format('woff2');font-weight:400 700;font-stretch:75% 100%}
+@font-face{font-family:ISerif;src:url(iserif-i.woff2) format('woff2');font-style:italic}
+@font-face{font-family:JBM;src:url(jbm.woff2) format('woff2');font-weight:500}
+@font-face{font-family:Plex;src:url(plex.woff2) format('woff2');font-weight:500}
+@font-face{font-family:Barlow;src:url(barlow.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Barlow;src:url(barlow5.woff2) format('woff2');font-weight:500}
+*{box-sizing:border-box;margin:0}
+body{background:#2a2c2e;font:15px/1.5 system-ui,sans-serif;color:#222;padding:28px}
+h1.t{color:#fff;font:600 22px system-ui;margin-bottom:4px}
+p.s{color:#b9bfc4;margin-bottom:22px}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.dir{border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.tete{padding:26px 26px 22px;position:relative;min-height:330px}
+.tete img{width:150px;display:block;margin-bottom:26px}
+.nom{font:600 12px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;opacity:.8}
+.titre{margin-bottom:14px}
+.texte{font-size:15px;max-width:34ch;margin-bottom:16px}
+.mesures{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+.mesures b{display:block;font-size:26px;line-height:1.1}
+.mesures span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.bouton{display:inline-block;padding:12px 18px;border-radius:6px;font-weight:600;font-size:14px}
+.corps{background:#fff;padding:20px 24px 24px;flex:1;font-size:13.5px;line-height:1.5}
+.corps h3{font:600 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#777;margin:14px 0 6px}
+.corps h3:first-child{margin-top:0}
+.pal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pal div{border-radius:6px;padding:28px 6px 6px;font:500 10.5px/1.3 ui-monospace,monospace;border:1px solid rgba(0,0,0,.08)}
+.corps ol{padding-left:18px}
+.corps li{margin-bottom:2px}
+.reco{display:inline-block;background:#ED682E;color:#0F1215;font:700 11px system-ui;padding:3px 8px;border-radius:99px;margin-left:6px;letter-spacing:.04em}
+.contr{font:500 11.5px ui-monospace,monospace;color:#333;background:#f2f2f2;padding:6px 8px;border-radius:6px;margin-top:6px}
+/* A */
+.A .tete{background:#0F1215;color:#E8ECEF}
+.A .titre{font-family:Archivo;font-weight:800;font-stretch:125%;text-transform:uppercase;font-size:34px;line-height:.98;letter-spacing:-.01em}
+.A .titre em{font-style:normal;color:#ED682E}
+.A .texte{font-family:Archivo;font-stretch:100%;color:#C4CCD3}
+.A .mesures b{font-family:JBM;color:#BAD9EA}
+.A .bouton{background:#ED682E;color:#0F1215;font-family:Archivo}
+.A .filets{position:absolute;right:-30px;top:40px;width:170px;opacity:.55}
+/* B */
+.B .tete{background:#F2F1EC;color:#16191C}
+.B .bande{background:#13202B;margin:-26px -26px 22px;padding:18px 26px}
+.B .bande img{margin:0;width:130px}
+.B .titre{font-family:ISans;font-weight:700;font-stretch:78%;font-size:42px;line-height:.98;letter-spacing:-.01em}
+.B .titre em{font-family:ISerif;font-weight:400;font-stretch:100%;color:#B9471A;font-size:1.08em}
+.B .texte{font-family:ISans;font-stretch:100%;color:#40464C}
+.B .mesures b{font-family:Plex;color:#13202B}
+.B .bouton{background:#ED682E;color:#13202B;font-family:ISans}
+.B .grille-mm{position:absolute;inset:0;background-image:linear-gradient(#13202b10 1px,transparent 1px),linear-gradient(90deg,#13202b10 1px,transparent 1px);background-size:18px 18px;pointer-events:none}
+/* C */
+.C .tete{background:#0C0C0D;color:#F4F2ED}
+.C .titre{font-family:SairaI;font-style:italic;font-weight:800;font-stretch:62%;text-transform:uppercase;font-size:54px;line-height:.86}
+.C .titre em{font-style:italic;color:#ED682E}
+.C .texte{font-family:Barlow;color:#C9C6BF}
+.C .mesures b{font-family:SairaI;font-style:italic;font-weight:700;font-stretch:80%;color:#F4F2ED;font-size:30px}
+.C .bouton{background:#ED682E;color:#0C0C0D;font-family:Barlow;font-weight:500;transform:skewX(-8deg)}
+.C .ruban{background:#ED682E;color:#0C0C0D;font:italic 700 13px/1 SairaI;font-stretch:80%;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding:7px 0;margin:18px -26px -22px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<h1 class="t">RG eConcept · trois directions artistiques</h1>
+<p class="s">Logo orange #ED682E et bleu glace #BAD9EA, pensé pour un fond sombre. Contrastes mesurés (WCAG) sous chaque palette.</p>
+<div class="grille">
+
+<section class="dir A">
+  <div class="tete">
+    <svg class="filets" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#BAD9EA" stroke-linecap="round">
+      <path d="M0 40 C80 40 110 80 160 98" stroke-opacity=".55"/><path d="M0 70 C70 70 110 92 160 100" stroke-opacity=".8"/><path d="M0 100 C60 100 110 100 160 101" stroke-width="1.6"/><path d="M0 130 C70 130 110 108 160 102" stroke-opacity=".8"/><path d="M0 160 C80 160 110 120 160 104" stroke-opacity=".55"/></g>
+      <circle cx="170" cy="101" r="14" fill="none" stroke="#ED682E" stroke-width="3"/></svg>
+    <img src="logo.png" alt="RG eConcept">
+    <p class="nom">A · Banc de nuit <span class="reco">Recommandée</span></p>
+    <h2 class="titre">Mesurez ce que votre culasse <em>respire</em>.</h2>
+    <p class="texte">Soufflerie de culasse en kit, un aspirateur d'atelier comme source d'air, le logiciel compris.</p>
+    <div class="mesures"><div><b>0,5 %</b><span>répétabilité</span></div><div><b>83,8</b><span>CFM moyens</span></div><div><b>975 €</b><span>SmartFlow SC1</span></div></div>
+    <a class="bouton">Composer mon banc</a>
+  </div>
+  <div class="corps">
+    <h3>Palette</h3>
+    <div class="pal">
+      <div style="background:#0F1215;color:#E8ECEF">#0F1215<br>fond</div>
+      <div style="background:#181D22;color:#E8ECEF">#181D22<br>second fond</div>
+      <div style="background:#EDF1F3;color:#0F1215">#EDF1F3<br>clair (tarifs, FAQ)</div>
+      <div style="background:#ED682E;color:#0F1215">#ED682E<br>accent RG</div>
+      <div style="background:#BAD9EA;color:#0F1215">#BAD9EA<br>bleu glace</div>
+      <div style="background:#E8ECEF;color:#0F1215">#E8ECEF<br>texte</div>
+    </div>
+    <p class="contr" data-c="#0F1215/#ED682E,#0F1215/#BAD9EA,#E8ECEF/#0F1215,#ED682E/#0F1215,#0F1215/#EDF1F3">…</p>
+    <h3>Typographies</h3>
+    Archivo Expanded ExtraBold (titres en capitales) · Archivo (texte) · JetBrains Mono (mesures, prix)
+    <h3>L'idée qui relie</h3>
+    Le flux d'air : des filets bleu glace aspirés à travers le conduit, comme sur le banc. Ils ouvrent le site et reviennent discrètement, jamais en décor répété.
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture : culasse en macro, filets d'air aspirés, jauge qui monte à 28 "H2O, prix d'appel</li><li>Deux bancs : SmartFlow et SmartCams</li><li>Comment ça marche, épinglé : la soupape se lève, la courbe débit/levée se trace</li><li>Répétabilité : 50 mesures tombent autour de 83,8 CFM</li><li>Le kit en vue éclatée</li><li>La source flottante : l'aspirateur d'atelier</li><li>Le logiciel : jauges et 32 courbes</li><li>Sept ateliers qui l'utilisent, leurs mots</li><li>Composez votre banc, total en direct, devis</li><li>Appel final et contact</li></ol>
+    <h3>Animations principales</h3>
+    Filets d'air au pointeur, soupape et courbe pilotées par le défilement, points de mesure qui tombent, vue éclatée, compteurs en mono, total qui compte.
+    <h3>Favorite la plus proche par le niveau</h3>
+    Les Plus Hautes Eaux (sombre, chiffres, un effet de matière tiré du sujet)
+  </div>
+</section>
+
+<section class="dir B">
+  <div class="tete">
+    <div class="grille-mm"></div>
+    <div class="bande"><img src="logo.png" alt="RG eConcept"></div>
+    <p class="nom">B · Planche d'essai</p>
+    <h2 class="titre">Le débit, mesuré au <em>millième</em>.</h2>
+    <p class="texte">Bancs d'essai en kit pour culasses et arbres à cames, pensés pour l'atelier.</p>
+    <div class="mesures"><div><b>0,1 %</b><span>résolution</span></div><div><b>104 mm</b><span>alésage max</span></div><div><b>995 €</b><span>SmartCams AC1</span></div></div>
+    <a class="bouton">Composer mon banc</a>
+  </div>
+  <div class="corps">
+    <h3>Palette</h3>
+    <div class="pal">
+      <div style="background:#F2F1EC;color:#16191C">#F2F1EC<br>fond papier</div>
+      <div style="background:#E5E7E4;color:#16191C">#E5E7E4<br>second fond</div>
+      <div style="background:#13202B;color:#F2F1EC">#13202B<br>nuit (ouverture, fin)</div>
+      <div style="background:#ED682E;color:#13202B">#ED682E<br>boutons</div>
+      <div style="background:#B9471A;color:#fff">#B9471A<br>accent sur clair</div>
+      <div style="background:#16191C;color:#F2F1EC">#16191C<br>texte</div>
+    </div>
+    <p class="contr" data-c="#13202B/#ED682E,#B9471A/#F2F1EC,#16191C/#F2F1EC,#F2F1EC/#13202B">…</p>
+    <h3>Typographies</h3>
+    Instrument Sans condensé (titres) · un mot en Instrument Serif italique · IBM Plex Mono (mesures)
+    <h3>L'idée qui relie</h3>
+    Le tracé : courbes, cotes et synoptique qui se dessinent comme sur une table traçante, sur un papier millimétré discret.
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture en bande nuit : photo du banc, cotes qui se tracent autour</li><li>Deux bancs en grandes cartes</li><li>Synoptique : aspirateur, débitmètre, culasse, FCU, PC, qui s'assemble au défilement</li><li>Les chiffres en grand</li><li>Courbe d'essai tracée</li><li>Ateliers clients</li><li>Composez votre banc</li><li>FAQ courte et appel final</li></ol>
+    <h3>Animations principales</h3>
+    Plume qui trace, cotes, synoptique monté pièce par pièce, chiffres qui défilent, cartes en cascade.
+    <h3>Favorite la plus proche par le niveau</h3>
+    Fit-Tri (sobre, un seul système, outils utiles)
+  </div>
+</section>
+
+<section class="dir C">
+  <div class="tete">
+    <img src="logo.png" alt="RG eConcept">
+    <p class="nom">C · Paddock</p>
+    <h2 class="titre">Préparez.<br>Mesurez.<br><em>Gagnez du débit.</em></h2>
+    <p class="texte">Les bancs d'essai des préparateurs, du garage à l'atelier de course.</p>
+    <div class="mesures"><div><b>7</b><span>ateliers clients</span></div><div><b>1 min 15</b><span>pour une came</span></div><div><b>1 an</b><span>garantie</span></div></div>
+    <a class="bouton">Composer mon banc</a>
+    <div class="ruban">0,5 % de répétabilité · 0–40 "H2O · 32 courbes comparées · export CSV · 0,5 % de répétabilité · 0–40 "H2O</div>
+  </div>
+  <div class="corps">
+    <h3>Palette</h3>
+    <div class="pal">
+      <div style="background:#F4F2ED;color:#0C0C0D">#F4F2ED<br>fond clair</div>
+      <div style="background:#0C0C0D;color:#F4F2ED">#0C0C0D<br>noir</div>
+      <div style="background:#ED682E;color:#0C0C0D">#ED682E<br>accent RG</div>
+      <div style="background:#E4E1D9;color:#0C0C0D">#E4E1D9<br>second clair</div>
+      <div style="background:#5B5F63;color:#fff">#5B5F63<br>gris</div>
+      <div style="background:#BAD9EA;color:#0C0C0D">#BAD9EA<br>bleu glace</div>
+    </div>
+    <p class="contr" data-c="#0C0C0D/#ED682E,#0C0C0D/#F4F2ED,#5B5F63/#F4F2ED,#ED682E/#0C0C0D">…</p>
+    <h3>Typographies</h3>
+    Saira très condensé italique (titres géants) · Barlow (texte et chiffres)
+    <h3>L'idée qui relie</h3>
+    L'énergie du paddock : titres penchés géants, ruban de mesures qui défile, photos des ateliers clients en avant.
+    <h3>Plan de l'accueil</h3>
+    <ol><li>Ouverture : titre géant mot par mot, ruban des mesures</li><li>Deux bancs</li><li>Les ateliers clients en galerie horizontale</li><li>Comment ça marche en trois temps</li><li>Les chiffres</li><li>Composez votre banc</li><li>Appel final</li></ol>
+    <h3>Animations principales</h3>
+    Titres qui entrent en vitesse, ruban défilant, galerie épinglée, compteurs, cartes qui s'inclinent.
+    <h3>Favorite la plus proche par le niveau</h3>
+    Cool Canyoning (titres géants, outils pour choisir)
+  </div>
+</section>
+
+</div>
+<script>
+function lum(h){const c=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function ratio(a,b){const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+document.querySelectorAll('[data-c]').forEach(p=>{p.textContent='Contrastes : '+p.dataset.c.split(',').map(s=>{const[t,f]=s.split('/');return t+' sur '+f+' '+ratio(t,f).toFixed(1)+':1'}).join(' · ')})
+</script>
+</body>
+</html>

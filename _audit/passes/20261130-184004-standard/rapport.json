@@ -1,0 +1,3757 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/contact-fr.jpg",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/realisations-fr.jpg",
+      "etape": "fichiers",
+      "page": "realisations.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/smartcams-fr.jpg",
+      "etape": "fichiers",
+      "page": "smartcams.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/smartflow-fr.jpg",
+      "etape": "fichiers",
+      "page": "smartflow.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/tarifs-fr.jpg",
+      "etape": "fichiers",
+      "page": "tarifs.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-contenu.conteneur:nth-of-type(1) > p.hero-actions:nth-of-type(3) > a.bouton:nth-of-type(1) « Composer mon banc »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-contenu.conteneur:nth-of-type(1) > p.hero-info:nth-of-type(4) « SmartFlow SC1 : 975 €, logiciel compris »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.principe-bas > div.principe-courbe > svg.courbe > text:nth-of-type(1)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.principe-bas > div.principe-courbe > svg.courbe > text:nth-of-type(2)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > span.jauge-unite:nth-of-type(1) « \"H2O »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > b.jauge-valeur « 28,0 »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.banc-corps > dl.specs > div:nth-of-type(2) > dd « 0,5 % »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.banc-corps > dl.specs > div:nth-of-type(1) > dd « 0 à 40 \"H2O »",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#repetabilite > div.conteneur.repet-grille > div.repet-texte > p.repet-chiffre:nth-of-type(2) « 0,5% »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#repetabilite > div.conteneur.repet-grille > div.repet-texte > p.surtitre:nth-of-type(1) « RÉPÉTABILITÉ »",
+      "lieux": [
+        "768×1024 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#repetabilite > div.conteneur.repet-grille > div.repet-texte > h2 « CINQUANTE MESURES, LE MÊME DÉBIT. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#repetabilite > div.conteneur.repet-grille > div.repet-texte > p.repet-chiffre:nth-of-type(2) « 0,5% »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > span.jauge-unite:nth-of-type(1) « \"H2O »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > b.jauge-valeur « 27,8 »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > span.jauge-unite:nth-of-type(1) « \"H2O »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > b.jauge-valeur « 27,9 »",
+      "lieux": [
+        "844×390 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.principe-visuel:nth-of-type(2) > div.principe-bas > p.lecture-levee > b « 12,0 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.principe-visuel:nth-of-type(2) > div.principe-bas > p.lecture-levee > span:nth-of-type(1) « Levée »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "39 × 44 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte > p.ouv-actions:nth-of-type(3) > a.bouton « Écrire ma demande »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte > p.hero-info:nth-of-type(4) « Questions techniques : 10 h à 12 h »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "9.0 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.carte.carte--trets > svg.carte-svg > g.carte-ville:nth-of-type(1) > text",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "9.0 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.carte.carte--trets > svg.carte-svg > g.carte-ville:nth-of-type(2) > text",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "9.0 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.carte.carte--trets > svg.carte-svg > g.carte-ville:nth-of-type(3) > text",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "figure.carte.carte--trets > svg.carte-svg > g.carte-trets:nth-of-type(4) > text",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "39 × 44 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/contact-ouverture (4/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Établi d'atelier la nuit, tuyaux pneumatiques bleu »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.acces-grille > figure.carte.carte--trets > svg.carte-svg > circle.carte-onde.carte-onde--lente",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.acces-grille > figure.carte.carte--trets > svg.carte-svg > g.carte-ville:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.acces-grille > figure.carte.carte--trets > svg.carte-svg > path.carte-mer:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.acces-grille > figure.carte.carte--trets > svg.carte-svg > g.carte-ville:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/contact-ouverture (4/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Établi d'atelier la nuit, tuyaux pneumatiques bleu »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/contact-ouverture (4/5, faible, 27 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Établi d'atelier la nuit, tuyaux pneumatiques bleu »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(1) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(2) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(3) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(4) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(5) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(6) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-point:nth-of-type(7) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "figure.carte > svg.carte-svg > g.carte-trets:nth-of-type(8) > text",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "39 × 44 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "banc-armoire (3/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.mosaique > figure.media.mosaique-media:nth-of-type(3) > picture > img « Soufflerie rangée dans une armoire avec son aspira »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "client-ld-racing-2 (2/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.mosaique > figure.media.mosaique-media:nth-of-type(4) > picture > img « Banc SmartFlow de LD Racing sur son meuble d'ateli »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "client-banc-3 (2/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.mosaique > figure.media.mosaique-media:nth-of-type(5) > picture > img « Banc client sous un plan de travail, avec un aspir »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "client-banc-5 (2/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.mosaique > figure.media.mosaique-media:nth-of-type(6) > picture > img « Carburateurs en test, logiciel SmartFlow sur un po »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "client-ld-racing-3 (2/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.mosaique > figure.media.mosaique-media:nth-of-type(7) > picture > img « Débitmètre vertical de LD Racing sous le plateau »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(3)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(4)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(5)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(6)",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par figure.carte > svg.carte-svg > g.carte-trets:nth-of-type(8) > circle.carte-trets-c:nth-of-type(2)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(7)",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par figure.carte > svg.carte-svg > g.carte-trets:nth-of-type(8) > circle:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-point:nth-of-type(7)",
+      "lieux": [
+        "768×1024 normal",
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "client-ld-racing (3/5, faible, 27 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#ld-racing > figure.media.fiche-media > picture > img « Banc SmartFlow de LD Racing : culasse sur l'adapta »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > path.carte-pays:nth-of-type(1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-carte-grille > figure.carte > svg.carte-svg > g.carte-trets:nth-of-type(8)",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.came-cadre.conteneur > div.came-visuel:nth-of-type(2) > svg.profil-svg:nth-of-type(2) > text:nth-of-type(1)",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.came-cadre.conteneur > div.came-visuel:nth-of-type(2) > svg.profil-svg:nth-of-type(2) > text:nth-of-type(2)",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "39 × 44 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "sc-banc-arbre (3/5, faible, 27 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.banc-sc-grille > figure.media.banc-sc-media > picture > img « Arbre à cames monté sur le banc SmartCams AC1, com »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "figure.syno-figure > svg.syno-svg > g.syno-txt:nth-of-type(2) > text.syno-txt--doux:nth-of-type(3)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.0 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "figure.syno-figure > svg.syno-svg > g.syno-txt:nth-of-type(2) > text.syno-txt--doux:nth-of-type(7)",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "main#contenu > dialog.visionneuse > img",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/smartflow-ouverture (4/5, faible, 36 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Culasse en aluminium posée à l'envers, chambres de »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/smartflow-ouverture (4/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Culasse en aluminium posée à l'envers, chambres de »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.ouv-texte > p.ouv-grand-prix:nth-of-type(2) > span.ouv-prix-legende:nth-of-type(2) « débitmètre, FCU et logiciel compris »",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte > p.ouv-grand-prix:nth-of-type(2) > span:nth-of-type(1) « 975 »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/smartflow-ouverture (4/5, faible, 27 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > picture > img « Culasse en aluminium posée à l'envers, chambres de »",
+      "lieux": [
+        "1920×1080 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "aside#cdf-recap > a.bouton.cdf__appel « Demander ce devis »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "1366×768 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "39 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Tarifs »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "41 × 44 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Tarifs »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(1) > div.cdf__choix-liste > label.cdf__choix:nth-of-type(1) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix:nth-of-type(1) > span.cdf__carte > span.cdf__prix « 975 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(1) > div.cdf__choix-liste > label.cdf__choix:nth-of-type(2) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix:nth-of-type(2) > span.cdf__carte > span.cdf__prix « 995 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(1) > div.cdf__choix-liste > label.cdf__choix:nth-of-type(3) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix:nth-of-type(3) > span.cdf__carte > span.cdf__prix « 1 970 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(1) > div.cdf__choix-liste > label.cdf__choix:nth-of-type(4) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix:nth-of-type(4) > span.cdf__carte > span.cdf__prix « 550 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(1) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(1) > span.cdf__carte > span.cdf__prix « 450 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(2) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(2) > span.cdf__carte > span.cdf__prix « 150 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(3) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(3) > span.cdf__carte > span.cdf__prix « sur devis »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(4) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(4) > span.cdf__carte > span.cdf__prix « 40 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(5) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(5) > span.cdf__carte > span.cdf__prix « 60 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(6) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(6) > span.cdf__carte > span.cdf__prix « 150 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(7) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(7) > span.cdf__carte > span.cdf__prix « 135 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(8) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(8) > span.cdf__carte > span.cdf__prix « 45 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(2) > div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(9) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste:nth-of-type(1) > label.cdf__choix:nth-of-type(9) > span.cdf__carte > span.cdf__prix « 25 € par cylindre »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(3) > div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(1) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(1) > span.cdf__carte > span.cdf__prix « 50 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(3) > div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(2) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(2) > span.cdf__carte > span.cdf__prix « 50 € »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(4) > div.cdf__choix-liste > label.cdf__choix:nth-of-type(1) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix:nth-of-type(1) > span.cdf__carte > span.cdf__prix « gratuit »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "élément recouvert",
+      "detail": "par fieldset.cdf__groupe:nth-of-type(4) > div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(2) > input",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.cdf__choix-liste > label.cdf__choix.est-indispo:nth-of-type(2) > span.cdf__carte > span.cdf__prix « gratuit »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "1920×1080 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 340 px — largeurs : 320 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "balayage 320–1920",
+      "mode": "normal",
+      "lieux": [
+        "balayage 320–1920 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "débordement horizontal",
+      "detail": "page large de 348 px — largeurs : 320 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "balayage 320–1920",
+      "mode": "normal",
+      "lieux": [
+        "balayage 320–1920 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (65 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs#composeur",
+      "taille": "390×844",
+      "mode": "lien profond",
+      "lieux": [
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (65 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1#composeur",
+      "taille": "390×844",
+      "mode": "lien profond",
+      "lieux": [
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartcams → /tarifs?banc=ac1#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (65 px)",
+      "etape": "parcours",
+      "page": "/smartcams → /tarifs?banc=ac1#composeur",
+      "taille": "390×844",
+      "mode": "lien profond",
+      "lieux": [
+        "390×844 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/ → /tarifs?banc=elec#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1&options=fcu4#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1&options=pitot,fcu3#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "choix « options=pitot,fcu3 » non prérempli (valeur : pitot)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1&options=pitot,fcu3#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "lien profond",
+      "detail": "section cachée sous l'en-tête (66 px)",
+      "etape": "parcours",
+      "page": "/smartflow → /tarifs?banc=sc1&options=croisement#composeur",
+      "taille": "1366×768",
+      "mode": "lien profond",
+      "lieux": [
+        "1366×768 lien profond"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 35 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__scene:nth-of-type(2) > div.vec__plan > p.vec__mention « SCHÉMA ILLUSTRATIF »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) > button.vec__legende « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) > button.vec__legende « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 35 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__scene:nth-of-type(2) > div.vec__plan > p.vec__mention « SCHÉMA ILLUSTRATIF »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) > button.vec__legende « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) > button.vec__legende « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 35 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__scene:nth-of-type(2) > div.vec__plan > p.vec__mention « SCHÉMA ILLUSTRATIF »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 43 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(4) > button.vec__legende « 04 Débitmètre et élément primaire »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 91 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "div.vec__pieces:nth-of-type(3) > ol.vec__liste > li:nth-of-type(5) > button.vec__legende « 05 Raccord 63-40 pour l'aspirateur »",
+      "lieux": [
+        "1000×560 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 55 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1440×900",
+      "mode": "épinglé",
+      "selecteur": "section#kit > div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > p.vec__aussi:nth-of-type(2) « Inclus aussi : le boîtier FCU, les prises de press »",
+      "lieux": [
+        "1440×900 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 55 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1440×900",
+      "mode": "épinglé",
+      "selecteur": "section#kit > div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > p.vec__aussi:nth-of-type(2) « Inclus aussi : le boîtier FCU, les prises de press »",
+      "lieux": [
+        "1440×900 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 55 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1440×900",
+      "mode": "épinglé",
+      "selecteur": "section#kit > div.vec__cadre.conteneur > div.vec__pieces:nth-of-type(3) > p.vec__aussi:nth-of-type(2) « Inclus aussi : le boîtier FCU, les prises de press »",
+      "lieux": [
+        "1440×900 épinglé"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture absent (points 2 et 3)",
+      "detail": "aucun élément data-iris-centre : l’intro et le voile s’ouvrent alors depuis le centre de l’écran, pas depuis l’objet de la page",
+      "etape": "grille",
+      "page": "/tarifs",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#tarifs « TARIFS VOTRE BANC À PARTIR DE 975 €. Choisissez un »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.hero-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-contenu.conteneur:nth-of-type(1) > p.surtitre.hero-surtitre:nth-of-type(1) « SOUFFLERIE DE CULASSE EN KIT »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.jauge:nth-of-type(2) > span.jauge-texte > span.jauge-legende:nth-of-type(2) « pression d'essai américaine »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#bancs > div.conteneur > header.tete-section > p.surtitre « DEUX BANCS, UN MÊME LOGICIEL »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.bancs-grille.fx-fini > article.banc-carte:nth-of-type(1) > div.banc-corps > p.banc-type:nth-of-type(1) « SOUFFLERIE DE CULASSE »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.banc-corps > dl.specs > div:nth-of-type(1) > dt « pression de test »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.banc-corps > dl.specs > div:nth-of-type(2) > dt « répétabilité »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.banc-corps > dl.specs > div:nth-of-type(3) > dt « alésage maximal »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.bancs-grille.fx-fini > article.banc-carte:nth-of-type(2) > div.banc-corps > p.banc-type:nth-of-type(1) « BANC D'ARBRE À CAMES »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.banc-corps > dl.specs > div:nth-of-type(2) > dt « sommet de came »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#principe > div.principe-cadre.conteneur > div.principe-texte:nth-of-type(1) > p.surtitre « COMMENT ÇA MARCHE »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.principe-visuel:nth-of-type(2) > div.principe-bas > div.principe-courbe > p.petit-titre « COURBE DÉBIT / LEVÉE »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#repetabilite > figure.media.repet-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#repetabilite > div.conteneur.repet-grille > div.repet-texte > p.surtitre:nth-of-type(1) « RÉPÉTABILITÉ »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.repet-grille > figure.nuage > svg.nuage-svg > text.nuage-txt:nth-of-type(1)",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.repet-grille > figure.nuage > svg.nuage-svg > text.nuage-txt.nuage-txt--doux:nth-of-type(2)",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#kit > div.vec__cadre.conteneur > div.vec__tete:nth-of-type(1) > p.surtitre:nth-of-type(1) « CE QU'IL Y A SUR LE BANC »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.vec__cadre.conteneur > div.vec__scene:nth-of-type(2) > div.vec__plan > p.vec__mention « SCHÉMA ILLUSTRATIF »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "p#vec-liste « LES PIÈCES, DE HAUT EN BAS »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#logiciel > div.conteneur.logiciel-grille > div.logiciel-texte > p.surtitre:nth-of-type(1) « LE LOGICIEL SMARTFLOW »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-corps:nth-of-type(2) > dl.ecran-mesures > div:nth-of-type(1) > dt « Pression de test »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-corps:nth-of-type(2) > dl.ecran-mesures > div:nth-of-type(2) > dt « Pression de débit »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-corps:nth-of-type(2) > dl.ecran-mesures > div.ecran-mesure-cle:nth-of-type(3) > dt « Débit corrigé »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#logiciel > div.conteneur.logiciel-grille > figure.ecran > figcaption « Écran illustratif, valeurs reprises d'une capture  »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ateliers > div.conteneur > header.tete-section > p.surtitre « ILS L'UTILISENT »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.repet-grille > div.repet-texte > blockquote.citation-courte > p « « Taux de répétabilité de SmartFlow : 0,48 %. » »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ateliers > div.conteneur > blockquote.grande-citation > p « « Fabriquée en interne, les valeurs ont été compar »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.bancs-grille > article.banc-carte:nth-of-type(1) > div.banc-corps > p.banc-type:nth-of-type(1) « SOUFFLERIE DE CULASSE »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.bancs-grille > article.banc-carte:nth-of-type(2) > div.banc-corps > p.banc-type:nth-of-type(1) « BANC D'ARBRE À CAMES »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1920×1080 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#devis « DEMANDE ÉCRITE VOTRE DEMANDE DE DEVIS. Indiquez le »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#sav « UN SOUCI AVEC VOTRE BANC ? Décrivez-le par écrit,  »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#devis > div.conteneur.devis-grille > div > p.surtitre:nth-of-type(1) « DEMANDE ÉCRITE »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#acces > div.conteneur.acces-grille > div > p.surtitre:nth-of-type(1) « OÙ NOUS TROUVER »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#fin « LE PROCHAIN BANC, C'EST LE VÔTRE ? Racontez-nous v »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-carte-grille > div.ouv-texte > p.surtitre:nth-of-type(1) « RÉALISATIONS CLIENTS »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ateliers > div.conteneur > header.tete-section > p.surtitre « LES ATELIERS »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#eg-racing > div.fiche-corps > p.fiche-num:nth-of-type(1) « 01 · La Gravelle (53) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#eg-racing > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#ld-racing > div.fiche-corps > p.fiche-num:nth-of-type(1) « 02 · Volvic (63) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#ld-racing > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#ndtc > div.fiche-corps > p.fiche-num:nth-of-type(1) « 03 · Étouvy (14) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#ndtc > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#my-minirevolution > div.fiche-corps > p.fiche-num:nth-of-type(1) « 04 · Houdan (78) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#my-minirevolution > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#atelier-als > div.fiche-corps > p.fiche-num:nth-of-type(1) « 05 · Merville (31) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#atelier-als > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#annecy-moteur > div.fiche-corps > p.fiche-num:nth-of-type(1) « 06 · Annecy (74) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#annecy-moteur > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#stage-p > div.fiche-corps > p.fiche-num:nth-of-type(1) « 07 · Auriol (13) »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#stage-p > div.fiche-corps > p.petit-titre:nth-of-type(2) « CONFIGURATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#demonstration > div.conteneur.demo-grille > div > p.surtitre:nth-of-type(1) « BANC DE DÉMONSTRATION »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#eg-racing > div.fiche-corps > blockquote.citation-courte:nth-of-type(1) > p « « Fabriquée en interne, les valeurs ont été compar »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#eg-racing > div.fiche-corps > blockquote.citation-courte:nth-of-type(2) > p « « Je suis satisfait de la répétabilité de votre so »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#atelier-als > div.fiche-corps > blockquote.citation-courte > p « « Votre soufflerie fonctionne bien. » »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « « » »",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "article#stage-p > div.fiche-corps > blockquote.citation-courte > p « « Taux de répétabilité de SmartFlow : 0,48 %. » »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#notices « NOTICES ET CALCULS LE PROFIL, PLUSIEURS CAMES, LES »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « UN SMARTCAMS SUR VOTRE ÉTABLI. Seul ou avec un Sma »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.ouv-bandeau-tete > div:nth-of-type(1) > p.surtitre « BANC DE MESURE D'ARBRE À CAMES »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.bandeau-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#notices > div.conteneur > header.tete-section > p.surtitre « NOTICES ET CALCULS »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#notices > div.conteneur > div.options-sc > p.petit-titre:nth-of-type(1) « OPTIONS SMARTCAMS »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/smartcams",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#mesures « CARACTÉRISTIQUES CE QU'IL MESURE, ET À QUELLE PRÉC »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#unites « UNITÉS POUCES D'EAU, MBAR, CFM : LE CONVERTISSEUR. »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#faq « QUESTIONS FRÉQUENTES CE QU'ON NOUS DEMANDE SOUVENT »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#fin « VOTRE SMARTFLOW, AVEC VOS OPTIONS. Composez votre  »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte > p.surtitre:nth-of-type(1) « SOUFFLERIE DE CULASSE EN KIT »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.ouv-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#mesures > div.conteneur > header.tete-section > p.surtitre « CARACTÉRISTIQUES »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#source > div.conteneur > header.tete-section > p.surtitre « LA SOURCE D'AIR »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#logiciel > div.conteneur.logiciel-sf-grille > div:nth-of-type(2) > p.petit-titre « CAPTURES DU LOGICIEL »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#faq > div.conteneur.faq-grille > header > p.surtitre « QUESTIONS FRÉQUENTES »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/smartflow",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#composeur « TARIFS ET DEVIS COMPOSEZ VOTRE BANC. Choisissez un »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#liste « LISTE DE PRIX TOUTES LES PIÈCES, TOUS LES PRIX. To »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#commande « COMMANDER QUATRE ÉTAPES, TOUTES PAR ÉCRIT. 01 Vous »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#garantie « GARANTIE ET SAV UN AN, MAIN-D'ŒUVRE COMPRISE. RG e »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#fin « UNE HÉSITATION SUR UNE OPTION ? Appelez de 10 h à  »",
+      "lieux": [
+        "390×844 normal",
+        "768×1024 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1920×1080 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#composeur « TARIFS ET DEVIS COMPOSEZ VOTRE BANC. Prix du site  »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#composeur > div.conteneur > div.cdf__tete:nth-of-type(1) > p.surtitre:nth-of-type(1) « TARIFS ET DEVIS »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "p#cdf-recap-titre « TOTAL ESTIMÉ »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.2 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "aside#cdf-recap > p.cdf__mention:nth-of-type(4) « TOTAL INDICATIF, HORS FRAIS DE PORT. »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#liste > div.conteneur > header.tete-section > p.surtitre « LISTE DE PRIX »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "div.conteneur > div.livraison.fx-fini > div:nth-of-type(1) > p.petit-titre:nth-of-type(1) « LIVRAISON · FRANCE »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "div.conteneur > div.livraison.fx-fini > div:nth-of-type(2) > p.petit-titre:nth-of-type(1) « LIVRAISON · ÉTRANGER »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1920×1080",
+      "mode": "normal",
+      "selecteur": "section#garantie > div.conteneur.garantie-grille > div > p.surtitre:nth-of-type(1) « GARANTIE ET SAV »",
+      "lieux": [
+        "1920×1080 normal",
+        "1366×768 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "typographie française",
+      "detail": "espace insécable manquante avant ou après « : »",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "footer#pied > div.conteneur.pied-bas:nth-of-type(2) > p:nth-of-type(2) « Mentions légales : à compléter · Politique de conf »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > div.livraison > div:nth-of-type(1) > p.petit-titre:nth-of-type(1) « LIVRAISON · FRANCE »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > div.livraison > div:nth-of-type(2) > p.petit-titre:nth-of-type(1) « LIVRAISON · ÉTRANGER »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.0 %), voir comparaisons/rechargement-contact-*.png",
+      "etape": "parcours",
+      "page": "/contact",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "liste-prix : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "table.table-prix",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "trace : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/tarifs",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "svg",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "bords de l’écran /smartflow 1366×768",
+      "raison": "cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page (3 tentatives)",
+      "etape": "bords"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 2,
+    "mesures": 77,
+    "balayage": 6,
+    "films d’ouverture": 12,
+    "films de transition": 12,
+    "bords de l’écran": 6,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 7,
+    "liens et boutons": 7,
+    "liens profonds": 16,
+    "liens vers la page en cours": 6,
+    "changements de hauteur": 5,
+    "parcours du projet": 1,
+    "tient dans l’écran": 5,
+    "films des épinglages": 1,
+    "fluidité": 12,
+    "défilement selon l’appareil": 5,
+    "mouvement": 12,
+    "effets du plan": 11,
+    "souris immobile": 7,
+    "vitesse": 6,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 0 étape(s) notée(s), 0 min de travail, 0 min d’attente de l’utilisateur.",
+    "Audit standard : étapes lourdes sur /, /contact, /realisations, /smartcams, /smartflow, /tarifs.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2676 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2419 ms depuis le premier octet",
+    "Ouverture /realisations (1366×768) : 2413 ms depuis le premier octet",
+    "Ouverture /smartcams (1366×768) : 2450 ms depuis le premier octet",
+    "Ouverture /smartflow (1366×768) : 2478 ms depuis le premier octet",
+    "Ouverture /tarifs (1366×768) : 2359 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2677 ms depuis le premier octet",
+    "film de l'ouverture / 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /contact (390×844) : 2436 ms depuis le premier octet",
+    "Ouverture /realisations (390×844) : 2419 ms depuis le premier octet",
+    "Ouverture /smartcams (390×844) : 2427 ms depuis le premier octet",
+    "Ouverture /smartflow (390×844) : 2434 ms depuis le premier octet",
+    "Ouverture /tarifs (390×844) : 2408 ms depuis le premier octet",
+    "film de l'ouverture /tarifs 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 442 images d’intro, 31 de voile et 145 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /tarifs : aucun effet ScrollTrigger, rien à recalculer.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /realisations : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /smartcams : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /smartflow : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /tarifs : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 488, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 178, tâche la plus longue 0 ms",
+    "Fluidité /realisations 1366×768 (molette) : 0 % d'images lentes sur 285, tâche la plus longue 0 ms",
+    "Fluidité /smartcams 1366×768 (molette) : 0 % d'images lentes sur 224, tâche la plus longue 0 ms",
+    "Fluidité /smartflow 1366×768 (molette) : 0 % d'images lentes sur 383, tâche la plus longue 0 ms",
+    "Fluidité /tarifs 1366×768 (molette) : 0 % d'images lentes sur 281, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1437, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1349, tâche la plus longue 0 ms",
+    "Fluidité /realisations 390×844 (doigt) : 0 % d'images lentes sur 1426, tâche la plus longue 0 ms",
+    "Fluidité /smartcams 390×844 (doigt) : 0 % d'images lentes sur 1349, tâche la plus longue 0 ms",
+    "Fluidité /smartflow 390×844 (doigt) : 0 % d'images lentes sur 1346, tâche la plus longue 0 ms",
+    "Fluidité /tarifs 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Vitesse / : 0.50 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.33 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /realisations : 0.34 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /smartcams : 0.36 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /smartflow : 0.37 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /tarifs : 0.36 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "absent",
+      "detail": "sans objet d’ouverture : /tarifs"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RG eConcept : soufflerie de culasse et banc d&#39;arbre à cames en kit</title>
+<meta name="description" content="SmartFlow SC1, la soufflerie de culasse en kit qui fonctionne avec un aspirateur d&#39;atelier, et SmartCams AC1, le banc de mesure d&#39;arbre à cames. Conçus à Trets.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://rgeconcept-maquette.vercel.app/">
+<style>:root{--fond:#0F1215;--texte:#E8ECEF;--voile-fond:#0F1215;--ouverture-fond:#0F1215;--menu-fond:#0F1215}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jetbrains-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules/vue-eclatee.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1215">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RG eConcept">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="RG eConcept : soufflerie de culasse et banc d&#39;arbre à cames en kit">
+<meta property="og:description" content="SmartFlow SC1, la soufflerie de culasse en kit qui fonctionne avec un aspirateur d&#39;atelier, et SmartCams AC1, le banc de mesure d&#39;arbre à cames. Conçus à Trets.">
+<meta property="og:url" content="https://rgeconcept-maquette.vercel.app/">
+<meta property="og:image" content="https://rgeconcept-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RG eConcept : mesurez ce que votre culasse respire">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"RG eConcept","alternateName":"SmartMotorsport","url":"https://rgeconcept-maquette.vercel.app/","telephone":"+33670934091","email":"contact@rgeconcept.fr","description":"Bancs d'essai moteur en kit : soufflerie de culasse SmartFlow SC1 et banc de mesure d'arbre à cames SmartCams AC1, avec leur électronique et leur logiciel.","address":{"@type":"PostalAddress","streetAddress":"956 chemin de la Sérignane","postalCode":"13530","addressLocality":"Trets","addressCountry":"FR"},"sameAs":["https://www.facebook.com/RGeConcept/","https://www.youtube.com/channel/UC8_sIMjNF8ZuT_P348MR9nQ"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Product","name":"SmartFlow SC1, soufflerie de culasse en kit"},"price":"975","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Product","name":"SmartCams AC1, banc de mesure d'arbre à cames"},"price":"995","priceCurrency":"EUR"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/marque.webp" alt="" width="256" height="256"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/marque.webp" alt="" width="256" height="256" data-ouverture-objet>
+  <p class="ouverture-nom">RG eConcept</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Bancs d&#39;essai moteur</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="RG eConcept, Smart Motorsport, accueil" aria-current="page">
+      <img src="/assets/images/logo-rge.webp" alt="" width="560" height="222">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/smartflow" data-libelle="SmartFlow">SmartFlow</a></li><li><a href="/smartcams" data-libelle="SmartCams">SmartCams</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/tarifs" data-libelle="Tarifs">Tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/smartflow" class="menu-lien" data-libelle="SmartFlow">SmartFlow</a></li><li style="--i:2"><a href="/smartcams" class="menu-lien" data-libelle="SmartCams">SmartCams</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/tarifs" class="menu-lien" data-libelle="Tarifs">Tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33670934091">Appeler 06 70 93 40 91</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut" data-plein-ecran>
+  <figure class="media hero-media" data-grok style="--cadrage:74% 50%;--cadrage-mobile:50% 72%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Conduits d&#39;admission d&#39;une culasse, un filet de fumée aspiré dans le conduit" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <canvas class="hero-filets" data-effet="filets-air" data-visuel aria-hidden="true" data-audit-ignorer></canvas>
+  <div class="hero-contenu conteneur">
+    <p class="surtitre hero-surtitre" data-anime="gsap">Soufflerie de culasse en kit</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="hl-m"><span class="hl">Mesurez ce que</span></span> <span class="hl-m"><span class="hl">votre culasse</span></span> <span class="hl-m"><span class="hl"><em>respire.</em></span></span></h1>
+    <p class="hero-texte masque-ecran-tres-bas" data-anime="gsap">SmartFlow SC1 mesure le débit de vos conduits avec un simple aspirateur d&#39;atelier comme source d&#39;air. L&#39;électronique et le logiciel sont compris.</p>
+    <p class="hero-actions" data-anime="gsap">
+      <a href="/tarifs" class="bouton" data-libelle="Tarifs" data-action-principale data-survol="magnetique">Composer mon banc</a>
+      <a class="bouton bouton--contour masque-ecran-tres-bas" href="#principe" data-survol="magnetique">Comment ça marche</a>
+    </p>
+    <p class="hero-info" data-info-cle data-anime="gsap"><span class="point-vif" aria-hidden="true"></span>SmartFlow SC1 : 975 €, logiciel compris</p>
+  </div>
+  <div class="jauge" data-iris-centre="disque" data-effet="jauge" role="img" aria-label="Jauge de pression d&#39;essai : 28 pouces d&#39;eau">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="jauge-fond" cx="100" cy="100" r="84"/>
+      <circle class="jauge-arc" data-jauge-arc cx="100" cy="100" r="84" pathLength="100"/>
+      <g class="jauge-graduations"><line x1="44.6" y1="132.0" x2="34.2" y2="138.0"/><line x1="33.4" y1="121.6" x2="27.7" y2="123.5"/><line x1="30.4" y1="107.3" x2="24.4" y2="107.9"/><line x1="30.4" y1="92.7" x2="24.4" y2="92.1"/><line x1="33.4" y1="78.4" x2="27.7" y2="76.5"/><line x1="44.6" y1="68.0" x2="34.2" y2="62.0"/><line x1="48.0" y1="53.2" x2="43.5" y2="49.1"/><line x1="58.9" y1="43.4" x2="55.3" y2="38.5"/><line x1="71.5" y1="36.1" x2="69.1" y2="30.6"/><line x1="85.4" y1="31.5" x2="84.2" y2="25.7"/><line x1="100.0" y1="36.0" x2="100.0" y2="24.0"/><line x1="114.6" y1="31.5" x2="115.8" y2="25.7"/><line x1="128.5" y1="36.1" x2="130.9" y2="30.6"/><line x1="141.1" y1="43.4" x2="144.7" y2="38.5"/><line x1="152.0" y1="53.2" x2="156.5" y2="49.1"/><line x1="155.4" y1="68.0" x2="165.8" y2="62.0"/><line x1="166.6" y1="78.4" x2="172.3" y2="76.5"/><line x1="169.6" y1="92.7" x2="175.6" y2="92.1"/><line x1="169.6" y1="107.3" x2="175.6" y2="107.9"/><line x1="166.6" y1="121.6" x2="172.3" y2="123.5"/><line x1="155.4" y1="132.0" x2="165.8" y2="138.0"/></g>
+    </svg>
+    <span class="jauge-texte"><b class="jauge-valeur" data-jauge-valeur>28,0</b><span class="jauge-unite">&quot;H2O</span><span class="jauge-legende">pression d&#39;essai américaine</span></span>
+  </div>
+</section>
+<section class="bancs fond-2" id="bancs">
+  <div class="conteneur">
+    <header class="tete-section">
+      <p class="surtitre" data-anime>Deux bancs, un même logiciel</p>
+      <h2 data-anime="lignes">Le débit d&#39;une culasse, la levée d&#39;une came.</h2>
+    </header>
+    <div class="bancs-grille" data-anime="cascade">
+      <article class="banc-carte" data-survol="incline" data-survol-force="4">
+        <figure class="media banc-media" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/sf-fcu-800.webp" srcset="/assets/images/sf-fcu-800.webp 800w" sizes="(max-width: 760px) 100vw, 46vw" alt="Façade du boîtier FCU SmartFlow, prises de pression et tuyaux bleus et rouges" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="banc-corps">
+          <p class="banc-type">Soufflerie de culasse</p>
+          <h3>SmartFlow SC1</h3>
+          <p>Débitmètre, électronique FCU et logiciel : il ne manque que votre aspirateur d&#39;atelier.</p>
+          <dl class="specs">
+            <div><dt>pression de test</dt><dd>0 à 40 &quot;H2O</dd></div>
+            <div><dt>répétabilité</dt><dd>0,5 %</dd></div>
+            <div><dt>alésage maximal</dt><dd>104 mm</dd></div>
+          </dl>
+          <p class="banc-pied"><span class="prix" data-prix><span data-compteur="975">975</span> €</span><a href="/smartflow" class="lien-fleche" data-libelle="SmartFlow">Découvrir SmartFlow</a></p>
+        </div>
+      </article>
+      <article class="banc-carte" data-survol="incline" data-survol-force="4">
+        <figure class="media banc-media" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/sc-banc-1600.webp" srcset="/assets/images/sc-banc-800.webp 800w, /assets/images/sc-banc-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="Banc SmartCams AC1 : rail aluminium, moteur pas à pas et comparateur numérique" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="banc-corps">
+          <p class="banc-type">Banc d&#39;arbre à cames</p>
+          <h3>SmartCams AC1</h3>
+          <p>Rail, moteur pas à pas, comparateur numérique et logiciel : la levée relevée degré par degré.</p>
+          <dl class="specs">
+            <div><dt>pas de came</dt><dd>0,3°</dd></div>
+            <div><dt>sommet de came</dt><dd>±0,2 mm</dd></div>
+            <div><dt>par relevé</dt><dd>1 min 15 s</dd></div>
+          </dl>
+          <p class="banc-pied"><span class="prix" data-prix><span data-compteur="995">995</span> €</span><a href="/smartcams" class="lien-fleche" data-libelle="SmartCams">Découvrir SmartCams</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="principe" id="principe" data-scene data-effet="levee">
+  <div class="principe-cadre conteneur" data-collant>
+    <div class="principe-texte">
+      <p class="surtitre">Comment ça marche</p>
+      <h2 class="principe-titre">L&#39;air traverse la culasse, le banc mesure.</h2>
+      <ol class="etapes">
+        <li data-etape="0"><strong>La source d&#39;air</strong><span class="masque-ecran-bas">Un aspirateur d&#39;atelier crée une dépression sous la culasse posée sur son adaptateur de cylindre.</span></li>
+        <li data-etape="1"><strong>La soupape s&#39;ouvre</strong><span class="masque-ecran-bas">On lève la soupape millimètre par millimètre : l&#39;air passe par le conduit et le siège.</span></li>
+        <li data-etape="2"><strong>Le FCU mesure, le logiciel calcule</strong><span class="masque-ecran-bas">La différence de pression à l&#39;élément primaire donne le débit, ramené en temps réel à 10 ou 28 pouces d&#39;eau.</span></li>
+      </ol>
+    </div>
+    <div class="principe-visuel" data-visuel>
+      <svg class="coupe" viewBox="0 0 520 460" role="img" aria-label="Coupe d&#39;une culasse sur le banc : la soupape se lève et l&#39;air passe par le conduit">
+  <defs>
+    <linearGradient id="coupe-alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A434B"/><stop offset="1" stop-color="#242A30"/></linearGradient>
+    <pattern id="coupe-hachure" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V10" stroke="#55616B" stroke-width="1"/></pattern>
+  </defs>
+  <path class="coupe-bloc" d="M24 40 H496 V214 H346 Q330 214 322 226 L318 234 H202 L198 226 Q190 214 174 214 H24 Z" fill="url(#coupe-alu)"/>
+  <path class="coupe-bloc-h" d="M24 40 H496 V214 H346 Q330 214 322 226 L318 234 H202 L198 226 Q190 214 174 214 H24 Z" fill="url(#coupe-hachure)" opacity=".35"/>
+  <path class="coupe-conduit" d="M24 92 C 130 92 190 104 226 150 C 240 168 246 196 248 214 L 272 214 C 270 186 262 154 240 128 C 200 82 130 70 24 70 Z"/>
+  <path class="coupe-air" data-air d="M10 81 C 128 82 192 98 230 142 C 248 164 256 192 258 230 L 260 300 C 262 340 264 380 266 440" pathLength="100"/>
+  <path class="coupe-air coupe-air--2" data-air d="M10 76 C 140 76 200 94 236 136 C 252 158 262 188 264 226 L 268 300 C 272 350 276 390 282 440" pathLength="100"/>
+  <path class="coupe-air coupe-air--3" data-air d="M10 87 C 120 88 186 104 224 148 C 242 172 250 198 252 232 L 250 300 C 248 340 244 380 240 440" pathLength="100"/>
+  <g class="coupe-soupape" data-soupape transform="translate(0 26.4)">
+    <rect x="256" y="10" width="8" height="196" rx="2"/>
+    <path d="M222 216 Q 240 206 256 204 H264 Q 280 206 298 216 L 296 222 H 224 Z"/>
+  </g>
+  <path class="coupe-siege" d="M218 214 H 246 L 240 222 Z M302 214 H 274 L 280 222 Z"/>
+  <rect class="coupe-cylindre" x="190" y="234" width="140" height="190" rx="4"/>
+  <rect class="coupe-cylindre-int" x="202" y="234" width="116" height="190"/>
+  <path class="coupe-cote" d="M370 214 V 214" data-cote/>
+  <g class="coupe-legendes" aria-hidden="true">
+    <text x="36" y="62">Entrée d&#39;air</text>
+    <text x="350" y="300">Levée</text>
+  </g>
+</svg>
+      <div class="principe-bas">
+        <p class="lecture-levee"><span>Levée</span> <b data-levee>12,0</b> <span>mm</span></p>
+        <div class="principe-courbe"><p class="petit-titre">Courbe débit / levée</p><svg class="courbe" viewBox="0 0 320 150" aria-hidden="true">
+  <path class="courbe-axes" d="M30 10 V 126 H 312"/>
+  <path class="courbe-grille" d="M30 97 H312 M30 68 H312 M30 39 H312 M100 10 V126 M170 10 V126 M240 10 V126"/>
+  <path class="courbe-trace" data-courbe d="M30 126 C 70 112 110 84 150 58 C 180 40 205 30 235 26 C 262 23 288 24 312 26" pathLength="1"/>
+  <circle class="courbe-point" data-courbe-point r="5" cx="312" cy="26"/>
+  <text x="312" y="144" text-anchor="end">Levée (mm)</text>
+  <text x="34" y="20">Débit</text>
+</svg></div>
+      </div>
+      <p class="mention">Schéma et courbe illustratifs</p>
+    </div>
+  </div>
+</section>
+<section class="repet" id="repetabilite">
+  <figure class="media repet-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:78% 50%;--cadrage-mobile:50% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-etalon-mobile-640.webp 640w, /assets/images/grok/accueil-etalon-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-etalon-1280.webp" srcset="/assets/images/grok/accueil-etalon-640.webp 640w, /assets/images/grok/accueil-etalon-1280.webp 1280w, /assets/images/grok/accueil-etalon-1920.webp 1920w, /assets/images/grok/accueil-etalon-2560.webp 2560w" sizes="100vw" alt="Plaque à trou étalon en aluminium, vue de près" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur repet-grille">
+    <div class="repet-texte">
+      <p class="surtitre" data-anime>Répétabilité</p>
+      <p class="repet-chiffre" data-anime="lettres">0,5<small>%</small></p>
+      <h2 data-anime="lignes">Cinquante mesures, le même débit.</h2>
+      <p data-anime>Essai sur une plaque à trou étalon : 50 mesures, une moyenne de 83,8 CFM et un écart type de 0,43.</p>
+      <blockquote class="citation-courte" data-anime><p>«&nbsp;Taux de répétabilité de SmartFlow : 0,48 %.&nbsp;»</p><footer>Vincent, Stage-P, Auriol</footer></blockquote>
+    </div>
+    <figure class="nuage" data-effet="cinquante-mesures" data-visuel>
+      <svg class="nuage-svg" viewBox="0 0 520 300" aria-hidden="true">
+  <rect class="nuage-bande" x="20" y="119.9" width="480" height="60.2"/>
+  <path class="nuage-moyenne" d="M20 150 H500"/>
+  <circle class="nuage-pt" data-i="0" cx="28.0" cy="24.8" r="4.2"/><circle class="nuage-pt" data-i="1" cx="37.6" cy="134.1" r="4.2"/><circle class="nuage-pt" data-i="2" cx="47.2" cy="170.4" r="4.2"/><circle class="nuage-pt" data-i="3" cx="56.8" cy="145.6" r="4.2"/><circle class="nuage-pt" data-i="4" cx="66.4" cy="168.7" r="4.2"/><circle class="nuage-pt" data-i="5" cx="76.0" cy="164.0" r="4.2"/><circle class="nuage-pt" data-i="6" cx="85.6" cy="145.2" r="4.2"/><circle class="nuage-pt" data-i="7" cx="95.2" cy="157.6" r="4.2"/><circle class="nuage-pt" data-i="8" cx="104.8" cy="121.2" r="4.2"/><circle class="nuage-pt" data-i="9" cx="114.4" cy="172.8" r="4.2"/><circle class="nuage-pt" data-i="10" cx="124.0" cy="141.7" r="4.2"/><circle class="nuage-pt" data-i="11" cx="133.6" cy="209.8" r="4.2"/><circle class="nuage-pt" data-i="12" cx="143.2" cy="150.9" r="4.2"/><circle class="nuage-pt" data-i="13" cx="152.8" cy="172.0" r="4.2"/><circle class="nuage-pt" data-i="14" cx="162.4" cy="134.9" r="4.2"/><circle class="nuage-pt" data-i="15" cx="172.0" cy="168.6" r="4.2"/><circle class="nuage-pt" data-i="16" cx="181.6" cy="155.3" r="4.2"/><circle class="nuage-pt" data-i="17" cx="191.2" cy="164.0" r="4.2"/><circle class="nuage-pt" data-i="18" cx="200.8" cy="157.5" r="4.2"/><circle class="nuage-pt" data-i="19" cx="210.4" cy="156.7" r="4.2"/><circle class="nuage-pt" data-i="20" cx="220.0" cy="128.3" r="4.2"/><circle class="nuage-pt" data-i="21" cx="229.6" cy="157.1" r="4.2"/><circle class="nuage-pt" data-i="22" cx="239.2" cy="179.6" r="4.2"/><circle class="nuage-pt" data-i="23" cx="248.8" cy="131.8" r="4.2"/><circle class="nuage-pt" data-i="24" cx="258.4" cy="133.3" r="4.2"/><circle class="nuage-pt" data-i="25" cx="268.0" cy="170.8" r="4.2"/><circle class="nuage-pt" data-i="26" cx="277.6" cy="121.1" r="4.2"/><circle class="nuage-pt" data-i="27" cx="287.2" cy="128.0" r="4.2"/><circle class="nuage-pt" data-i="28" cx="296.8" cy="154.9" r="4.2"/><circle class="nuage-pt" data-i="29" cx="306.4" cy="185.5" r="4.2"/><circle class="nuage-pt" data-i="30" cx="316.0" cy="191.5" r="4.2"/><circle class="nuage-pt" data-i="31" cx="325.6" cy="142.9" r="4.2"/><circle class="nuage-pt" data-i="32" cx="335.2" cy="159.5" r="4.2"/><circle class="nuage-pt" data-i="33" cx="344.8" cy="157.3" r="4.2"/><circle class="nuage-pt" data-i="34" cx="354.4" cy="175.7" r="4.2"/><circle class="nuage-pt" data-i="35" cx="364.0" cy="159.8" r="4.2"/><circle class="nuage-pt" data-i="36" cx="373.6" cy="154.9" r="4.2"/><circle class="nuage-pt" data-i="37" cx="383.2" cy="146.3" r="4.2"/><circle class="nuage-pt" data-i="38" cx="392.8" cy="165.2" r="4.2"/><circle class="nuage-pt" data-i="39" cx="402.4" cy="182.2" r="4.2"/><circle class="nuage-pt" data-i="40" cx="412.0" cy="131.0" r="4.2"/><circle class="nuage-pt" data-i="41" cx="421.6" cy="118.6" r="4.2"/><circle class="nuage-pt" data-i="42" cx="431.2" cy="204.9" r="4.2"/><circle class="nuage-pt" data-i="43" cx="440.8" cy="92.9" r="4.2"/><circle class="nuage-pt" data-i="44" cx="450.4" cy="145.6" r="4.2"/><circle class="nuage-pt" data-i="45" cx="460.0" cy="127.8" r="4.2"/><circle class="nuage-pt" data-i="46" cx="469.6" cy="178.7" r="4.2"/><circle class="nuage-pt" data-i="47" cx="479.2" cy="91.4" r="4.2"/><circle class="nuage-pt" data-i="48" cx="488.8" cy="134.2" r="4.2"/><circle class="nuage-pt" data-i="49" cx="498.4" cy="133.3" r="4.2"/>
+  <text class="nuage-txt" x="500" y="142" text-anchor="end">moyenne 83,8 CFM</text>
+  <text class="nuage-txt nuage-txt--doux" x="500" y="111.9" text-anchor="end">±1 écart type</text>
+  <text class="nuage-txt nuage-txt--doux" x="20" y="292">1</text><text class="nuage-txt nuage-txt--doux" x="500" y="292" text-anchor="end">50 mesures</text>
+</svg>
+      <figcaption>Répartition illustrative, construite d&#39;après la moyenne et l&#39;écart type publiés.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="vec theme-clair" id="kit" data-module="vue-eclatee" data-epingle aria-labelledby="vec-titre">
+  <div class="vec__cadre conteneur">
+    <div class="vec__tete">
+      <p class="surtitre">Ce qu&#39;il y a sur le banc</p>
+      <h2 class="vec__titre" id="vec-titre">Le SmartFlow, pièce par pièce.</h2>
+      <p class="vec__intro masque-ecran-bas">De la culasse à l&#39;aspirateur, l&#39;air traverse cinq étages. Faites défiler : le banc se démonte.</p>
+    </div>
+    <div class="vec__scene">
+      <div class="vec__plan" data-visuel data-effet="eclate">
+        <svg class="vec__svg" viewBox="0 0 640 560" data-etiquettes="432" aria-hidden="true" focusable="false">
+  <g class="vec__piece" data-piece="5" data-ancre="345 450"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+    <path class="vec__flanc vec__flanc--g" d="M206 452 V 476 A24 12 0 0 0 254 476 V 452 Z"/>
+    <path class="vec__flanc vec__flanc--d" d="M240 466 H 318 V 494 H 240 Z"/>
+    <ellipse class="vec__dessus" cx="318" cy="480" rx="7" ry="14"/>
+    <ellipse class="vec__creux" cx="318" cy="480" rx="4" ry="9"/>
+    <ellipse class="vec__dessus" cx="230" cy="452" rx="24" ry="12"/>
+  </g></g>
+  <g class="vec__piece" data-piece="4" data-ancre="260 327"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+    <path class="vec__flanc vec__flanc--g" d="M206 312 V 452 A24 12 0 0 0 230 464 V 324 A24 12 0 0 1 206 312 Z"/>
+    <path class="vec__flanc vec__flanc--d" d="M254 312 V 452 A24 12 0 0 1 230 464 V 324 A24 12 0 0 0 254 312 Z"/>
+    <path class="vec__detail" d="M206 380 A24 12 0 0 0 254 380 M206 396 A24 12 0 0 0 254 396"/>
+    <path class="vec__detail vec__detail--tirets" d="M218 330 V 446 M242 330 V 446"/>
+    <ellipse class="vec__dessus" cx="230" cy="312" rx="24" ry="12"/>
+    <ellipse class="vec__creux" cx="230" cy="312" rx="15" ry="7.5"/>
+  </g></g>
+  <g class="vec__piece" data-piece="3" data-ancre="405 236"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+    <polygon class="vec__flanc vec__flanc--g" points="90 305 230 375 230 385 90 315"/>
+    <polygon class="vec__flanc vec__flanc--d" points="230 375 370 305 370 315 230 385"/>
+    <polygon class="vec__dessus" points="230 235 370 305 230 375 90 305"/>
+    <ellipse class="vec__creux" cx="230" cy="305" rx="27" ry="13.5"/>
+    <path class="vec__detail" d="M120 305 L230 250 M340 305 L230 360"/>
+  </g></g>
+  <g class="vec__piece" data-piece="2" data-ancre="272 190"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+    <path class="vec__flanc vec__flanc--g" d="M196 247 V 298 A34 17 0 0 0 230 315 V 264 A34 17 0 0 1 196 247 Z"/>
+    <path class="vec__flanc vec__flanc--d" d="M264 247 V 298 A34 17 0 0 1 230 315 V 264 A34 17 0 0 0 264 247 Z"/>
+    <ellipse class="vec__dessus" cx="230" cy="247" rx="34" ry="17"/>
+    <ellipse class="vec__creux" cx="230" cy="247" rx="27" ry="13.5"/>
+  </g></g>
+  <g class="vec__piece" data-piece="1" data-ancre="330 149"><g transform="translate(230 280) scale(1.25) translate(-230 -344)">
+    <polygon class="vec__flanc vec__flanc--g" points="150 235 230 275 230 283 150 243"/>
+    <polygon class="vec__flanc vec__flanc--d" points="230 275 310 235 310 243 230 283"/>
+    <polygon class="vec__dessus" points="230 195 310 235 230 275 150 235"/>
+    <ellipse class="vec__creux" cx="230" cy="235" rx="30" ry="15"/>
+    <circle class="vec__creux" cx="180" cy="235" r="3"/><circle class="vec__creux" cx="280" cy="235" r="3"/><circle class="vec__creux" cx="230" cy="210" r="3"/><circle class="vec__creux" cx="230" cy="260" r="3"/>
+  </g></g>
+</svg>
+        <p class="vec__mention">Schéma illustratif</p>
+      </div>
+    </div>
+    <div class="vec__pieces">
+      <p class="vec__liste-titre surtitre" id="vec-liste">Les pièces, de haut en bas</p>
+      <ol class="vec__liste" aria-labelledby="vec-liste">
+        <li><button type="button" class="vec__legende" data-piece="1" aria-pressed="false"><span class="vec__num">01</span><span class="vec__nom">Plaque supérieure, côté culasse</span><small class="vec__prix">option · 45 €</small></button></li><li><button type="button" class="vec__legende" data-piece="2" aria-pressed="false"><span class="vec__num">02</span><span class="vec__nom">Cylindre adaptateur</span><small class="vec__prix">option · 25 €</small></button></li><li><button type="button" class="vec__legende" data-piece="3" aria-pressed="false"><span class="vec__num">03</span><span class="vec__nom">Plateforme aluminium 600 × 300</span><small class="vec__prix">option · 150 €</small></button></li><li><button type="button" class="vec__legende" data-piece="4" aria-pressed="false"><span class="vec__num">04</span><span class="vec__nom">Débitmètre et élément primaire</span><small class="vec__prix">inclus</small></button></li><li><button type="button" class="vec__legende" data-piece="5" aria-pressed="false"><span class="vec__num">05</span><span class="vec__nom">Raccord 63-40 pour l&#39;aspirateur</span><small class="vec__prix">inclus</small></button></li>
+      </ol>
+      <p class="vec__aussi">Inclus aussi : le boîtier FCU, les prises de pression « push in » et le logiciel PC.</p>
+    </div>
+  </div>
+</section>
+<section class="logiciel" id="logiciel">
+  <div class="conteneur logiciel-grille">
+    <div class="logiciel-texte">
+      <p class="surtitre" data-anime>Le logiciel SmartFlow</p>
+      <h2 data-anime="lignes">Plus de manomètres à relever.</h2>
+      <p data-anime>Le FCU branché en USB remplace les manomètres à liquide, le thermomètre et le baromètre. Le logiciel affiche tout en direct et garde vos essais.</p>
+      <ul class="liste-coches" data-anime="cascade">
+        <li>Mesures en temps réel, en chiffres et en jauges</li><li>Jusqu&#39;à 32 courbes comparées</li><li>Export CSV compatible Excel</li><li>Mode admission / échappement automatique</li><li>Windows 7 et 10, en français et en anglais</li>
+      </ul>
+      <p data-anime><a href="/smartflow#logiciel" class="lien-fleche" data-libelle="SmartFlow">Le logiciel en détail</a></p>
+    </div>
+    <figure class="ecran" data-effet="tubes" data-visuel>
+      <div class="ecran-barre"><span class="ecran-logo">RG eConcept</span><span class="ecran-nom">SmartFlow</span></div>
+      <div class="ecran-corps">
+        <div class="tubes" aria-hidden="true"><span class="tube" style="--v:0.62;--i:0"><i></i></span><span class="tube" style="--v:0.84;--i:1"><i></i></span><span class="tube" style="--v:0.48;--i:2"><i></i></span><span class="tube" style="--v:0.71;--i:3"><i></i></span><span class="tube" style="--v:0.36;--i:4"><i></i></span></div>
+        <dl class="ecran-mesures">
+          <div><dt>Pression de test</dt><dd><b data-compteur="26.3">26,3</b> hPa</dd></div>
+          <div><dt>Pression de débit</dt><dd><b data-compteur="37.2">37,2</b> hPa</dd></div>
+          <div class="ecran-mesure-cle"><dt>Débit corrigé</dt><dd><b data-compteur="67.1">67,1</b> CFM</dd></div>
+        </dl>
+        <svg class="ecran-courbes" viewBox="0 0 300 110" aria-hidden="true" data-fx="trace">
+          <path d="M6 104 C 60 90 110 60 160 40 C 200 26 240 22 294 20" data-fx-trait/>
+          <path d="M6 104 C 60 96 110 74 160 58 C 200 46 240 42 294 40" data-fx-trait/>
+          <path d="M6 104 C 60 100 110 86 160 76 C 200 68 240 64 294 62" data-fx-trait/>
+        </svg>
+      </div>
+      <figcaption>Écran illustratif, valeurs reprises d&#39;une capture du logiciel</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ateliers fond-2" id="ateliers">
+  <div class="conteneur">
+    <header class="tete-section">
+      <p class="surtitre" data-anime>Ils l&#39;utilisent</p>
+      <h2 data-anime="lignes">Sept ateliers ont monté leur banc.</h2>
+    </header>
+    <blockquote class="grande-citation"><p data-anime="mots">«&nbsp;Fabriquée en interne, les valeurs ont été comparées à une Superflow avec des résultats satisfaisants.&nbsp;»</p><footer data-anime>Eric Génin, EG Racing</footer></blockquote>
+    <div class="ateliers-photos">
+      <figure class="media atelier-photo" data-anime="rideau" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/client-eg-racing-1600.webp" srcset="/assets/images/client-eg-racing-800.webp 800w, /assets/images/client-eg-racing-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Meuble sur mesure d&#39;EG Racing qui intègre le kit SmartFlow" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">EG Racing, La Gravelle</figcaption>
+</figure>
+      <figure class="media atelier-photo" data-anime="rideau" style="--delai:.12s" style="--cadrage:40% 50%">
+  <picture>
+    <img src="/assets/images/client-ld-racing-800.webp" srcset="/assets/images/client-ld-racing-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" alt="Banc SmartFlow de LD Racing : culasse sur l&#39;adaptateur et logiciel sur l&#39;ordinateur" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">LD Racing, Volvic</figcaption>
+</figure>
+      <figure class="media atelier-photo" data-anime="rideau" style="--delai:.24s" style="--cadrage:40% 55%">
+  <picture>
+    <img src="/assets/images/client-banc-1-1600.webp" srcset="/assets/images/client-banc-1-800.webp 800w, /assets/images/client-banc-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Banc client : culasse quatre cylindres, comparateur et logiciel à l&#39;écran" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Banc d&#39;un atelier client</figcaption>
+</figure>
+    </div>
+    <ul class="ateliers-noms" data-anime="cascade">
+      <li><strong>EG Racing</strong><span>La Gravelle (53)</span></li><li><strong>LD Racing</strong><span>Volvic (63)</span></li><li><strong>NDTC</strong><span>Étouvy (14)</span></li><li><strong>My MiniRevolution</strong><span>Houdan (78)</span></li><li><strong>Atelier ALS</strong><span>Merville (31)</span></li><li><strong>Annecy-Moteur</strong><span>Annecy (74)</span></li><li><strong>Stage-P</strong><span>Auriol (13)</span></li>
+    </ul>
+    <p class="centre"><a href="/realisations" class="bouton bouton--contour" data-libelle="Réalisations" data-survol="magnetique">Voir les réalisations</a></p>
+  </div>
+</section>
+<section class="tarifs-depart theme-clair" id="tarifs">
+  <div class="conteneur">
+    <header class="tete-section">
+      <p class="surtitre" data-anime>Tarifs</p>
+      <h2 data-anime="lignes">Votre banc à partir de 975 €.</h2>
+      <p data-anime>Choisissez une base, ajoutez vos options, et la demande de devis part déjà remplie.</p>
+    </header>
+    <ul class="departs" data-anime="cascade">
+      <li class="depart">
+        <p class="depart-nom">SmartFlow SC1</p>
+        <p class="depart-detail">Soufflerie complète, logiciel compris</p>
+        <p class="depart-prix" data-prix><span data-compteur="975">975</span> €</p>
+        <a href="/tarifs?banc=sc1" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
+      </li><li class="depart">
+        <p class="depart-nom">SmartCams AC1</p>
+        <p class="depart-detail">Banc d&#39;arbre à cames complet</p>
+        <p class="depart-prix" data-prix><span data-compteur="995">995</span> €</p>
+        <a href="/tarifs?banc=ac1" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
+      </li><li class="depart">
+        <p class="depart-nom">Électronique et logiciel seuls</p>
+        <p class="depart-detail">Pour équiper un débitmètre existant</p>
+        <p class="depart-prix" data-prix><span data-compteur="550">550</span> €</p>
+        <a href="/tarifs?banc=elec" class="lien-fleche" data-libelle="Tarifs">Composer à partir de ce banc</a>
+      </li>
+    </ul>
+    <p class="note" data-anime>12 options, deux logiciels gratuits · Prix du site actuel. Frais de port et délai précisés dans le devis.</p>
+  </div>
+</section>
+<section class="fin" id="fin">
+  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:78% 50%;--cadrage-mobile:50% 72%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-appel-mobile-640.webp 640w, /assets/images/grok/accueil-appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w, /assets/images/grok/accueil-appel-2560.webp 2560w" sizes="100vw" alt="Filets de fumée aspirés dans un tube en aluminium" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-contenu">
+    <h2 data-anime="lignes">Une question technique ?</h2>
+    <p data-anime>Appelez de 10 h à 12 h, ou écrivez-nous : chaque devis indique les frais de port et le délai.</p>
+    <p class="fin-actions" data-anime>
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-survol="magnetique">Demander un devis</a>
+      <a class="bouton bouton--contour" href="tel:+33670934091" data-survol="magnetique">Appeler le 06 70 93 40 91</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-rge.webp" alt="RG eConcept" width="560" height="222" loading="lazy">
+      <p>Bancs d&#39;essai moteur en kit, conçus et assemblés à Trets, dans les Bouches-du-Rhône.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>956 chemin de la Sérignane, 13530 Trets<br><a href="tel:+33670934091">06 70 93 40 91</a><br><span class="selectionnable">contact@rgeconcept.fr</span></p>
+      <p class="pied-doux">Questions techniques au téléphone de 10 h à 12 h. Devis et commandes par écrit.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/smartflow" data-libelle="SmartFlow">SmartFlow</a></li><li><a href="/smartcams" data-libelle="SmartCams">SmartCams</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/tarifs" data-libelle="Tarifs">Tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li><a href="https://www.facebook.com/RGeConcept/" target="_blank" rel="noopener">Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="https://www.youtube.com/channel/UC8_sIMjNF8ZuT_P348MR9nQ" target="_blank" rel="noopener">YouTube <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de présentation : formulaires et composeur simulés, rien n&#39;est envoyé.</p><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>© RG eConcept</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33670934091">Appeler</a>
+  <a class="bouton" href="/tarifs" data-libelle="Tarifs">Composer mon banc</a>
+</div>
+</body>
+</html>

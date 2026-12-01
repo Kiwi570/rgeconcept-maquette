@@ -1,0 +1,2578 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "../recu/logo.png",
+    "role": "logo",
+    "alt": "RG eConcept, Smart Motorsport",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e7f6a22ecb96ce33",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 11644,
+      "logo-480.webp": 26164
+    },
+    "media": "c.media({ nom: 'logo', alt: \"RG eConcept, Smart Motorsport\", sizes: '240px' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "../recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Conduits d'admission d'une culasse, un filet de fumée aspiré dans le conduit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "d32c97eba6d571e8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "65% 53%"
+    },
+    "cadrage": "68% 47%",
+    "sujet": {
+      "x": 43.8,
+      "y": 27.8,
+      "l": 50,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 16702,
+      "grok/accueil-ouverture-1280.webp": 55078,
+      "grok/accueil-ouverture-1920.webp": 94140,
+      "grok/accueil-ouverture-mobile-640.webp": 41280,
+      "grok/accueil-ouverture-mobile-1080.webp": 83710
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Conduits d'admission d'une culasse, un filet de fumée aspiré dans le conduit\", cadrage: '68% 47%', cadrageMobile: '65% 53%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-etalon": {
+    "nom": "grok/accueil-etalon",
+    "source": "../recu/grok/accueil-etalon.jpg",
+    "role": "section-fond",
+    "alt": "Plaque à trou étalon en aluminium, vue de près",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "57f2b7eb51cb04fb",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "63% 55%"
+    },
+    "cadrage": "73% 56%",
+    "sujet": {
+      "x": 43.8,
+      "y": 11.1,
+      "l": 50,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-etalon-640.webp",
+      "grok/accueil-etalon-1280.webp",
+      "grok/accueil-etalon-1920.webp",
+      "grok/accueil-etalon-2560.webp",
+      "grok/accueil-etalon-mobile-640.webp",
+      "grok/accueil-etalon-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-etalon-640.webp": 12770,
+      "grok/accueil-etalon-1280.webp": 46628,
+      "grok/accueil-etalon-1920.webp": 82336,
+      "grok/accueil-etalon-2560.webp": 116110,
+      "grok/accueil-etalon-mobile-640.webp": 43732,
+      "grok/accueil-etalon-mobile-1080.webp": 92820
+    },
+    "media": "c.media({ nom: 'grok/accueil-etalon', alt: \"Plaque à trou étalon en aluminium, vue de près\", cadrage: '73% 56%', cadrageMobile: '63% 55%', sizes: '100vw' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "../recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Filets de fumée aspirés dans un tube en aluminium",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "faa6abd9c62559b9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "52% 54%"
+    },
+    "cadrage": "67% 51%",
+    "sujet": {
+      "x": 40.6,
+      "y": 33.3,
+      "l": 46.9,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp",
+      "grok/accueil-appel-2560.webp",
+      "grok/accueil-appel-mobile-640.webp",
+      "grok/accueil-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 11392,
+      "grok/accueil-appel-1280.webp": 34864,
+      "grok/accueil-appel-1920.webp": 58786,
+      "grok/accueil-appel-2560.webp": 83122,
+      "grok/accueil-appel-mobile-640.webp": 25358,
+      "grok/accueil-appel-mobile-1080.webp": 53262
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Filets de fumée aspirés dans un tube en aluminium\", cadrage: '67% 51%', cadrageMobile: '52% 54%', sizes: '100vw' })"
+  },
+  "grok/smartflow-ouverture": {
+    "nom": "grok/smartflow-ouverture",
+    "source": "../recu/grok/smartflow-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Culasse en aluminium posée à l'envers, chambres de combustion visibles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "76825eafd715f64f",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 9.1,
+      "y": 33.8,
+      "l": 77.3,
+      "h": 33.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/smartflow-ouverture-1024.webp",
+      "grok/smartflow-ouverture-1168.webp",
+      "grok/smartflow-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/smartflow-ouverture-1024.webp": 82682,
+      "grok/smartflow-ouverture-1168.webp": 99594,
+      "grok/smartflow-ouverture-1600.webp": 142356
+    },
+    "media": "c.media({ nom: 'grok/smartflow-ouverture', alt: \"Culasse en aluminium posée à l'envers, chambres de combustion visibles\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/smartcams-ouverture": {
+    "nom": "grok/smartcams-ouverture",
+    "source": "../recu/grok/smartcams-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Arbre à cames posé sur deux vés, les cames dans la lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "41887711db78eda3",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "52% 36%",
+    "sujet": {
+      "x": 6.3,
+      "y": 21.4,
+      "l": 81.3,
+      "h": 29.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 228,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/smartcams-ouverture-640.webp",
+      "grok/smartcams-ouverture-1280.webp",
+      "grok/smartcams-ouverture-1920.webp",
+      "grok/smartcams-ouverture-2560.webp",
+      "grok/smartcams-ouverture-mobile-640.webp",
+      "grok/smartcams-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/smartcams-ouverture-640.webp": 11378,
+      "grok/smartcams-ouverture-1280.webp": 34186,
+      "grok/smartcams-ouverture-1920.webp": 60662,
+      "grok/smartcams-ouverture-2560.webp": 88188,
+      "grok/smartcams-ouverture-mobile-640.webp": 21916,
+      "grok/smartcams-ouverture-mobile-1080.webp": 44220
+    },
+    "media": "c.media({ nom: 'grok/smartcams-ouverture', alt: \"Arbre à cames posé sur deux vés, les cames dans la lumière\", cadrage: '52% 36%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "../recu/grok/contact-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Établi d'atelier la nuit, tuyaux pneumatiques bleus et rouges",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e7d2eaa92ebca3b1",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "22% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 26.3,
+      "l": 86.4,
+      "h": 41.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.88,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-1024.webp",
+      "grok/contact-ouverture-1168.webp",
+      "grok/contact-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-1024.webp": 38642,
+      "grok/contact-ouverture-1168.webp": 46944,
+      "grok/contact-ouverture-1600.webp": 70276
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Établi d'atelier la nuit, tuyaux pneumatiques bleus et rouges\", cadrage: '22% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "../recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Une soupape posée à côté de son tracé à la craie",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f7af465481b05bc8",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "18% 42%"
+    },
+    "cadrage": "47% 51%",
+    "sujet": {
+      "x": 6.3,
+      "y": 22.7,
+      "l": 62.5,
+      "h": 45.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.77,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 18024,
+      "grok/page-404-1280.webp": 60410,
+      "grok/page-404-1920.webp": 103080,
+      "grok/page-404-mobile-640.webp": 57998,
+      "grok/page-404-mobile-1080.webp": 130502
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une soupape posée à côté de son tracé à la craie\", cadrage: '47% 51%', cadrageMobile: '18% 42%', sizes: '100vw', ratio: '3 / 2' })"
+  },
+  "sf-fcu": {
+    "nom": "sf-fcu",
+    "source": "../recu/flow-control-unit.jpg",
+    "role": "produit",
+    "alt": "Façade du boîtier FCU SmartFlow, prises de pression et tuyaux bleus et rouges",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "44ab6b459b439625",
+    "ratio": "4:3",
+    "largeurs": [
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 207,
+      "top": 0,
+      "width": 1052,
+      "height": 789,
+      "source": [
+        1465,
+        789
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "sf-fcu-800.webp"
+    ],
+    "poids": {
+      "sf-fcu-800.webp": 32270
+    },
+    "media": "c.media({ nom: 'sf-fcu', alt: \"Façade du boîtier FCU SmartFlow, prises de pression et tuyaux bleus et rouges\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "sf-fcu-arriere": {
+    "nom": "sf-fcu-arriere",
+    "source": "../recu/fcu.jpg",
+    "role": "produit",
+    "alt": "Arrière du boîtier FCU : prise USB et entrée température",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "de8ec638a447721a",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 270,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "sf-fcu-arriere-800.webp",
+      "sf-fcu-arriere-1600.webp"
+    ],
+    "poids": {
+      "sf-fcu-arriere-800.webp": 29510,
+      "sf-fcu-arriere-1600.webp": 68344
+    },
+    "media": "c.media({ nom: 'sf-fcu-arriere', alt: \"Arrière du boîtier FCU : prise USB et entrée température\", cadrage: '50% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "sc-banc": {
+    "nom": "sc-banc",
+    "source": "../recu/produits-rgeconcept.jpg",
+    "role": "produit",
+    "alt": "Banc SmartCams AC1 : rail aluminium, moteur pas à pas et comparateur numérique",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6ab8bd0b51f19eb1",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 230,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "sc-banc-800.webp",
+      "sc-banc-1600.webp"
+    ],
+    "poids": {
+      "sc-banc-800.webp": 38456,
+      "sc-banc-1600.webp": 92000
+    },
+    "media": "c.media({ nom: 'sc-banc', alt: \"Banc SmartCams AC1 : rail aluminium, moteur pas à pas et comparateur numérique\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "sc-banc-arbre": {
+    "nom": "sc-banc-arbre",
+    "source": "../recu/banc-automatique-arbre-cames.jpg",
+    "role": "produit",
+    "alt": "Arbre à cames monté sur le banc SmartCams AC1, comparateur sur la came",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1eeed67cb24dabd4",
+    "ratio": "16:9",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "sc-banc-arbre-800.webp",
+      "sc-banc-arbre-1600.webp"
+    ],
+    "poids": {
+      "sc-banc-arbre-800.webp": 21842,
+      "sc-banc-arbre-1600.webp": 56874
+    },
+    "media": "c.media({ nom: 'sc-banc-arbre', alt: \"Arbre à cames monté sur le banc SmartCams AC1, comparateur sur la came\", cadrage: '42% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "source-aspirateur": {
+    "nom": "source-aspirateur",
+    "source": "../recu/exemple-banc-culasse-2.jpg",
+    "role": "produit",
+    "alt": "Banc de démonstration : débitmètre vertical sur tréteau, aspirateur d'atelier et ordinateur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "22bcd60a07952f1a",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 70,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1612,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "source-aspirateur-800.webp",
+      "source-aspirateur-1600.webp"
+    ],
+    "poids": {
+      "source-aspirateur-800.webp": 38154,
+      "source-aspirateur-1600.webp": 103056
+    },
+    "media": "c.media({ nom: 'source-aspirateur', alt: \"Banc de démonstration : débitmètre vertical sur tréteau, aspirateur d'atelier et ordinateur\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "banc-demo": {
+    "nom": "banc-demo",
+    "source": "../recu/exemple-banc-culasse.jpg",
+    "role": "produit",
+    "alt": "Banc de démonstration RG eConcept, débitmètre et aspirateur d'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e22e77c6e549bb05",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 204,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1944,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "banc-demo-800.webp",
+      "banc-demo-1600.webp"
+    ],
+    "poids": {
+      "banc-demo-800.webp": 37860,
+      "banc-demo-1600.webp": 91726
+    },
+    "media": "c.media({ nom: 'banc-demo', alt: \"Banc de démonstration RG eConcept, débitmètre et aspirateur d'atelier\", cadrage: '50% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-regulation": {
+    "nom": "opt-regulation",
+    "source": "../recu/regulation.jpg",
+    "role": "galerie",
+    "alt": "Vanne motorisée de régulation montée sur un T du circuit d'air",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "52830c688de43f20",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1584
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1152 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,39 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-regulation-1024.webp",
+      "opt-regulation-1168.webp",
+      "opt-regulation-1600.webp"
+    ],
+    "poids": {
+      "opt-regulation-1024.webp": 31840,
+      "opt-regulation-1168.webp": 38256,
+      "opt-regulation-1600.webp": 63606
+    },
+    "media": "c.media({ nom: 'opt-regulation', alt: \"Vanne motorisée de régulation montée sur un T du circuit d'air\", cadrage: '60% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "opt-regulation-kit": {
+    "nom": "opt-regulation-kit",
+    "source": "../recu/regulation-2.jpg",
+    "role": "produit",
+    "alt": "Option de régulation : vanne motorisée, câble et alimentation 12 V",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "99bbbbe16b5da315",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 50%",
+    "sujet": {
+      "x": 18.8,
+      "y": 0,
+      "l": 75,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 103,
+      "width": 1324,
+      "height": 993,
+      "source": [
+        1324,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1324 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-regulation-kit-800.webp",
+      "opt-regulation-kit-1600.webp"
+    ],
+    "poids": {
+      "opt-regulation-kit-800.webp": 32498,
+      "opt-regulation-kit-1600.webp": 86850
+    },
+    "media": "c.media({ nom: 'opt-regulation-kit', alt: \"Option de régulation : vanne motorisée, câble et alimentation 12 V\", cadrage: '57% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-inversion": {
+    "nom": "opt-inversion",
+    "source": "../recu/inversion-flux-2.jpg",
+    "role": "produit",
+    "alt": "Blocs de croisement des tubes pour passer d'admission à échappement",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c9a4dc4b69e2e557",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 93.8,
+      "h": 95.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 160,
+      "width": 1322,
+      "height": 992,
+      "source": [
+        1322,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1322 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-inversion-800.webp",
+      "opt-inversion-1600.webp"
+    ],
+    "poids": {
+      "opt-inversion-800.webp": 20840,
+      "opt-inversion-1600.webp": 56742
+    },
+    "media": "c.media({ nom: 'opt-inversion', alt: \"Blocs de croisement des tubes pour passer d'admission à échappement\", cadrage: '53% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-cylindre": {
+    "nom": "opt-cylindre",
+    "source": "../recu/faux-cylindre.jpg",
+    "role": "produit",
+    "alt": "Adaptateur de cylindre : plaque supérieure et cylindre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d87f0cc98968d6a7",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 230,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-cylindre-800.webp",
+      "opt-cylindre-1600.webp"
+    ],
+    "poids": {
+      "opt-cylindre-800.webp": 20924,
+      "opt-cylindre-1600.webp": 60560
+    },
+    "media": "c.media({ nom: 'opt-cylindre', alt: \"Adaptateur de cylindre : plaque supérieure et cylindre\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-pitot": {
+    "nom": "opt-pitot",
+    "source": "../recu/pitot-tube.jpg",
+    "role": "vignette",
+    "alt": "Sonde de Pitot pour mesurer la vitesse des gaz",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "57f5c7e8b1130e37",
+    "ratio": "4:3",
+    "largeurs": [
+      596
+    ],
+    "mobile": null,
+    "cadrage": "44% 55%",
+    "sujet": {
+      "x": 4.8,
+      "y": 4.5,
+      "l": 95.2,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 37,
+      "top": 0,
+      "width": 397,
+      "height": 298,
+      "source": [
+        448,
+        298
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "448 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 397 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-pitot-596.webp"
+    ],
+    "poids": {
+      "opt-pitot-596.webp": 15130
+    },
+    "media": "c.media({ nom: 'opt-pitot', alt: \"Sonde de Pitot pour mesurer la vitesse des gaz\", cadrage: '44% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-pitot-lot": {
+    "nom": "opt-pitot-lot",
+    "source": "../recu/pitot-tube-2.jpg",
+    "role": "vignette",
+    "alt": "Sondes de Pitot et leurs tubes",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "a506a0efb3ab6677",
+    "ratio": "4:3",
+    "largeurs": [
+      504
+    ],
+    "mobile": null,
+    "cadrage": "68% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 112,
+      "top": 0,
+      "width": 336,
+      "height": 252,
+      "source": [
+        448,
+        252
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 640, 800",
+      "448 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 336 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-pitot-lot-504.webp"
+    ],
+    "poids": {
+      "opt-pitot-lot-504.webp": 13788
+    },
+    "media": "c.media({ nom: 'opt-pitot-lot', alt: \"Sondes de Pitot et leurs tubes\", cadrage: '68% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "opt-plateforme": {
+    "nom": "opt-plateforme",
+    "source": "../recu/plateforme-alu.jpg",
+    "role": "vignette",
+    "alt": "Plateforme en aluminium 600 × 300 avec son passage d'air",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "2ef989bd84d17dbf",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "43% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 81.4,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 680,
+      "height": 510,
+      "source": [
+        681,
+        510
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "681 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,18 fois (source de 680 px après recadrage)"
+    ],
+    "fichiers": [
+      "opt-plateforme-640.webp",
+      "opt-plateforme-800.webp"
+    ],
+    "poids": {
+      "opt-plateforme-640.webp": 8108,
+      "opt-plateforme-800.webp": 11422
+    },
+    "media": "c.media({ nom: 'opt-plateforme', alt: \"Plateforme en aluminium 600 × 300 avec son passage d'air\", cadrage: '43% 60%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "kit-electronique": {
+    "nom": "kit-electronique",
+    "source": "../recu/kit-mesure-debit.jpg",
+    "role": "vignette",
+    "alt": "Électronique seule : boîtier FCU, câbles et capteurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "6a8e1ab30ae4194b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "52% 56%",
+    "sujet": {
+      "x": 9.3,
+      "y": 4.2,
+      "l": 78.2,
+      "h": 79.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 680,
+      "height": 510,
+      "source": [
+        681,
+        510
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "681 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,18 fois (source de 680 px après recadrage)"
+    ],
+    "fichiers": [
+      "kit-electronique-640.webp",
+      "kit-electronique-800.webp"
+    ],
+    "poids": {
+      "kit-electronique-640.webp": 13638,
+      "kit-electronique-800.webp": 17032
+    },
+    "media": "c.media({ nom: 'kit-electronique', alt: \"Électronique seule : boîtier FCU, câbles et capteurs\", cadrage: '52% 56%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "client-eg-racing": {
+    "nom": "client-eg-racing",
+    "source": "../recu/soufflerie-culasse-2.jpg",
+    "role": "produit",
+    "alt": "Meuble sur mesure d'EG Racing qui intègre le kit SmartFlow",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "79ccc0e51273f482",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 500,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-eg-racing-800.webp",
+      "client-eg-racing-1600.webp"
+    ],
+    "poids": {
+      "client-eg-racing-800.webp": 18648,
+      "client-eg-racing-1600.webp": 49640
+    },
+    "media": "c.media({ nom: 'client-eg-racing', alt: \"Meuble sur mesure d'EG Racing qui intègre le kit SmartFlow\", cadrage: '53% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "client-ld-racing": {
+    "nom": "client-ld-racing",
+    "source": "../recu/soufflerie-culasse-7.jpg",
+    "role": "produit",
+    "alt": "Banc SmartFlow de LD Racing : culasse sur l'adaptateur et logiciel sur l'ordinateur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0d055857019ae18b",
+    "ratio": "4:3",
+    "largeurs": [
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 89,
+      "top": 0,
+      "width": 624,
+      "height": 468,
+      "source": [
+        772,
+        468
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1600",
+      "772 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 624 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-ld-racing-800.webp"
+    ],
+    "poids": {
+      "client-ld-racing-800.webp": 58106
+    },
+    "media": "c.media({ nom: 'client-ld-racing', alt: \"Banc SmartFlow de LD Racing : culasse sur l'adaptateur et logiciel sur l'ordinateur\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "client-ld-racing-2": {
+    "nom": "client-ld-racing-2",
+    "source": "../recu/soufflerie-culasse-8.jpg",
+    "role": "galerie",
+    "alt": "Banc SmartFlow de LD Racing sur son meuble d'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "893601668cb3deb8",
+    "ratio": "4:5",
+    "largeurs": [
+      672
+    ],
+    "mobile": null,
+    "cadrage": "56% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 106,
+      "width": 448,
+      "height": 560,
+      "source": [
+        448,
+        742
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1024, 1168, 1600",
+      "448 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 448 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-ld-racing-2-672.webp"
+    ],
+    "poids": {
+      "client-ld-racing-2-672.webp": 58642
+    },
+    "media": "c.media({ nom: 'client-ld-racing-2', alt: \"Banc SmartFlow de LD Racing sur son meuble d'atelier\", cadrage: '56% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "client-ld-racing-3": {
+    "nom": "client-ld-racing-3",
+    "source": "../recu/soufflerie-culasse-6.jpg",
+    "role": "galerie",
+    "alt": "Débitmètre vertical de LD Racing sous le plateau",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "4dd1dc5a69a1197a",
+    "ratio": "4:5",
+    "largeurs": [
+      720
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 37,
+      "width": 480,
+      "height": 600,
+      "source": [
+        480,
+        803
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1024, 1168, 1600",
+      "480 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 480 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-ld-racing-3-720.webp"
+    ],
+    "poids": {
+      "client-ld-racing-3-720.webp": 40436
+    },
+    "media": "c.media({ nom: 'client-ld-racing-3', alt: \"Débitmètre vertical de LD Racing sous le plateau\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "client-banc-1": {
+    "nom": "client-banc-1",
+    "source": "../recu/banc-flux-client.jpg",
+    "role": "produit",
+    "alt": "Banc client : culasse quatre cylindres, comparateur et logiciel à l'écran",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0fef2efb742eb75b",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1824,
+      "height": 1368,
+      "source": [
+        1824,
+        1368
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "client-banc-1-800.webp",
+      "client-banc-1-1600.webp"
+    ],
+    "poids": {
+      "client-banc-1-800.webp": 45920,
+      "client-banc-1-1600.webp": 129890
+    },
+    "media": "c.media({ nom: 'client-banc-1', alt: \"Banc client : culasse quatre cylindres, comparateur et logiciel à l'écran\", cadrage: '48% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "client-banc-2": {
+    "nom": "client-banc-2",
+    "source": "../recu/banc-flux-client-2.jpg",
+    "role": "galerie",
+    "alt": "Banc client intégré dans un établi, adaptateur de cylindre en place",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b0f370baf78e1e89",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 6.5,
+      "l": 100,
+      "h": 90.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 63,
+      "top": 0,
+      "width": 1210,
+      "height": 1512,
+      "source": [
+        1591,
+        1512
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,32 fois (source de 1210 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-banc-2-1024.webp",
+      "client-banc-2-1168.webp",
+      "client-banc-2-1600.webp"
+    ],
+    "poids": {
+      "client-banc-2-1024.webp": 52432,
+      "client-banc-2-1168.webp": 65364,
+      "client-banc-2-1600.webp": 102998
+    },
+    "media": "c.media({ nom: 'client-banc-2', alt: \"Banc client intégré dans un établi, adaptateur de cylindre en place\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "client-banc-3": {
+    "nom": "client-banc-3",
+    "source": "../recu/banc-flux-client-3.jpg",
+    "role": "galerie",
+    "alt": "Banc client sous un plan de travail, avec un aspirateur d'atelier",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "1c6c1d355cc0f2ee",
+    "ratio": "4:5",
+    "largeurs": [
+      720
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 10.5,
+      "l": 95,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 12,
+      "width": 480,
+      "height": 600,
+      "source": [
+        480,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1024, 1168, 1600",
+      "480 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 480 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-banc-3-720.webp"
+    ],
+    "poids": {
+      "client-banc-3-720.webp": 42600
+    },
+    "media": "c.media({ nom: 'client-banc-3', alt: \"Banc client sous un plan de travail, avec un aspirateur d'atelier\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "client-banc-4": {
+    "nom": "client-banc-4",
+    "source": "../recu/soufflerie-culasse-4.jpg",
+    "role": "galerie",
+    "alt": "Source d'air client dans un meuble, vannes et coudes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "703bf3cfe5929efc",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 110,
+      "top": 0,
+      "width": 1158,
+      "height": 1448,
+      "source": [
+        1406,
+        1448
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,38 fois (source de 1158 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-banc-4-1024.webp",
+      "client-banc-4-1168.webp",
+      "client-banc-4-1600.webp"
+    ],
+    "poids": {
+      "client-banc-4-1024.webp": 70312,
+      "client-banc-4-1168.webp": 83474,
+      "client-banc-4-1600.webp": 127006
+    },
+    "media": "c.media({ nom: 'client-banc-4', alt: \"Source d'air client dans un meuble, vannes et coudes\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "client-banc-5": {
+    "nom": "client-banc-5",
+    "source": "../recu/soufflerie-culasse-5.jpg",
+    "role": "galerie",
+    "alt": "Carburateurs en test, logiciel SmartFlow sur un portable",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "6d724f22c40715eb",
+    "ratio": "4:5",
+    "largeurs": [
+      837
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 247,
+      "top": 0,
+      "width": 558,
+      "height": 698,
+      "source": [
+        891,
+        698
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1024, 1168, 1600",
+      "891 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 558 px après recadrage)"
+    ],
+    "fichiers": [
+      "client-banc-5-837.webp"
+    ],
+    "poids": {
+      "client-banc-5-837.webp": 55446
+    },
+    "media": "c.media({ nom: 'client-banc-5', alt: \"Carburateurs en test, logiciel SmartFlow sur un portable\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "banc-armoire": {
+    "nom": "banc-armoire",
+    "source": "../recu/soufflerie-culasse-9.jpg",
+    "role": "galerie",
+    "alt": "Soufflerie rangée dans une armoire avec son aspirateur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "08a461faf3d44805",
+    "ratio": "4:5",
+    "largeurs": [
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "47% 64%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 100,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 64,
+      "width": 768,
+      "height": 960,
+      "source": [
+        768,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168, 1600",
+      "768 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 768 px après recadrage)"
+    ],
+    "fichiers": [
+      "banc-armoire-1024.webp"
+    ],
+    "poids": {
+      "banc-armoire-1024.webp": 42944
+    },
+    "media": "c.media({ nom: 'banc-armoire', alt: \"Soufflerie rangée dans une armoire avec son aspirateur\", cadrage: '47% 64%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "capture-logiciel": {
+    "nom": "capture-logiciel",
+    "source": "../recu/logiciel.jpg",
+    "role": "vignette",
+    "alt": "Capture du logiciel SmartFlow : tableau des mesures et courbes",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "741a41a4c3529966",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 14%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 23,
+      "top": 0,
+      "width": 1835,
+      "height": 1032,
+      "source": [
+        1920,
+        1032
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "capture-logiciel-640.webp",
+      "capture-logiciel-800.webp"
+    ],
+    "poids": {
+      "capture-logiciel-640.webp": 27598,
+      "capture-logiciel-800.webp": 40018
+    },
+    "media": "c.media({ nom: 'capture-logiciel', alt: \"Capture du logiciel SmartFlow : tableau des mesures et courbes\", cadrage: '50% 14%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "capture-pilotage": {
+    "nom": "capture-pilotage",
+    "source": "../recu/logiciel-pilotage-smartflow.png",
+    "role": "vignette",
+    "alt": "Capture du logiciel SmartFlow : mesures en temps réel et jauges",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "56337358c60f2531",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 23%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 22,
+      "top": 0,
+      "width": 551,
+      "height": 413,
+      "source": [
+        583,
+        413
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "583 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,45 fois (source de 551 px après recadrage)"
+    ],
+    "fichiers": [
+      "capture-pilotage-640.webp",
+      "capture-pilotage-800.webp"
+    ],
+    "poids": {
+      "capture-pilotage-640.webp": 29058,
+      "capture-pilotage-800.webp": 37060
+    },
+    "media": "c.media({ nom: 'capture-pilotage', alt: \"Capture du logiciel SmartFlow : mesures en temps réel et jauges\", cadrage: '50% 23%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "capture-vitesse": {
+    "nom": "capture-vitesse",
+    "source": "../recu/vitesse-gaz.png",
+    "role": "vignette",
+    "alt": "Capture du logiciel SmartFlow-Vel : carte des vitesses des gaz",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "27de0ed64f5eb366",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 15.6,
+      "y": 0,
+      "l": 65.6,
+      "h": 89.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1085,
+      "height": 814,
+      "source": [
+        1085,
+        858
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1085 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "capture-vitesse-640.webp",
+      "capture-vitesse-800.webp"
+    ],
+    "poids": {
+      "capture-vitesse-640.webp": 21840,
+      "capture-vitesse-800.webp": 29528
+    },
+    "media": "c.media({ nom: 'capture-vitesse', alt: \"Capture du logiciel SmartFlow-Vel : carte des vitesses des gaz\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "capture-cams": {
+    "nom": "capture-cams",
+    "source": "../recu/logiciel-2.png",
+    "role": "vignette",
+    "alt": "Capture du logiciel SmartCams : levées admission et échappement",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "d930e6133d5de7b1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 50,
+      "top": 0,
+      "width": 1032,
+      "height": 774,
+      "source": [
+        1088,
+        774
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1088 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "capture-cams-640.webp",
+      "capture-cams-800.webp"
+    ],
+    "poids": {
+      "capture-cams-640.webp": 39804,
+      "capture-cams-800.webp": 56840
+    },
+    "media": "c.media({ nom: 'capture-cams', alt: \"Capture du logiciel SmartCams : levées admission et échappement\", cadrage: '50% 38%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  }
+}

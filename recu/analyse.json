@@ -1,0 +1,3656 @@
+{
+  "dossier": "/home/claude/rgeconcept-maquette/recu",
+  "date": "2026-11-30T18:11:56.459Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 886,
+      "ratio": "2.26",
+      "ratio_valeur": 2.257,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 177735,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 6.7,
+        "l": 93.8,
+        "h": 80,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        43
+      ],
+      "cadrage_css": "47% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 25,
+        "bruit": 0.09,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "61f4db9995d97460",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "logo-2.jpg",
+      "nom": "logo-2",
+      "drapeau": "logo",
+      "largeur": 1280,
+      "hauteur": 1165,
+      "ratio": "1.1",
+      "ratio_valeur": 1.099,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 109003,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 3.3,
+        "l": 93.8,
+        "h": 90,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        57
+      ],
+      "cadrage_css": "49% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 18,
+        "bruit": 0.07,
+        "compression": 0.77,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b269cc96b2b2aacc",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "regulation-pression-test.jpg",
+      "nom": "regulation-pression-test",
+      "drapeau": "autre",
+      "largeur": 1112,
+      "hauteur": 1152,
+      "ratio": "0.97",
+      "ratio_valeur": 0.965,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 316164,
+      "transparence": false,
+      "sujet": {
+        "x": 3.2,
+        "y": 3.1,
+        "l": 93.5,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        37
+      ],
+      "cadrage_css": "48% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 17.3,
+        "bruit": 0.64,
+        "compression": 0.95,
+        "faible": true,
+        "raisons": [
+          "1112 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f989a190f46e7021",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "logiciel-pilotage-smartflow.png",
+      "nom": "logiciel-pilotage-smartflow",
+      "drapeau": "autre",
+      "largeur": 583,
+      "hauteur": 413,
+      "ratio": "1.41",
+      "ratio_valeur": 1.412,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 204762,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        23
+      ],
+      "cadrage_css": "51% 23%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 62.3,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "583 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "7b66e4e4e8c8e8c4",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "kit-basic-smartflow.jpg",
+      "nom": "kit-basic-smartflow",
+      "drapeau": "autre",
+      "largeur": 558,
+      "hauteur": 413,
+      "ratio": "4:3",
+      "ratio_valeur": 1.351,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 33439,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.2,
+        "l": 93.8,
+        "h": 91.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        69
+      ],
+      "cadrage_css": "46% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 31.9,
+        "bruit": 0.42,
+        "compression": 1.61,
+        "faible": true,
+        "raisons": [
+          "558 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a646161e16174959",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept.webp",
+      "nom": "contact-rgeconcept",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25112,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 6.3,
+        "l": 34.4,
+        "h": 31.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        22
+      ],
+      "cadrage_css": "46% 22%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 50,
+        "bruit": 0.3,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "24149316da903270",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept-2.webp",
+      "nom": "contact-rgeconcept-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 7762,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        30,
+        49
+      ],
+      "cadrage_css": "30% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 5.6,
+        "bruit": 0.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5040c02420202010",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept-3.webp",
+      "nom": "contact-rgeconcept-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 11756,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 6.3,
+        "l": 62.5,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        74
+      ],
+      "cadrage_css": "68% 74%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 7.1,
+        "bruit": 0.25,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "494989894a426242",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme gauche/haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept-4.webp",
+      "nom": "contact-rgeconcept-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13406,
+      "transparence": false,
+      "sujet": {
+        "x": 50,
+        "y": 43.8,
+        "l": 34.4,
+        "h": 6.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        66,
+        47
+      ],
+      "cadrage_css": "66% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 5.8,
+        "bruit": 0.26,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "524954434118290d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "floue",
+        "calme bas/gauche/haut/droite"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept-5.webp",
+      "nom": "contact-rgeconcept-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18070,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 12.5,
+        "l": 71.9,
+        "h": 21.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        21
+      ],
+      "cadrage_css": "42% 21%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 33,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d1d60798d2100a0a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "contact-rgeconcept-6.webp",
+      "nom": "contact-rgeconcept-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 25526,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 87.5,
+        "h": 81.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        18
+      ],
+      "cadrage_css": "54% 18%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 43.4,
+        "bruit": 0.5,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5a26270b34324848",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "news-smartcams-calcul-ressorts.jpg",
+      "nom": "news-smartcams-calcul-ressorts",
+      "drapeau": "autre",
+      "largeur": 564,
+      "hauteur": 812,
+      "ratio": "0.69",
+      "ratio_valeur": 0.695,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 98762,
+      "transparence": false,
+      "sujet": {
+        "x": 8.7,
+        "y": 3.1,
+        "l": 82.6,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        38
+      ],
+      "cadrage_css": "50% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 144.2,
+        "bruit": 1.2,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "564 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "130b670b37777b0f",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "garantie.png",
+      "nom": "garantie",
+      "drapeau": "autre",
+      "largeur": 600,
+      "hauteur": 600,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 44301,
+      "transparence": true,
+      "sujet": {
+        "x": 3.1,
+        "y": 9.4,
+        "l": 93.8,
+        "h": 81.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 79.5,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "600 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4d0f332969570f4c",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse.jpg",
+      "nom": "soufflerie-culasse",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1744,
+      "ratio": "1.15",
+      "ratio_valeur": 1.147,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 604496,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        42
+      ],
+      "cadrage_css": "60% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 37.1,
+        "bruit": 0.98,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "791b914d49495d59",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-2.jpg",
+      "nom": "soufflerie-culasse-2",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 232377,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 93.8,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        45
+      ],
+      "cadrage_css": "65% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.92
+        }
+      ],
+      "qualite": {
+        "nettete": 27.9,
+        "bruit": 0.45,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "6c7c7c7c6a626b6e",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-3.jpg",
+      "nom": "soufflerie-culasse-3",
+      "drapeau": "lieu",
+      "largeur": 806,
+      "hauteur": 2000,
+      "ratio": "0.4",
+      "ratio_valeur": 0.403,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 286825,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        34
+      ],
+      "cadrage_css": "49% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 48.4,
+        "bruit": 0.86,
+        "compression": 1.23,
+        "faible": true,
+        "raisons": [
+          "806 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "621f48606921a6e9",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "banc-flux-client.jpg",
+      "nom": "banc-flux-client",
+      "drapeau": "lieu",
+      "largeur": 1824,
+      "hauteur": 1368,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 402888,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        45
+      ],
+      "cadrage_css": "48% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 51.4,
+        "bruit": 1.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "fefefeefecdbfbf8",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "banc-flux-client-2.jpg",
+      "nom": "banc-flux-client-2",
+      "drapeau": "lieu",
+      "largeur": 1591,
+      "hauteur": 1512,
+      "ratio": "1.05",
+      "ratio_valeur": 1.052,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 680977,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 6.5,
+        "l": 100,
+        "h": 90.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        50
+      ],
+      "cadrage_css": "42% 50%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.94,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "81b22cea4ef83133",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-4.jpg",
+      "nom": "soufflerie-culasse-4",
+      "drapeau": "lieu",
+      "largeur": 1406,
+      "hauteur": 1448,
+      "ratio": "0.97",
+      "ratio_valeur": 0.971,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 384255,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        46
+      ],
+      "cadrage_css": "49% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 17.3,
+        "bruit": 0.63,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a675796d7430376b",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-5.jpg",
+      "nom": "soufflerie-culasse-5",
+      "drapeau": "lieu",
+      "largeur": 891,
+      "hauteur": 698,
+      "ratio": "5:4",
+      "ratio_valeur": 1.277,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75645,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 96.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        41
+      ],
+      "cadrage_css": "59% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 30,
+        "bruit": 0.82,
+        "compression": 1.38,
+        "faible": true,
+        "raisons": [
+          "891 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3c9c589ece5f4f66",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-6.jpg",
+      "nom": "soufflerie-culasse-6",
+      "drapeau": "lieu",
+      "largeur": 480,
+      "hauteur": 803,
+      "ratio": "0.6",
+      "ratio_valeur": 0.598,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 55805,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 46.2,
+        "bruit": 0.83,
+        "compression": 1.23,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1cb1e126243c783f",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "banc-flux-client-3.jpg",
+      "nom": "banc-flux-client-3",
+      "drapeau": "lieu",
+      "largeur": 480,
+      "hauteur": 800,
+      "ratio": "0.6",
+      "ratio_valeur": 0.6,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 46120,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 9.4,
+        "l": 95,
+        "h": 62.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        39
+      ],
+      "cadrage_css": "50% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 31.4,
+        "bruit": 0.75,
+        "compression": 1.28,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5909accb4f2cc080",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-7.jpg",
+      "nom": "soufflerie-culasse-7",
+      "drapeau": "lieu",
+      "largeur": 772,
+      "hauteur": 468,
+      "ratio": "1.65",
+      "ratio_valeur": 1.65,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 77353,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        48
+      ],
+      "cadrage_css": "52% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 52,
+        "bruit": 1.43,
+        "compression": 1.2,
+        "faible": true,
+        "raisons": [
+          "772 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3b3f3c4cbceee66f",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-8.jpg",
+      "nom": "soufflerie-culasse-8",
+      "drapeau": "lieu",
+      "largeur": 448,
+      "hauteur": 742,
+      "ratio": "0.6",
+      "ratio_valeur": 0.604,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 72189,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        52
+      ],
+      "cadrage_css": "56% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 64.1,
+        "bruit": 1.45,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "448 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1d1fce4c0b0f8f46",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "exemple-banc-culasse.jpg",
+      "nom": "exemple-banc-culasse",
+      "drapeau": "lieu",
+      "largeur": 1944,
+      "hauteur": 1152,
+      "ratio": "1.69",
+      "ratio_valeur": 1.688,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 619889,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 29.2,
+        "bruit": 0.71,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f333bf3f3b3f8f1e",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "logiciel-mesure-debit.jpg",
+      "nom": "logiciel-mesure-debit",
+      "drapeau": "lieu",
+      "largeur": 1870,
+      "hauteur": 1093,
+      "ratio": "1.71",
+      "ratio_valeur": 1.711,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 621097,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.3,
+        "l": 100,
+        "h": 89.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        56
+      ],
+      "cadrage_css": "55% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.9
+        }
+      ],
+      "qualite": {
+        "nettete": 46.4,
+        "bruit": 0.78,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f1fcdcd3d3dad87e",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "exemple-banc-culasse-2.jpg",
+      "nom": "exemple-banc-culasse-2",
+      "drapeau": "lieu",
+      "largeur": 1612,
+      "hauteur": 1152,
+      "ratio": "1.4",
+      "ratio_valeur": 1.399,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 581920,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 29.1,
+        "bruit": 0.93,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "bf3b332f1b272767",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "debitmetre.jpg",
+      "nom": "debitmetre",
+      "drapeau": "lieu",
+      "largeur": 1024,
+      "hauteur": 768,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 220184,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 29.2,
+        "l": 87.5,
+        "h": 62.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        50
+      ],
+      "cadrage_css": "62% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 14.9,
+        "bruit": 0.7,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d383c07cc7a5c540",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "debitmetre-2.jpg",
+      "nom": "debitmetre-2",
+      "drapeau": "lieu",
+      "largeur": 1024,
+      "hauteur": 768,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 250391,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        49
+      ],
+      "cadrage_css": "57% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.85,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "07731b8b050645c1",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "debitmetre-3.jpg",
+      "nom": "debitmetre-3",
+      "drapeau": "lieu",
+      "largeur": 1024,
+      "hauteur": 768,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 252846,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 0,
+        "l": 87.5,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        66,
+        57
+      ],
+      "cadrage_css": "66% 57%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 26.1,
+        "bruit": 0.79,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "93eccdc7c68f8703",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "inversion-flux.jpg",
+      "nom": "inversion-flux",
+      "drapeau": "lieu",
+      "largeur": 528,
+      "hauteur": 837,
+      "ratio": "10:16",
+      "ratio_valeur": 0.631,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 169661,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 90.5,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        58
+      ],
+      "cadrage_css": "38% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 38.2,
+        "bruit": 1.1,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "528 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f0c882d0da0eb839",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "logiciel-videos.jpg",
+      "nom": "logiciel-videos",
+      "drapeau": "autre",
+      "largeur": 464,
+      "hauteur": 464,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 16533,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 37.5,
+        "l": 87.5,
+        "h": 25,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 74,
+        "bruit": 0.35,
+        "compression": 1.15,
+        "faible": true,
+        "raisons": [
+          "464 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a1b1ce0d3103e060",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "doc-galerie-rgeconcept.jpg",
+      "nom": "doc-galerie-rgeconcept",
+      "drapeau": "autre",
+      "largeur": 1960,
+      "hauteur": 1152,
+      "ratio": "1.7",
+      "ratio_valeur": 1.701,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 620243,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 94.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        45
+      ],
+      "cadrage_css": "46% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 42.8,
+        "bruit": 0.71,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2c2c2b192c595b26",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "plateforme-alu.jpg",
+      "nom": "plateforme-alu",
+      "drapeau": "plat",
+      "largeur": 681,
+      "hauteur": 510,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 41908,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16.7,
+        "l": 81.3,
+        "h": 66.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        60
+      ],
+      "cadrage_css": "43% 60%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 11.9,
+        "bruit": 0.54,
+        "compression": 1.32,
+        "faible": true,
+        "raisons": [
+          "681 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "0d454d4dcccc098f",
+      "drapeaux": [
+        "plat",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "kit-mesure-debit.jpg",
+      "nom": "kit-mesure-debit",
+      "drapeau": "autre",
+      "largeur": 681,
+      "hauteur": 510,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 47246,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 4.2,
+        "l": 78.1,
+        "h": 79.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        56
+      ],
+      "cadrage_css": "52% 56%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 31.4,
+        "bruit": 0.56,
+        "compression": 1.21,
+        "faible": true,
+        "raisons": [
+          "681 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8c17370f0f2b2d87",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "banc-automatique-arbre-cames.jpg",
+      "nom": "banc-automatique-arbre-cames",
+      "drapeau": "plat",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 214226,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 93.8,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        44
+      ],
+      "cadrage_css": "42% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 38.6,
+        "bruit": 0.52,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "2c6d97153b3b3736",
+      "drapeaux": [
+        "plat",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "fcu.jpg",
+      "nom": "fcu",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 225481,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        47
+      ],
+      "cadrage_css": "51% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 44.6,
+        "bruit": 0.56,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "5f75f4bad85d0f1f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "faux-cylindre.jpg",
+      "nom": "faux-cylindre",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 241423,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        52
+      ],
+      "cadrage_css": "49% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.6,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "b4327a33331f1f07",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "logiciel.jpg",
+      "nom": "logiciel",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1032,
+      "ratio": "1.86",
+      "ratio_valeur": 1.86,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 516538,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 33.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        14
+      ],
+      "cadrage_css": "49% 14%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 99.1,
+        "bruit": 0.41,
+        "compression": 0.57,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "1d8d8d9a0a8a0a42",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "regulation.jpg",
+      "nom": "regulation",
+      "drapeau": "autre",
+      "largeur": 1152,
+      "hauteur": 1584,
+      "ratio": "0.73",
+      "ratio_valeur": 0.727,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 416340,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.8,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        39
+      ],
+      "cadrage_css": "60% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 19.6,
+        "bruit": 0.6,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "1152 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "828280c033331a1c",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "regulation-2.jpg",
+      "nom": "regulation-2",
+      "drapeau": "autre",
+      "largeur": 1324,
+      "hauteur": 1152,
+      "ratio": "1.15",
+      "ratio_valeur": 1.149,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 463514,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 7.1,
+        "l": 75,
+        "h": 89.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        52
+      ],
+      "cadrage_css": "57% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.96,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "e6e1c38119b3960f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "inversion-flux-2.jpg",
+      "nom": "inversion-flux-2",
+      "drapeau": "autre",
+      "largeur": 1322,
+      "hauteur": 1152,
+      "ratio": "1.15",
+      "ratio_valeur": 1.148,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 405915,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 3.6,
+        "l": 93.8,
+        "h": 92.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        61
+      ],
+      "cadrage_css": "53% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 20.6,
+        "bruit": 0.78,
+        "compression": 1.02,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "101018981b1b1336",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "flow-control-unit.jpg",
+      "nom": "flow-control-unit",
+      "drapeau": "autre",
+      "largeur": 1465,
+      "hauteur": 789,
+      "ratio": "1.86",
+      "ratio_valeur": 1.857,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 203991,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        44
+      ],
+      "cadrage_css": "50% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 18.3,
+        "bruit": 0.61,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "7f65655737a7b937",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "vitesse-gaz.png",
+      "nom": "vitesse-gaz",
+      "drapeau": "autre",
+      "largeur": 1085,
+      "hauteur": 858,
+      "ratio": "5:4",
+      "ratio_valeur": 1.265,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 125491,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 0,
+        "l": 65.6,
+        "h": 84.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 88.9,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1085 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1e23a39c2343dcdc",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "logiciel-2.png",
+      "nom": "logiciel-2",
+      "drapeau": "autre",
+      "largeur": 1088,
+      "hauteur": 774,
+      "ratio": "1.41",
+      "ratio_valeur": 1.406,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 110620,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 95.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        38
+      ],
+      "cadrage_css": "52% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 138.5,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1088 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "b2aea6a4acacb4bc",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pitot-tube.jpg",
+      "nom": "pitot-tube",
+      "drapeau": "plat",
+      "largeur": 448,
+      "hauteur": 298,
+      "ratio": "3:2",
+      "ratio_valeur": 1.503,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 100788,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 4.5,
+        "l": 84.4,
+        "h": 86.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        55
+      ],
+      "cadrage_css": "47% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 1.17,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "448 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cf0f2f1f0f1b3373",
+      "drapeaux": [
+        "plat",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pitot-tube-2.jpg",
+      "nom": "pitot-tube-2",
+      "drapeau": "plat",
+      "largeur": 448,
+      "hauteur": 252,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 91964,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 5.6,
+        "l": 93.8,
+        "h": 88.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        76,
+        53
+      ],
+      "cadrage_css": "76% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 47.2,
+        "bruit": 1.27,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "448 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "fdf9792d0c653939",
+      "drapeaux": [
+        "plat",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "produits-rgeconcept.jpg",
+      "nom": "produits-rgeconcept",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 270459,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.6,
+        "l": 100,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 47.2,
+        "bruit": 0.53,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "1d4d4d4911b1b9cc",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "courbe-mesure-pression.jpg",
+      "nom": "courbe-mesure-pression",
+      "drapeau": "autre",
+      "largeur": 432,
+      "hauteur": 347,
+      "ratio": "5:4",
+      "ratio_valeur": 1.245,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 49180,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 7.7,
+        "l": 93.8,
+        "h": 88.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        46
+      ],
+      "cadrage_css": "48% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 46.7,
+        "bruit": 0.28,
+        "compression": 0.91,
+        "faible": true,
+        "raisons": [
+          "432 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d9e38f1b306ad992",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "regulation-pression.png",
+      "nom": "regulation-pression",
+      "drapeau": "autre",
+      "largeur": 854,
+      "hauteur": 1053,
+      "ratio": "4:5",
+      "ratio_valeur": 0.811,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 30768,
+      "transparence": false,
+      "sujet": {
+        "x": 42.3,
+        "y": 40.6,
+        "l": 57.7,
+        "h": 59.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        63
+      ],
+      "cadrage_css": "69% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 73.5,
+        "bruit": 0.02,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "854 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "343435252f262734",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "pression-moteur.png",
+      "nom": "pression-moteur",
+      "drapeau": "autre",
+      "largeur": 637,
+      "hauteur": 489,
+      "ratio": "4:3",
+      "ratio_valeur": 1.303,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 25552,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 4,
+        "l": 96.9,
+        "h": 76,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        48
+      ],
+      "cadrage_css": "57% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 81,
+        "bruit": 0.07,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "637 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "81b198c9d9d40480",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "logiciel-mesure-debit-2.png",
+      "nom": "logiciel-mesure-debit-2",
+      "drapeau": "autre",
+      "largeur": 1382,
+      "hauteur": 962,
+      "ratio": "1.44",
+      "ratio_valeur": 1.437,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 617876,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 75,
+        "h": 78.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        30,
+        25
+      ],
+      "cadrage_css": "30% 25%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 76.5,
+        "bruit": 0.22,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "fe989a9cd286c692",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "mesure-debit.png",
+      "nom": "mesure-debit",
+      "drapeau": "autre",
+      "largeur": 1306,
+      "hauteur": 773,
+      "ratio": "1.69",
+      "ratio_valeur": 1.69,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 281398,
+      "transparence": true,
+      "sujet": {
+        "x": 28.1,
+        "y": 10.5,
+        "l": 56.3,
+        "h": 78.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        61
+      ],
+      "cadrage_css": "65% 61%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 76.8,
+        "bruit": 0.14,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "791b78387b1b7373",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "mesure-debit-2.png",
+      "nom": "mesure-debit-2",
+      "drapeau": "autre",
+      "largeur": 536,
+      "hauteur": 1097,
+      "ratio": "1:2",
+      "ratio_valeur": 0.489,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 41925,
+      "transparence": true,
+      "sujet": {
+        "x": 31.3,
+        "y": 50,
+        "l": 62.5,
+        "h": 50,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        85
+      ],
+      "cadrage_css": "64% 85%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 93.9,
+        "bruit": 0.03,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "3e3b3d38b6b1b386",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "soufflerie-culasse-9.jpg",
+      "nom": "soufflerie-culasse-9",
+      "drapeau": "autre",
+      "largeur": 768,
+      "hauteur": 1024,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 273228,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 21.9,
+        "l": 100,
+        "h": 78.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        66
+      ],
+      "cadrage_css": "47% 66%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 23.1,
+        "bruit": 0.51,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "419ebd3d1d99bdc0",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    }
+  ]
+}

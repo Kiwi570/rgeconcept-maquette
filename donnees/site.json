@@ -1,0 +1,41 @@
+{
+  "nom": "RG eConcept",
+  "adresse": "https://rgeconcept-maquette.vercel.app",
+  "siteActuel": "www.rgeconcept.fr",
+  "version": 1,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "smartflow",
+    "smartcams",
+    "realisations",
+    "tarifs",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "tarifs"
+  },
+  "couleurs": {
+    "fond": "#0F1215",
+    "texte": "#E8ECEF",
+    "voile": "#0F1215",
+    "ouverture": "#0F1215",
+    "menu": "#0F1215",
+    "theme": "#0F1215"
+  },
+  "formeVoile": "iris",
+  "contact": {
+    "telephone": "06 70 93 40 91",
+    "telephoneLien": "+33670934091",
+    "email": "contact@rgeconcept.fr",
+    "adresse": "956 chemin de la Sérignane, 13530 Trets"
+  },
+  "polices": [
+    "/assets/fonts/archivo.woff2",
+    "/assets/fonts/jetbrains-mono-500.woff2"
+  ],
+  "imagePartage": "grok/accueil-ouverture-1280.webp",
+  "curseur": false
+}

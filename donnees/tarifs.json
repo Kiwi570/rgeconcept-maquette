@@ -1,0 +1,27 @@
+{
+  "note": "Prix du site actuel. Frais de port et délai précisés dans le devis.",
+  "familles": [
+    { "cle": "smartflow", "nom": "SmartFlow, soufflerie de culasse" },
+    { "cle": "smartcams", "nom": "SmartCams, banc d'arbre à cames" },
+    { "cle": "logiciel", "nom": "Logiciels" }
+  ],
+  "articles": [
+    { "id": "sc1", "famille": "smartflow", "nom": "SmartFlow SC1", "detail": "Débitmètre, connecteurs de pression, unité électronique FCU et logiciel PC.", "prix": 975, "base": true },
+    { "id": "elec", "famille": "smartflow", "nom": "Électronique et logiciel seuls", "detail": "FCU, câbles et capteurs, pour adapter un ancien débitmètre.", "prix": 550, "base": true },
+    { "id": "fcu2", "famille": "smartflow", "nom": "Option FCU-2", "detail": "Sortie relais pour piloter des électrovannes.", "prix": 40 },
+    { "id": "fcu3", "famille": "smartflow", "nom": "Option FCU-3", "detail": "Entrée de pression auxiliaire pour une sonde de Pitot.", "prix": null },
+    { "id": "fcu4", "famille": "smartflow", "nom": "Option FCU-4", "detail": "Vanne motorisée : régulation de la pression de test.", "prix": 450 },
+    { "id": "croisement", "famille": "smartflow", "nom": "Kit de croisement manuel des tubes", "detail": "Bascule des capteurs entre admission et échappement.", "prix": 60 },
+    { "id": "plateforme", "famille": "smartflow", "nom": "Plateforme aluminium", "detail": "Table 600 × 300 et support du débitmètre.", "prix": 150 },
+    { "id": "adaptateur", "famille": "smartflow", "nom": "Adaptateur de cylindre complet", "detail": "Plaque supérieure et cylindre.", "prix": 135 },
+    { "id": "cylindre", "famille": "smartflow", "nom": "Cylindre seul", "detail": "Cylindre supplémentaire pour un autre alésage.", "prix": 25 },
+    { "id": "plaque", "famille": "smartflow", "nom": "Plaque supérieure seule", "detail": "Côté culasse.", "prix": 45 },
+    { "id": "pitot", "famille": "smartflow", "nom": "Sonde de Pitot", "detail": "Mesure de la vitesse des gaz.", "prix": 150 },
+    { "id": "ac1", "famille": "smartcams", "nom": "SmartCams AC1", "detail": "Banc complet : rail de 60 cm, comparateur, électronique et logiciel.", "prix": 995, "base": true },
+    { "id": "rail", "famille": "smartcams", "nom": "Option rail « long »", "detail": "Rail de 80 cm.", "prix": 50 },
+    { "id": "paliers", "famille": "smartcams", "nom": "Kit paliers", "detail": "Pour les arbres de 24 mm.", "prix": 50 },
+    { "id": "sfcams", "famille": "logiciel", "nom": "Logiciel SmartFlow-Cams", "detail": "Option gratuite.", "prix": 0 },
+    { "id": "sfvel", "famille": "logiciel", "nom": "Logiciel SmartFlow-Vel", "detail": "Option gratuite.", "prix": 0 }
+  ],
+  "surDemande": ["Adaptateur de cylindre sur mesure", "Outillage de levée"]
+}

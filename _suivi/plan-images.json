@@ -1,0 +1,364 @@
+[
+ {
+  "nom": "logo",
+  "source": "../recu/logo.png",
+  "role": "logo",
+  "page": "Toutes",
+  "emplacement": "en-tête, pied, partage",
+  "alt": "RG eConcept, Smart Motorsport",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/accueil-ouverture",
+  "page": "Accueil",
+  "emplacement": "ouverture plein cadre, filets d'air dessinés par-dessus",
+  "role": "ouverture",
+  "priorite": "Indispensable",
+  "source": "../recu/grok/accueil-ouverture.jpg",
+  "source_mobile": "../recu/grok/accueil-ouverture-mobile.jpg",
+  "mobile": "9:16",
+  "ratio": "16:9",
+  "zone_texte": "gauche",
+  "consigne_scene": "Extreme close-up of the intake side of a bare cast-aluminium cylinder head seen at a low three-quarter angle, two smooth oval intake ports on the right half of the frame disappearing into darkness, faint thin wisps of pale smoke being drawn into the ports, the left half of the frame falling into deep graphite shadow, empty workshop, no people",
+  "alt": "Conduits d'admission d'une culasse, un filet de fumée aspiré dans le conduit",
+  "beaute": 5
+ },
+ {
+  "nom": "grok/accueil-etalon",
+  "page": "Accueil",
+  "emplacement": "fond de la section Répétabilité (50 mesures)",
+  "role": "section-fond",
+  "priorite": "Indispensable",
+  "source": "../recu/grok/accueil-etalon.jpg",
+  "source_mobile": "../recu/grok/accueil-etalon-mobile.jpg",
+  "mobile": "9:16",
+  "ratio": "16:9",
+  "zone_texte": "gauche",
+  "consigne_scene": "Macro photograph of a thin brushed-aluminium plate lying flat on dark steel, a single perfectly bored round hole with a crisp chamfered edge on the right third of the frame, cold ice-blue light grazing the brushed grain, the left two thirds smooth, dark and almost empty",
+  "alt": "Plaque à trou étalon en aluminium, vue de près",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/accueil-appel",
+  "page": "Accueil",
+  "emplacement": "fond de l'appel final",
+  "role": "section-fond",
+  "priorite": "Indispensable",
+  "source": "../recu/grok/accueil-appel.jpg",
+  "source_mobile": "../recu/grok/accueil-appel-mobile.jpg",
+  "mobile": "9:16",
+  "ratio": "16:9",
+  "zone_texte": "gauche",
+  "consigne_scene": "Long exposure photograph in deep darkness of thin streams of pale smoke flowing from the left and curving smoothly into the round open end of a machined aluminium tube on the right side of the frame, calm and abstract, the centre and left kept dark and empty",
+  "alt": "Filets de fumée aspirés dans un tube en aluminium",
+  "beaute": 5
+ },
+ {
+  "nom": "grok/smartflow-ouverture",
+  "page": "SmartFlow",
+  "emplacement": "ouverture scindée, image à droite (empilée sous le titre sur téléphone)",
+  "role": "galerie",
+  "priorite": "Indispensable",
+  "source": "../recu/grok/smartflow-ouverture.jpg",
+  "ratio": "4:5",
+  "consigne_scene": "A bare cast-aluminium cylinder head resting upside down on a dark steel workbench, the combustion chambers and empty valve seats facing the camera at a slight angle, valves removed, fine machining marks on the gasket face, a cool ice-blue rim light along the edge and a small warm orange reflection, background in deep shadow, no people",
+  "alt": "Culasse en aluminium posée à l'envers, chambres de combustion visibles",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/smartcams-ouverture",
+  "page": "SmartCams",
+  "emplacement": "bandeau sous le grand titre",
+  "role": "section-fond",
+  "priorite": "Indispensable",
+  "source": "../recu/grok/smartcams-ouverture.jpg",
+  "mobile": "4:5",
+  "ratio": "21:9",
+  "zone_texte": "bas",
+  "consigne_scene": "A polished steel camshaft lying horizontally across the frame on two machined steel V-blocks on a dark steel surface, the egg-shaped lobes catching a thin line of warm orange light along their profile, cold ice-blue fill light, deep graphite background, nothing else on the surface",
+  "alt": "Arbre à cames posé sur deux vés, les cames dans la lumière",
+  "beaute": 5,
+  "cadrage": [
+   52,
+   50
+  ]
+ },
+ {
+  "nom": "grok/contact-ouverture",
+  "page": "Contact",
+  "emplacement": "ouverture scindée, image à côté du formulaire",
+  "role": "galerie",
+  "priorite": "Conseillée",
+  "source": "../recu/grok/contact-ouverture.jpg",
+  "ratio": "4:5",
+  "consigne_scene": "A quiet corner of a small workshop at night: an empty dark steel workbench with neatly coiled blue and red pneumatic tubing and a few loose brass push-in fittings lying on it, a cool ice-blue light coming from a window on the side, a single warm orange lamp glow far in the background, no tools on the wall, no people",
+  "alt": "Établi d'atelier la nuit, tuyaux pneumatiques bleus et rouges",
+  "beaute": 4
+ },
+ {
+  "nom": "grok/page-404",
+  "page": "404",
+  "emplacement": "image en tête de la page 404",
+  "role": "404",
+  "priorite": "Conseillée",
+  "source": "../recu/grok/page-404.jpg",
+  "source_mobile": "../recu/grok/page-404-mobile.jpg",
+  "mobile": "4:5",
+  "ratio": "3:2",
+  "scene": "A single engine intake valve lying alone on a clean dark steel workbench next to its own empty outline drawn in white chalk, soft side light, a gentle touch of humour",
+  "alt": "Une soupape posée à côté de son tracé à la craie",
+  "beaute": 4
+ },
+ {
+  "nom": "sf-fcu",
+  "source": "../recu/flow-control-unit.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Accueil, SmartFlow",
+  "alt": "Façade du boîtier FCU SmartFlow, prises de pression et tuyaux bleus et rouges",
+  "beaute": 3
+ },
+ {
+  "nom": "sf-fcu-arriere",
+  "source": "../recu/fcu.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "SmartFlow",
+  "alt": "Arrière du boîtier FCU : prise USB et entrée température",
+  "beaute": 3
+ },
+ {
+  "nom": "sc-banc",
+  "source": "../recu/produits-rgeconcept.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Accueil, SmartCams",
+  "alt": "Banc SmartCams AC1 : rail aluminium, moteur pas à pas et comparateur numérique",
+  "beaute": 3
+ },
+ {
+  "nom": "sc-banc-arbre",
+  "source": "../recu/banc-automatique-arbre-cames.jpg",
+  "role": "produit",
+  "ratio": "16:9",
+  "page": "SmartCams",
+  "alt": "Arbre à cames monté sur le banc SmartCams AC1, comparateur sur la came",
+  "beaute": 3
+ },
+ {
+  "nom": "source-aspirateur",
+  "source": "../recu/exemple-banc-culasse-2.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Accueil, SmartFlow",
+  "alt": "Banc de démonstration : débitmètre vertical sur tréteau, aspirateur d'atelier et ordinateur",
+  "beaute": 3
+ },
+ {
+  "nom": "banc-demo",
+  "source": "../recu/exemple-banc-culasse.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Réalisations",
+  "alt": "Banc de démonstration RG eConcept, débitmètre et aspirateur d'atelier",
+  "beaute": 3
+ },
+ {
+  "nom": "opt-regulation",
+  "source": "../recu/regulation.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "SmartFlow, Tarifs",
+  "alt": "Vanne motorisée de régulation montée sur un T du circuit d'air",
+  "beaute": 3
+ },
+ {
+  "nom": "opt-regulation-kit",
+  "source": "../recu/regulation-2.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "SmartFlow",
+  "alt": "Option de régulation : vanne motorisée, câble et alimentation 12 V",
+  "beaute": 3
+ },
+ {
+  "nom": "opt-inversion",
+  "source": "../recu/inversion-flux-2.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "SmartFlow, Tarifs",
+  "alt": "Blocs de croisement des tubes pour passer d'admission à échappement",
+  "beaute": 3
+ },
+ {
+  "nom": "opt-cylindre",
+  "source": "../recu/faux-cylindre.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "SmartFlow, Tarifs",
+  "alt": "Adaptateur de cylindre : plaque supérieure et cylindre",
+  "beaute": 3
+ },
+ {
+  "nom": "opt-pitot",
+  "source": "../recu/pitot-tube.jpg",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "SmartFlow, Tarifs",
+  "alt": "Sonde de Pitot pour mesurer la vitesse des gaz",
+  "beaute": 2
+ },
+ {
+  "nom": "opt-pitot-lot",
+  "source": "../recu/pitot-tube-2.jpg",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "SmartFlow",
+  "alt": "Sondes de Pitot et leurs tubes",
+  "beaute": 2
+ },
+ {
+  "nom": "opt-plateforme",
+  "source": "../recu/plateforme-alu.jpg",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "Tarifs",
+  "alt": "Plateforme en aluminium 600 × 300 avec son passage d'air",
+  "beaute": 2
+ },
+ {
+  "nom": "kit-electronique",
+  "source": "../recu/kit-mesure-debit.jpg",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "Tarifs",
+  "alt": "Électronique seule : boîtier FCU, câbles et capteurs",
+  "beaute": 2
+ },
+ {
+  "nom": "client-eg-racing",
+  "source": "../recu/soufflerie-culasse-2.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Réalisations, Accueil",
+  "alt": "Meuble sur mesure d'EG Racing qui intègre le kit SmartFlow",
+  "beaute": 3
+ },
+ {
+  "nom": "client-ld-racing",
+  "source": "../recu/soufflerie-culasse-7.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Réalisations, Accueil",
+  "alt": "Banc SmartFlow de LD Racing : culasse sur l'adaptateur et logiciel sur l'ordinateur",
+  "beaute": 3
+ },
+ {
+  "nom": "client-ld-racing-2",
+  "source": "../recu/soufflerie-culasse-8.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Banc SmartFlow de LD Racing sur son meuble d'atelier",
+  "beaute": 2
+ },
+ {
+  "nom": "client-ld-racing-3",
+  "source": "../recu/soufflerie-culasse-6.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Débitmètre vertical de LD Racing sous le plateau",
+  "beaute": 2
+ },
+ {
+  "nom": "client-banc-1",
+  "source": "../recu/banc-flux-client.jpg",
+  "role": "produit",
+  "ratio": "4:3",
+  "page": "Réalisations, Accueil",
+  "alt": "Banc client : culasse quatre cylindres, comparateur et logiciel à l'écran",
+  "beaute": 3
+ },
+ {
+  "nom": "client-banc-2",
+  "source": "../recu/banc-flux-client-2.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Banc client intégré dans un établi, adaptateur de cylindre en place",
+  "beaute": 3
+ },
+ {
+  "nom": "client-banc-3",
+  "source": "../recu/banc-flux-client-3.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Banc client sous un plan de travail, avec un aspirateur d'atelier",
+  "beaute": 2
+ },
+ {
+  "nom": "client-banc-4",
+  "source": "../recu/soufflerie-culasse-4.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Source d'air client dans un meuble, vannes et coudes",
+  "beaute": 3
+ },
+ {
+  "nom": "client-banc-5",
+  "source": "../recu/soufflerie-culasse-5.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Carburateurs en test, logiciel SmartFlow sur un portable",
+  "beaute": 2
+ },
+ {
+  "nom": "banc-armoire",
+  "source": "../recu/soufflerie-culasse-9.jpg",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Réalisations",
+  "alt": "Soufflerie rangée dans une armoire avec son aspirateur",
+  "beaute": 3
+ },
+ {
+  "nom": "capture-logiciel",
+  "source": "../recu/logiciel.jpg",
+  "role": "vignette",
+  "ratio": "16:9",
+  "page": "SmartFlow",
+  "alt": "Capture du logiciel SmartFlow : tableau des mesures et courbes",
+  "beaute": 2
+ },
+ {
+  "nom": "capture-pilotage",
+  "source": "../recu/logiciel-pilotage-smartflow.png",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "SmartFlow",
+  "alt": "Capture du logiciel SmartFlow : mesures en temps réel et jauges",
+  "beaute": 2
+ },
+ {
+  "nom": "capture-vitesse",
+  "source": "../recu/vitesse-gaz.png",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "SmartFlow",
+  "alt": "Capture du logiciel SmartFlow-Vel : carte des vitesses des gaz",
+  "beaute": 2
+ },
+ {
+  "nom": "capture-cams",
+  "source": "../recu/logiciel-2.png",
+  "role": "vignette",
+  "ratio": "4:3",
+  "page": "SmartCams",
+  "alt": "Capture du logiciel SmartCams : levées admission et échappement",
+  "beaute": 2
+ }
+]
